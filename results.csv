@@ -1,0 +1,857 @@
+id,path,canonical,predict
+nang-giai_1618731750770,audio_data/private_test/nang-giai_1618731750770.wav,n a-0 ŋz z aː-3 iz,n a-0 ŋz z aː-1 iz
+nang-giai_1618731781800,audio_data/private_test/nang-giai_1618731781800.wav,n a-0 ŋz z aː-3 iz,n a-0 ŋz z aː-2 iz
+nang-giai_1618732605210,audio_data/private_test/nang-giai_1618732605210.wav,n a-0 ŋz z aː-3 iz,n a-0 ŋz z aː-3 iz
+nang-giai_1618732684413,audio_data/private_test/nang-giai_1618732684413.wav,n a-0 ŋz z aː-3 iz,n a-0 ŋz z aː-4 iz
+nang-giai_1618732695387,audio_data/private_test/nang-giai_1618732695387.wav,n a-0 ŋz z aː-3 iz,n a-0 ŋz z aː-3 iz
+nang-giai_1618732709490,audio_data/private_test/nang-giai_1618732709490.wav,n a-0 ŋz z aː-3 iz,n a-0 ŋz z aː-0 iz
+nhan-loai_1618732856294,audio_data/private_test/nhan-loai_1618732856294.wav,ɲ ə-0 nz l w aː-5 iz,ɲ ə-0 nz l w aː-1 iz
+nhan-loai_1618732872207,audio_data/private_test/nhan-loai_1618732872207.wav,ɲ ə-0 nz l w aː-5 iz,ɲ ə-0 nz l aː-2 iz
+nhan-loai_1618732882238,audio_data/private_test/nhan-loai_1618732882238.wav,ɲ ə-0 nz l w aː-5 iz,ɲ ə-0 nz l aː-5 iz
+nhan-loai_1618732889501,audio_data/private_test/nhan-loai_1618732889501.wav,ɲ ə-0 nz l w aː-5 iz,ɲ ə-0 nz l w aː-4 iz
+nhan-loai_1618732898716,audio_data/private_test/nhan-loai_1618732898716.wav,ɲ ə-0 nz l w aː-5 iz,ɲ ə-0 nz l w aː-5 iz
+nhan-loai_1618732907026,audio_data/private_test/nhan-loai_1618732907026.wav,ɲ ə-0 nz l w aː-5 iz,ɲ i-1 nz l w aː-0 iz
+noi-trai_1618732921176,audio_data/private_test/noi-trai_1618732921176.wav,n əː-0 iz t͡ɕ aː-5 iz,n əː-0 iz t͡ɕ aː-1 iz
+noi-trai_1618732962207,audio_data/private_test/noi-trai_1618732962207.wav,n əː-0 iz t͡ɕ aː-5 iz,n əː-0 iz t͡ɕ aː-0 iz
+noi-trai_1618733000841,audio_data/private_test/noi-trai_1618733000841.wav,n əː-0 iz t͡ɕ aː-5 iz,n əː-0 iz t͡ɕ aː-3 iz
+noi-trai_1618733013767,audio_data/private_test/noi-trai_1618733013767.wav,n əː-0 iz t͡ɕ aː-5 iz,n əː-0 iz t͡ɕ aː-4 iz
+noi-trai_1618733039043,audio_data/private_test/noi-trai_1618733039043.wav,n əː-0 iz t͡ɕ aː-5 iz,n əː-0 iz t͡ɕ aː-5 iz
+noi-trai_1618738065718,audio_data/private_test/noi-trai_1618738065718.wav,n əː-0 iz t͡ɕ aː-5 iz,n əː-0 iz t͡ɕ aː-0 iz
+diem-dai_1618733094458,audio_data/private_test/diem-dai_1618733094458.wav,ɗ iə-3 mz ɗ aː-5 iz,ɗ iə-3 mz ɗ aː-3 iz
+nao-biet_1618733487266,audio_data/private_test/nao-biet_1618733487266.wav,n aː-1 uz ɓ iə-4 tz,n aː-1 uz ɓ iə-4 tz
+nao-biet_1618733496826,audio_data/private_test/nao-biet_1618733496826.wav,n aː-1 uz ɓ iə-4 tz,n uz ɓ iə-4 tz
+nao-biet_1618733506225,audio_data/private_test/nao-biet_1618733506225.wav,n aː-1 uz ɓ iə-4 tz,n aː-1 uz ɓ iə-4 tz
+nao-biet_1618733512310,audio_data/private_test/nao-biet_1618733512310.wav,n aː-1 uz ɓ iə-4 tz,n aː-4 uz ɓ iə-4 tz
+nao-biet_1618733519224,audio_data/private_test/nao-biet_1618733519224.wav,n aː-1 uz ɓ iə-4 tz,n aː-1 uz ɓ iə-4 tz
+nao-biet_1618733525403,audio_data/private_test/nao-biet_1618733525403.wav,n aː-1 uz ɓ iə-4 tz,n aː-1 uz ɓ iə-4 tz
+goc-dao_1618733532757,audio_data/private_test/goc-dao_1618733532757.wav,ɣ o-4 kpz ɗ aː-1 uz,ɣ o-4 kpz ɗ aː-1 uz
+goc-dao_1618733539306,audio_data/private_test/goc-dao_1618733539306.wav,ɣ o-4 kpz ɗ aː-1 uz,ɣ o-5 kpz ɗ aː-2 uz
+goc-dao_1618733545392,audio_data/private_test/goc-dao_1618733545392.wav,ɣ o-4 kpz ɗ aː-1 uz,ɣ ɔ-4 kpz ɗ aː-3 uz
+goc-dao_1618733550889,audio_data/private_test/goc-dao_1618733550889.wav,ɣ o-4 kpz ɗ aː-1 uz,ɣ o-4 kpz ɗ aː-4 uz
+goc-dao_1618733558238,audio_data/private_test/goc-dao_1618733558238.wav,ɣ o-4 kpz ɗ aː-1 uz,ŋ o-4 kpz ɗ aː-5 uz
+goc-dao_1618733566404,audio_data/private_test/goc-dao_1618733566404.wav,ɣ o-4 kpz ɗ aː-1 uz,ɣ u-4 kpz ɗ aː-0 uz
+xau-bao_1618733574612,audio_data/private_test/xau-bao_1618733574612.wav,s ə-4 uz ɓ aː-0 uz,s ə-4 ɓ aː-1
+xau-bao_1618733581155,audio_data/private_test/xau-bao_1618733581155.wav,s ə-4 uz ɓ aː-0 uz,s o-4 ɓ aː-2 uz
+xau-bao_1618733650471,audio_data/private_test/xau-bao_1618733650471.wav,s ə-4 uz ɓ aː-0 uz,s o-4 ɓ aː-4 uz
+xau-bao_1618733657004,audio_data/private_test/xau-bao_1618733657004.wav,s ə-4 uz ɓ aː-0 uz,s ə-4 uz ɓ aː-5 uz
+xau-bao_1618733663590,audio_data/private_test/xau-bao_1618733663590.wav,s ə-4 uz ɓ aː-0 uz,s ə-4 uz ɓ aː-0 uz
+chau-duong_1618736869409,audio_data/private_test/chau-duong_1618736869409.wav,t͡ɕ a-4 uz z ɨə-0 ŋz,t͡ɕ aː-1 uz z ɨə-0 ŋz
+chau-duong_1618736881005,audio_data/private_test/chau-duong_1618736881005.wav,t͡ɕ a-4 uz z ɨə-0 ŋz,t͡ɕ a-4 uz z ɨə-0 ŋz
+chau-duong_1618736887537,audio_data/private_test/chau-duong_1618736887537.wav,t͡ɕ a-4 uz z ɨə-0 ŋz,t͡ɕ a-4 uz z ɨə-0 ŋz
+chau-duong_1618736893598,audio_data/private_test/chau-duong_1618736893598.wav,t͡ɕ a-4 uz z ɨə-0 ŋz,t͡ɕ a-4 uz z ɨə-0 ŋz
+chau-duong_1618736899520,audio_data/private_test/chau-duong_1618736899520.wav,t͡ɕ a-4 uz z ɨə-0 ŋz,t͡ɕ a-5 uz z ɨə-0 ŋz
+chau-duong_1618736907029,audio_data/private_test/chau-duong_1618736907029.wav,t͡ɕ a-4 uz z ɨə-0 ŋz,t͡ɕ a-0 uz z ɨə-0 ŋz
+nay-ngung_1618736920617,audio_data/private_test/nay-ngung_1618736920617.wav,n a-1 iz ŋ ɨ-0 ŋz,n a-1 iz ŋ ɨ-0 ŋz
+nay-ngung_1618736927877,audio_data/private_test/nay-ngung_1618736927877.wav,n a-1 iz ŋ ɨ-0 ŋz,n iz ŋ ɨ-0 ŋz
+nay-ngung_1618736936150,audio_data/private_test/nay-ngung_1618736936150.wav,n a-1 iz ŋ ɨ-0 ŋz,n a-1 iz ŋ ə-0 ŋz
+nay-ngung_1618736942843,audio_data/private_test/nay-ngung_1618736942843.wav,n a-1 iz ŋ ɨ-0 ŋz,n a-4 iz ŋ ɨ-0 ŋz
+nay-ngung_1618736949818,audio_data/private_test/nay-ngung_1618736949818.wav,n a-1 iz ŋ ɨ-0 ŋz,n a-5 iz ŋ ŋz
+nay-ngung_1618737005545,audio_data/private_test/nay-ngung_1618737005545.wav,n a-1 iz ŋ ɨ-0 ŋz,n a-0 iz ŋ ɨ-1 ŋz
+nhan-may_1618737175146,audio_data/private_test/nhan-may_1618737175146.wav,ɲ ə-0 nz m a-0 iz,ɲ ə-0 nz m a-1 iz
+nhan-may_1618737184337,audio_data/private_test/nhan-may_1618737184337.wav,ɲ ə-0 nz m a-0 iz,ɲ ə-0 nz m aː-2 iz
+nhan-may_1618737191100,audio_data/private_test/nhan-may_1618737191100.wav,ɲ ə-0 nz m a-0 iz,ɲ ə-0 nz m a-4 iz
+nhan-may_1618737211964,audio_data/private_test/nhan-may_1618737211964.wav,ɲ ə-0 nz m a-0 iz,ɲ ə-0 nz m a-4 iz
+nhan-may_1618737218408,audio_data/private_test/nhan-may_1618737218408.wav,ɲ ə-0 nz m a-0 iz,ɲ nz m a-5 ŋ̟z
+nhan-may_1618737224786,audio_data/private_test/nhan-may_1618737224786.wav,ɲ ə-0 nz m a-0 iz,ɲ ə-0 nz m a-0 iz
+chau-ngheo_1618737561855,audio_data/private_test/chau-ngheo_1618737561855.wav,t͡ɕ a-4 uz ŋ ɛ-1 uz,t͡ɕ a-4 uz ŋ ɛ-1 uz
+chau-ngheo_1618737570660,audio_data/private_test/chau-ngheo_1618737570660.wav,t͡ɕ a-4 uz ŋ ɛ-1 uz,t͡ɕ a-4 uz ɲ aː-2 uz
+chau-ngheo_1618737577158,audio_data/private_test/chau-ngheo_1618737577158.wav,t͡ɕ a-4 uz ŋ ɛ-1 uz,t͡ɕ a-4 uz ɲ aː-3 uz
+chau-ngheo_1618737582825,audio_data/private_test/chau-ngheo_1618737582825.wav,t͡ɕ a-4 uz ŋ ɛ-1 uz,t͡ɕ a-4 uz ɲ ɛ-4 uz
+chau-ngheo_1618737588768,audio_data/private_test/chau-ngheo_1618737588768.wav,t͡ɕ a-4 uz ŋ ɛ-1 uz,t͡ɕ a-4 uz ɲ ɛ-5 uz
+chau-ngheo_1618737594802,audio_data/private_test/chau-ngheo_1618737594802.wav,t͡ɕ a-4 uz ŋ ɛ-1 uz,t͡ɕ a-4 uz ŋ ɛ-0 uz
+nhi-ho_1618737765954,audio_data/private_test/nhi-ho_1618737765954.wav,ɲ i-0 h o-0,ɲ i-1 h o-0
+nhi-ho_1618737771357,audio_data/private_test/nhi-ho_1618737771357.wav,ɲ i-0 h o-0,ŋ i-0 h o-0
+nhi-ho_1618737777683,audio_data/private_test/nhi-ho_1618737777683.wav,ɲ i-0 h o-0,ɲ i-1 h o-0
+nhi-ho_1618737783395,audio_data/private_test/nhi-ho_1618737783395.wav,ɲ i-0 h o-0,ɲ i-4 h o-0
+nhi-ho_1618737789467,audio_data/private_test/nhi-ho_1618737789467.wav,ɲ i-0 h o-0,ŋ i-5 h o-0
+nhi-ho_1618737795352,audio_data/private_test/nhi-ho_1618737795352.wav,ɲ i-0 h o-0,ɲ i-0 h o-0
+mang-thit_1618737913548,audio_data/private_test/mang-thit_1618737913548.wav,m aː-0 ŋz tʰ i-5 tz,m aː-0 ŋz tʰ i-4 tz
+mang-thit_1618737919433,audio_data/private_test/mang-thit_1618737919433.wav,m aː-0 ŋz tʰ i-5 tz,m aː-0 ŋz tʰ i-5 tz
+men-bia_1618737968431,audio_data/private_test/men-bia_1618737968431.wav,m ɛ-0 nz ɓ iə-0,m ɛ-0 nz ɓ iə-1
+men-bia_1618737974177,audio_data/private_test/men-bia_1618737974177.wav,m ɛ-0 nz ɓ iə-0,m ɛ-0 nz ɓ iə-4
+men-bia_1618737980760,audio_data/private_test/men-bia_1618737980760.wav,m ɛ-0 nz ɓ iə-0,n ɛ-0 nz ɗ
+men-bia_1618737987010,audio_data/private_test/men-bia_1618737987010.wav,m ɛ-0 nz ɓ iə-0,n ɛ-0 nz ɓ iə-4
+men-bia_1618737995794,audio_data/private_test/men-bia_1618737995794.wav,m ɛ-0 nz ɓ iə-0,m ɛ-0 nz ɓ
+men-bia_1618738001831,audio_data/private_test/men-bia_1618738001831.wav,m ɛ-0 nz ɓ iə-0,m ɛ-0 nz ɓ iə-0
+diem-dai_1618733066337,audio_data/private_test/diem-dai_1618733066337.wav,ɗ iə-3 mz ɗ aː-5 iz,ɗ iə-3 mz ɗ aː-1 iz
+diem-dai_1618733076104,audio_data/private_test/diem-dai_1618733076104.wav,ɗ iə-3 mz ɗ aː-5 iz,ɗ iə-3 mz ɗ aː-0 iz
+diem-dai_1618733209021,audio_data/private_test/diem-dai_1618733209021.wav,ɗ iə-3 mz ɗ aː-5 iz,ɗ iə-3 mz ɗ aː-4 iz
+diem-dai_1618733217656,audio_data/private_test/diem-dai_1618733217656.wav,ɗ iə-3 mz ɗ aː-5 iz,ɗ iə-3 mz ɗ aː-5 iz
+diem-dai_1618733225902,audio_data/private_test/diem-dai_1618733225902.wav,ɗ iə-3 mz ɗ aː-5 iz,ɗ iə-3 mz ɗ aː-0 iz
+khien-khai_1618733238879,audio_data/private_test/khien-khai_1618733238879.wav,x iə-3 nz x aː-0 iz,h iə-3 nz x aː-0 iz
+khien-khai_1618733264791,audio_data/private_test/khien-khai_1618733264791.wav,x iə-3 nz x aː-0 iz,x iə-3 nz s aː-0 iz
+khien-khai_1618733273507,audio_data/private_test/khien-khai_1618733273507.wav,x iə-3 nz x aː-0 iz,h iə-1 nz x aː-4 iz
+khien-khai_1618733280362,audio_data/private_test/khien-khai_1618733280362.wav,x iə-3 nz x aː-0 iz,x iə-3 nz x aː-4 iz
+khien-khai_1618733286843,audio_data/private_test/khien-khai_1618733286843.wav,x iə-3 nz x aː-0 iz,h iə-4 nz s aː-5 iz
+khien-khai_1618733294258,audio_data/private_test/khien-khai_1618733294258.wav,x iə-3 nz x aː-0 iz,x iə-3 nz x aː-0 iz
+cai-bi_1618733303874,audio_data/private_test/cai-bi_1618733303874.wav,k aː-4 iz ɓ i-5,k aː-3 iz ɓ i-5
+cai-bi_1618733310234,audio_data/private_test/cai-bi_1618733310234.wav,k aː-4 iz ɓ i-5,k aː-4 iz ɓ i-5
+cai-bi_1618733318277,audio_data/private_test/cai-bi_1618733318277.wav,k aː-4 iz ɓ i-5,k aː-3 iz ɓ i-5
+cai-bi_1618733326926,audio_data/private_test/cai-bi_1618733326926.wav,k aː-4 iz ɓ i-5,k aː-4 iz ɓ i-5
+cai-bi_1618733333877,audio_data/private_test/cai-bi_1618733333877.wav,k aː-4 iz ɓ i-5,k aː-5 iz ɓ i-5
+cai-bi_1618733341832,audio_data/private_test/cai-bi_1618733341832.wav,k aː-4 iz ɓ i-5,k aː-0 iz ɓ i-5
+thay-giao_1618733349826,audio_data/private_test/thay-giao_1618733349826.wav,tʰ ə-1 iz z aː-0 uz,tʰ ə-1 iz z aː-1 uz
+thay-giao_1618733357709,audio_data/private_test/thay-giao_1618733357709.wav,tʰ ə-1 iz z aː-0 uz,tʰ ə-1 iz z aː-4 uz
+thay-giao_1618733364760,audio_data/private_test/thay-giao_1618733364760.wav,tʰ ə-1 iz z aː-0 uz,tʰ ə-1 iz z aː-4 uz
+thay-giao_1618733375807,audio_data/private_test/thay-giao_1618733375807.wav,tʰ ə-1 iz z aː-0 uz,tʰ ə-1 iz z aː-4 uz
+thay-giao_1618733425139,audio_data/private_test/thay-giao_1618733425139.wav,tʰ ə-1 iz z aː-0 uz,tʰ ə-1 iz z aː-5 uz
+thay-giao_1618733431847,audio_data/private_test/thay-giao_1618733431847.wav,tʰ ə-1 iz z aː-0 uz,tʰ ə-1 iz z aː-0
+phep-khao_1618733439748,audio_data/private_test/phep-khao_1618733439748.wav,f ɛ-4 pz x aː-3 uz,s ɛ-4 pz x aː-0 uz
+phep-khao_1618733452744,audio_data/private_test/phep-khao_1618733452744.wav,f ɛ-4 pz x aː-3 uz,s ɛ-4 pz x aː-4 uz
+phep-khao_1618733459097,audio_data/private_test/phep-khao_1618733459097.wav,f ɛ-4 pz x aː-3 uz,f ɛ-4 pz x aː-3 uz
+phep-khao_1618733465636,audio_data/private_test/phep-khao_1618733465636.wav,f ɛ-4 pz x aː-3 uz,s ɛ-4 pz x aː-4 uz
+phep-khao_1618733472164,audio_data/private_test/phep-khao_1618733472164.wav,f ɛ-4 pz x aː-3 uz,f ɛ-4 pz x aː-5 uz
+phep-khao_1618733479516,audio_data/private_test/phep-khao_1618733479516.wav,f ɛ-4 pz x aː-3 uz,f ɛ-4 pz x aː-0 uz
+xau-bao_1618733642287,audio_data/private_test/xau-bao_1618733642287.wav,s ə-4 uz ɓ aː-0 uz,s ə-4 uz ɓ aː-1 uz
+tau-dien_1618736691074,audio_data/private_test/tau-dien_1618736691074.wav,t a-1 uz z iə-2 nz,t aː-1 uz z iə-4 nz
+tau-dien_1618736705698,audio_data/private_test/tau-dien_1618736705698.wav,t a-1 uz z iə-2 nz,t a-0 uz z nz
+tau-dien_1618736715606,audio_data/private_test/tau-dien_1618736715606.wav,t a-1 uz z iə-2 nz,t a-4 uz z iə-4 nz
+tau-dien_1618736727947,audio_data/private_test/tau-dien_1618736727947.wav,t a-1 uz z iə-2 nz,t a-4 uz z iə-0 nz
+tau-dien_1618736734221,audio_data/private_test/tau-dien_1618736734221.wav,t a-1 uz z iə-2 nz,t a-5 uz z iə-4 nz
+tau-dien_1618736740309,audio_data/private_test/tau-dien_1618736740309.wav,t a-1 uz z iə-2 nz,t a-0 uz z nz
+tren-tau_1618736748014,audio_data/private_test/tren-tau_1618736748014.wav,t͡ɕ e-0 nz t a-1 uz,t͡ɕ e-0 nz t a-1 uz
+tren-tau_1618736756822,audio_data/private_test/tren-tau_1618736756822.wav,t͡ɕ e-0 nz t a-1 uz,t͡ɕ e-0 nz t a-4 uz
+tren-tau_1618736780341,audio_data/private_test/tren-tau_1618736780341.wav,t͡ɕ e-0 nz t a-1 uz,t͡ɕ e-0 nz t a-4 uz
+tren-tau_1618736790124,audio_data/private_test/tren-tau_1618736790124.wav,t͡ɕ e-0 nz t a-1 uz,t͡ɕ e-0 nz t a-4 uz
+tren-tau_1618736799013,audio_data/private_test/tren-tau_1618736799013.wav,t͡ɕ e-0 nz t a-1 uz,t͡ɕ e-0 nz t a-5 iz uz
+tren-tau_1618736805231,audio_data/private_test/tren-tau_1618736805231.wav,t͡ɕ e-0 nz t a-1 uz,t͡ɕ e-0 nz t a-0 uz
+thuan-chay_1618737018318,audio_data/private_test/thuan-chay_1618737018318.wav,tʰ w ə-5 nz t͡ɕ a-5 iz,tʰ w ə-5 nz t͡ɕ a-4 iz
+thuan-chay_1618737025531,audio_data/private_test/thuan-chay_1618737025531.wav,tʰ w ə-5 nz t͡ɕ a-5 iz,tʰ w ə-5 nz t͡ɕ aː-2 iz
+thuan-chay_1618737032579,audio_data/private_test/thuan-chay_1618737032579.wav,tʰ w ə-5 nz t͡ɕ a-5 iz,tʰ w ə-0 nz t͡ɕ a-4 iz
+thuan-chay_1618737040515,audio_data/private_test/thuan-chay_1618737040515.wav,tʰ w ə-5 nz t͡ɕ a-5 iz,tʰ w ə-5 nz t͡ɕ a-4 iz
+thuan-chay_1618737046675,audio_data/private_test/thuan-chay_1618737046675.wav,tʰ w ə-5 nz t͡ɕ a-5 iz,tʰ w ə-0 nz t͡ɕ a-5 iz
+thuan-chay_1618737052694,audio_data/private_test/thuan-chay_1618737052694.wav,tʰ w ə-5 nz t͡ɕ a-5 iz,tʰ w ə-5 nz t͡ɕ a-0 iz
+san-khe_1618737233663,audio_data/private_test/san-khe_1618737233663.wav,s aː-5 nz x ɛ-0,s aː-5 nz x ɛ-0
+san-khe_1618737240952,audio_data/private_test/san-khe_1618737240952.wav,s aː-5 nz x ɛ-0,t͡ɕ aː-5 nz x
+san-khe_1618737247893,audio_data/private_test/san-khe_1618737247893.wav,s aː-5 nz x ɛ-0,s aː-5 nz x ɛ-4
+san-khe_1618737255349,audio_data/private_test/san-khe_1618737255349.wav,s aː-5 nz x ɛ-0,s aː-5 nz x ɛ-4
+san-khe_1618737262309,audio_data/private_test/san-khe_1618737262309.wav,s aː-5 nz x ɛ-0,s aː-5 nz x ɛ-4
+san-khe_1618737268682,audio_data/private_test/san-khe_1618737268682.wav,s aː-5 nz x ɛ-0,t͡ɕ aː-5 nz x ɛ-0
+sen-ke_1618737285051,audio_data/private_test/sen-ke_1618737285051.wav,s ɛ-0 nz k e-3,t͡ɕ aː-0 nz k e-3
+sen-ke_1618737291324,audio_data/private_test/sen-ke_1618737291324.wav,s ɛ-0 nz k e-3,s aː-0 nz k e-3
+sen-ke_1618737298450,audio_data/private_test/sen-ke_1618737298450.wav,s ɛ-0 nz k e-3,t͡ɕ ɛ-4 nz k e-3
+sen-ke_1618737305133,audio_data/private_test/sen-ke_1618737305133.wav,s ɛ-0 nz k e-3,t͡ɕ aː-4 nz k e-3
+sen-ke_1618737311945,audio_data/private_test/sen-ke_1618737311945.wav,s ɛ-0 nz k e-3,t͡ɕ ɛ-5 nz k e-3
+sen-ke_1618737317884,audio_data/private_test/sen-ke_1618737317884.wav,s ɛ-0 nz k e-3,t͡ɕ ɛ-0 nz k e-3
+chen-suot_1618737329900,audio_data/private_test/chen-suot_1618737329900.wav,t͡ɕ ɛ-0 nz s w o-4 tz,t͡ɕ ɛ-1 nz s w o-4 tz
+chen-suot_1618737336530,audio_data/private_test/chen-suot_1618737336530.wav,t͡ɕ ɛ-0 nz s w o-4 tz,t͡ɕ aː-4 ŋz s w o-4 tz
+chen-suot_1618737342495,audio_data/private_test/chen-suot_1618737342495.wav,t͡ɕ ɛ-0 nz s w o-4 tz,t͡ɕ aː-3 nz s w o-4 tz
+chen-suot_1618737348799,audio_data/private_test/chen-suot_1618737348799.wav,t͡ɕ ɛ-0 nz s w o-4 tz,t͡ɕ ɛ-4 nz s tz
+chen-suot_1618737368800,audio_data/private_test/chen-suot_1618737368800.wav,t͡ɕ ɛ-0 nz s w o-4 tz,t͡ɕ aː-5 nz s w tz
+chen-suot_1618737376065,audio_data/private_test/chen-suot_1618737376065.wav,t͡ɕ ɛ-0 nz s w o-4 tz,t͡ɕ ɛ-0 nz s o-4 tz
+tre-tam_1618737385256,audio_data/private_test/tre-tam_1618737385256.wav,t͡ɕ ɛ-0 t aː-5 mz,t͡ɕ t aː-5 ŋz
+tre-tam_1618737390957,audio_data/private_test/tre-tam_1618737390957.wav,t͡ɕ ɛ-0 t aː-5 mz,t͡ɕ ɛ-0 nz t aː-5
+tre-tam_1618737397484,audio_data/private_test/tre-tam_1618737397484.wav,t͡ɕ ɛ-0 t aː-5 mz,t͡ɕ e-3 t aː-5 ŋz
+tre-tam_1618737422344,audio_data/private_test/tre-tam_1618737422344.wav,t͡ɕ ɛ-0 t aː-5 mz,t͡ɕ ɛ-4 t aː-5
+tre-tam_1618737439444,audio_data/private_test/tre-tam_1618737439444.wav,t͡ɕ ɛ-0 t aː-5 mz,t͡ɕ ɛ-5 t aː-5 ŋz
+tre-tam_1618737449484,audio_data/private_test/tre-tam_1618737449484.wav,t͡ɕ ɛ-0 t aː-5 mz,t͡ɕ ɛ-0 t aː-5
+ke-thuoc_1618737460511,audio_data/private_test/ke-thuoc_1618737460511.wav,k ɛ-3 tʰ w o-5 kpz,k ɛ-1 tʰ o-5 kz
+ke-thuoc_1618737466677,audio_data/private_test/ke-thuoc_1618737466677.wav,k ɛ-3 tʰ w o-5 kpz,k ɛ-4 tʰ o-5 kz
+ke-thuoc_1618737475487,audio_data/private_test/ke-thuoc_1618737475487.wav,k ɛ-3 tʰ w o-5 kpz,k tʰ o-5 kz
+ke-thuoc_1618737482256,audio_data/private_test/ke-thuoc_1618737482256.wav,k ɛ-3 tʰ w o-5 kpz,k ɛ-4 tʰ o-5 kz
+ke-thuoc_1618737488021,audio_data/private_test/ke-thuoc_1618737488021.wav,k ɛ-3 tʰ w o-5 kpz,k ɛ-5 tʰ w o-5 kz
+ke-thuoc_1618737493923,audio_data/private_test/ke-thuoc_1618737493923.wav,k ɛ-3 tʰ w o-5 kpz,k ɛ-0 tʰ o-5 kz
+gai-treo_1618737512943,audio_data/private_test/gai-treo_1618737512943.wav,ɣ aː-4 iz t͡ɕ ɛ-1 uz,ɣ aː-4 iz t͡ɕ aː-1 uz
+gai-treo_1618737521919,audio_data/private_test/gai-treo_1618737521919.wav,ɣ aː-4 iz t͡ɕ ɛ-1 uz,ɣ aː-4 iz t͡ɕ ɛ-0
+gai-treo_1618737527566,audio_data/private_test/gai-treo_1618737527566.wav,ɣ aː-4 iz t͡ɕ ɛ-1 uz,ɗ aː-4 iz t͡ɕ ɛ-5
+gai-treo_1618737542096,audio_data/private_test/gai-treo_1618737542096.wav,ɣ aː-4 iz t͡ɕ ɛ-1 uz,ɣ aː-4 iz t͡ɕ ɛ-4 uz
+gai-treo_1618737547747,audio_data/private_test/gai-treo_1618737547747.wav,ɣ aː-4 iz t͡ɕ ɛ-1 uz,ɣ aː-4 iz t͡ɕ aː-5
+gai-treo_1618737554641,audio_data/private_test/gai-treo_1618737554641.wav,ɣ aː-4 iz t͡ɕ ɛ-1 uz,ɣ aː-4 iz t͡ɕ aː-0 uz
+thuan-theo_1618737639704,audio_data/private_test/thuan-theo_1618737639704.wav,tʰ w ə-5 nz tʰ ɛ-0 uz,tʰ w ə-5 nz tʰ ɛ-1 uz
+thuan-theo_1618737650373,audio_data/private_test/thuan-theo_1618737650373.wav,tʰ w ə-5 nz tʰ ɛ-0 uz,tʰ w ə-5 nz tʰ uz
+thuan-theo_1618737656618,audio_data/private_test/thuan-theo_1618737656618.wav,tʰ w ə-5 nz tʰ ɛ-0 uz,tʰ w ə-5 nz tʰ aː-3
+thuan-theo_1618737662662,audio_data/private_test/thuan-theo_1618737662662.wav,tʰ w ə-5 nz tʰ ɛ-0 uz,tʰ w o-5 nz tʰ ɛ-4 uz
+thuan-theo_1618737671655,audio_data/private_test/thuan-theo_1618737671655.wav,tʰ w ə-5 nz tʰ ɛ-0 uz,tʰ w ə-5 nz tʰ ɛ-5 uz
+thuan-theo_1618737677367,audio_data/private_test/thuan-theo_1618737677367.wav,tʰ w ə-5 nz tʰ ɛ-0 uz,tʰ w ə-5 nz tʰ ɛ-0 uz
+theo-truong_1618737722535,audio_data/private_test/theo-truong_1618737722535.wav,tʰ ɛ-0 uz t͡ɕ ɨə-3 ŋz,tʰ ɛ-0 uz t͡ɕ ɨə-1 ŋz
+theo-truong_1618737729499,audio_data/private_test/theo-truong_1618737729499.wav,tʰ ɛ-0 uz t͡ɕ ɨə-3 ŋz,tʰ ɛ-0 uz t͡ɕ ŋz
+theo-truong_1618737736453,audio_data/private_test/theo-truong_1618737736453.wav,tʰ ɛ-0 uz t͡ɕ ɨə-3 ŋz,tʰ uz t͡ɕ ɨə-1 ŋz
+theo-truong_1618737743543,audio_data/private_test/theo-truong_1618737743543.wav,tʰ ɛ-0 uz t͡ɕ ɨə-3 ŋz,tʰ ɛ-4 uz t͡ɕ ɨə-1 ŋz
+theo-truong_1618737750322,audio_data/private_test/theo-truong_1618737750322.wav,tʰ ɛ-0 uz t͡ɕ ɨə-3 ŋz,tʰ ɛ-0 uz t͡ɕ ɨə-1 ŋz
+theo-truong_1618737757787,audio_data/private_test/theo-truong_1618737757787.wav,tʰ ɛ-0 uz t͡ɕ ɨə-3 ŋz,tʰ ɛ-0 uz t͡ɕ ɨə-1 ŋz
+tin-an_1618737860487,audio_data/private_test/tin-an_1618737860487.wav,t i-0 nz ə-3 nz,t i-0 nz ə-0 nz
+tin-an_1618737869638,audio_data/private_test/tin-an_1618737869638.wav,t i-0 nz ə-3 nz,t iə-4 nz ɗ ə-1 nz
+tin-an_1618737875796,audio_data/private_test/tin-an_1618737875796.wav,t i-0 nz ə-3 nz,t i-1 nz h ə-1 nz
+tin-an_1618737881870,audio_data/private_test/tin-an_1618737881870.wav,t i-0 nz ə-3 nz,t i-4 nz ə-0 nz
+tin-an_1618737888591,audio_data/private_test/tin-an_1618737888591.wav,t i-0 nz ə-3 nz,t i-0 nz h nz
+tin-an_1618737894682,audio_data/private_test/tin-an_1618737894682.wav,t i-0 nz ə-3 nz,t i-0 nz ə-1 nz
+chia-dao_1618737930048,audio_data/private_test/chia-dao_1618737930048.wav,t͡ɕ iə-2 z aː-0 uz,t͡ɕ z aː-0 uz
+chia-dao_1618737936162,audio_data/private_test/chia-dao_1618737936162.wav,t͡ɕ iə-2 z aː-0 uz,t͡ɕ iə-4 z aː-0 uz
+chia-dao_1618737941913,audio_data/private_test/chia-dao_1618737941913.wav,t͡ɕ iə-2 z aː-0 uz,t͡ɕ ɛ-4 z aː-0
+chia-dao_1618737948018,audio_data/private_test/chia-dao_1618737948018.wav,t͡ɕ iə-2 z aː-0 uz,t͡ɕ i-0 z aː-0
+chia-dao_1618737954168,audio_data/private_test/chia-dao_1618737954168.wav,t͡ɕ iə-2 z aː-0 uz,t͡ɕ iə-5 z aː-0
+chia-dao_1618737961059,audio_data/private_test/chia-dao_1618737961059.wav,t͡ɕ iə-2 z aː-0 uz,t͡ɕ iə-0 z aː-0
+bia-dat_1618738009641,audio_data/private_test/bia-dat_1618738009641.wav,ɓ iə-5 ɗ a-0 tz,ɓ iə-1 ɗ a-5 tz
+bia-dat_1618738024704,audio_data/private_test/bia-dat_1618738024704.wav,ɓ iə-5 ɗ a-0 tz,ɓ iə-4 ɗ a-5 tz
+bia-dat_1618738031306,audio_data/private_test/bia-dat_1618738031306.wav,ɓ iə-5 ɗ a-0 tz,ɓ iə-3 ɗ a-5 tz
+bia-dat_1618738038209,audio_data/private_test/bia-dat_1618738038209.wav,ɓ iə-5 ɗ a-0 tz,ɓ iə-4 ɗ a-5 tz
+lieu-ma_1618731458378,audio_data/private_test/lieu-ma_1618731458378.wav,l iə-0 uz m aː-1,ɗ o-0 m aː-1
+lieu-ma_1618731476280,audio_data/private_test/lieu-ma_1618731476280.wav,l iə-0 uz m aː-1,l uz m aː-2
+lieu-ma_1618731504764,audio_data/private_test/lieu-ma_1618731504764.wav,l iə-0 uz m aː-1,v uz m aː-5
+lieu-ma_1618731518740,audio_data/private_test/lieu-ma_1618731518740.wav,l iə-0 uz m aː-1,l iə-0 uz m aː-4
+lieu-ma_1618731531318,audio_data/private_test/lieu-ma_1618731531318.wav,l iə-0 uz m aː-1,l iə-0 uz m aː-5
+lieu-ma_1618731566884,audio_data/private_test/lieu-ma_1618731566884.wav,l iə-0 uz m aː-1,o-0 m aː-0
+dat-cang_1618732722025,audio_data/private_test/dat-cang_1618732722025.wav,ɗ ə-4 tz k aː-3 ŋz,ɗ ə-4 tz k aː-1 ŋz
+dat-cang_1618732730587,audio_data/private_test/dat-cang_1618732730587.wav,ɗ ə-4 tz k aː-3 ŋz,ɗ ə-4 tz k aː-4
+dat-cang_1618732740714,audio_data/private_test/dat-cang_1618732740714.wav,ɗ ə-4 tz k aː-3 ŋz,ɗ ə-4 tz k aː-3
+dat-cang_1618732752123,audio_data/private_test/dat-cang_1618732752123.wav,ɗ ə-4 tz k aː-3 ŋz,ɗ ə-4 tz k aː-4
+dat-cang_1618732759896,audio_data/private_test/dat-cang_1618732759896.wav,ɗ ə-4 tz k aː-3 ŋz,ɗ ə-4 tz k aː-5
+dat-cang_1618732767219,audio_data/private_test/dat-cang_1618732767219.wav,ɗ ə-4 tz k aː-3 ŋz,ɗ ə-4 tz k aː-0 ŋz
+loi-lai_1618732779139,audio_data/private_test/loi-lai_1618732779139.wav,l o-2 iz l aː-4 iz,l o-4 iz l aː-1 iz
+loi-lai_1618732787549,audio_data/private_test/loi-lai_1618732787549.wav,l o-2 iz l aː-4 iz,l o-2 iz l aː-0 iz
+loi-lai_1618732801240,audio_data/private_test/loi-lai_1618732801240.wav,l o-2 iz l aː-4 iz,n o-4 iz l aː-5 iz
+loi-lai_1618732824477,audio_data/private_test/loi-lai_1618732824477.wav,l o-2 iz l aː-4 iz,l o-2 iz l aː-4 iz
+loi-lai_1618732832728,audio_data/private_test/loi-lai_1618732832728.wav,l o-2 iz l aː-4 iz,l o-4 i-0 l aː-5 iz
+loi-lai_1618732843092,audio_data/private_test/loi-lai_1618732843092.wav,l o-2 iz l aː-4 iz,l o-2 iz l aː-0 iz
+TQA_7_NAM_S0045_276,audio_data/private_test/TQA_7_NAM_S0045_276.wav,k ə-0 uz tʰ əː-0 t͡ɕ ɔ-0 tʰ ə-4 iz ɓ aː-1 iz t͡ɕ i-0 mz k u-0 z ə-4 tz tʰ i-4 k̟z ɓ əː-1 t͡ɕ ɛ-0 v aː-1 ɓ əː-1 t͡ɕ ɛ-0 z ə-4 tz m aː-4 tz,k ə-0 uz tʰ əː-0 t͡ɕ ɔ-0 tʰ ə-4 iz ɓ ə-1 iz t͡ɕ i-0 mz k o-0 ŋmz z ə-4 tz tʰ i-4 k̟z ɓ əː-1 t͡ɕ ɛ-0 l aː-1 o-1 t͡ɕ ɛ-0 z ə-4 tz n aː-4 tz
+TQA_7_NAM_S0045_123,audio_data/private_test/TQA_7_NAM_S0045_123.wav,əː-0 tʰ e-4 k ə-5 uz tʰ i-1 tʰ i-4 k̟z l w aː-5 iz t͡ɕ i-0 mz n aː-1 uz,əː-0 iz t e-0 nz k ɔ-5 iz l i-1 tʰ i-4 k̟z h w aː-5 iz t͡ɕ i-0 nz n aː-4 uz
+TQA_7_NAM_S0045_182,audio_data/private_test/TQA_7_NAM_S0045_182.wav,h aː-0 iz k ə-5 uz ɓ ɛ-4 ɗ a-5 tz k ɔ-0 nz t͡ɕ i-0 mz v aː-1 uz m o-5 tz t͡ɕ iə-4 kz h o-5 pz z ə-4 tz ɗ ɛ-5 pz v aː-1 t͡ɕ o-0 nz k ə-4 tz tʰ ə-5 tz l ɔ-0 ŋmz t͡ɕ ɔ-5 ŋmz,h aː-0 iz k ə-5 uz ɓ ɛ-4 ɗ aː-5 tz k ɔ-0 nz t͡ɕ i-0 mz v aː-1 uz m o-5 tz t͡ɕ iə-4 kz h o-5 pz z ə-4 tz ɗ ɛ-5 pz v aː-1 t͡ɕ o-0 nz k ə-4 tz tʰ ə-5 tz l ɔ-0 ŋmz t͡ɕ ɔ-5 ŋmz
+TQA_7_NAM_S0045_109,audio_data/private_test/TQA_7_NAM_S0045_109.wav,t əː-4 h ɔ-3 iz tʰ aː-3 uz k ə-0 uz n a-1 iz ɲ ɛ-4,t əː-4 h ɔ-3 iz tʰ aː-3 uz t o-0 n a-1 iz ɲ ɛ-4
+TQA_7_NAM_S0045_130,audio_data/private_test/TQA_7_NAM_S0045_130.wav,s e-0 h ɔ-5 ɲ aː-1 t͡ɕ i-0 mz z i-4 uz z i-4 tz ɓ a-0 iz ɗ e-4 nz ɗ ə-5 uz əː-0 ɲ ɨ-2 ŋz ɓ w i-5 k ə-0 iz əː-0 k w eaː-0 ŋ̟z h o-1,s e-0 h ɔ-5 ɲ aː-1 t͡ɕ i-0 mz z i-0 z i-4 k̟z ɓ a-0 iz ɗ e-4 nz ɗ ə-5 uz əː-0 ɲ ɨ-2 ŋz ɓ o-5 iz k ə-0 iz k eaː-0 ŋ̟z h o-1
+TQA_7_NAM_S0045_110,audio_data/private_test/TQA_7_NAM_S0045_110.wav,k ə-5 uz h a-2 iz t i-1 mz ɲ ɨ-2 ŋz t ɨ-1 ŋ ɨ-2 t aː-3 v ɛ-3 ɗ ɛ-5 pz k uə-3 m a-5 tz h o-1 i-0 z əː-0 p aː-0 uz,k ə-5 uz h a-0 iz t i-1 mz ɲ ɨ-2 ŋz t ɨ-1 ŋ ɨ-2 t aː-1 v ɗ ɛ-5 pz k uə-3 m a-5 tz h o-1 i-0 l o-0 ɓ aː-0 uz
+DNL_Nu_6_S0007_51,audio_data/private_test/DNL_Nu_6_S0007_51.wav,s w o-4 ŋmz ɗ ə-0 iz t͡ɕ i-0 mz k ɔ-4 ɓ iə-4 tz ɓ əː-0 iz,s o-4 ŋmz ɗ tʰ i-0 mz k ɔ-4 k iə-4 tz ɗ əː-0 iz
+TQA_7_NAM_S0045_47,audio_data/private_test/TQA_7_NAM_S0045_47.wav,m ɨ-1 ŋz v w i-0 z o-1 iz l aː-5 iz ɗ i-0,m ɨ-1 ŋz v o-0 z o-1 iz l aː-5 iz ɗ i-0
+TQA_7_NAM_S0045_190,audio_data/private_test/TQA_7_NAM_S0045_190.wav,t͡ɕ i-0 mz t ɨ-5 z ɔ-0 ɓ a-0 iz ɲ a-3 iz t͡ɕ ɔ-0 ŋmz tʰ e-4 z əː-4 iz z o-5 ŋmz l əː-4 nz,t͡ɕ i-0 mz t ɨə-5 z ɔ-0 ɓ a-0 iz ɲ a-5 iz t͡ɕ ɔ-0 ŋmz tʰ e-4 z əː-4 iz z o-5 ŋmz l əː-4 nz
+TQA_7_NAM_S0045_113,audio_data/private_test/TQA_7_NAM_S0045_113.wav,t əː-4 h ɔ-3 iz k ə-5 uz,t əː-4 h aː-3 iz k ə-5 uz
+TQA_7_NAM_S0045_62,audio_data/private_test/TQA_7_NAM_S0045_62.wav,ɲ ɨ-2 ŋz k ə-0 uz tʰ əː-0 t aː-3 v ɛ-3 ɗ ɛ-5 pz k uə-3 k ə-0 iz k o-4 iz x i-0 s w ə-0 nz v e-1,ɲ ɨ-2 ŋz k ə-0 uz tʰ əː-0 t aː-3 v ɛ-4 ɗ ɛ-5 pz k uə-3 k ə-0 iz k o-4 iz x i-0 s w o-0 ə-0 nz v e-1
+TQA_7_NAM_S0045_242,audio_data/private_test/TQA_7_NAM_S0045_242.wav,m o-5 tz ɗ aː-1 nz k ɔ-1 ɓ a-0 iz,m o-5 tz ɗ aː-1 nz k ɔ-1 ɓ ə-5 k̟z
+TQA_7_NAM_S0045_137,audio_data/private_test/TQA_7_NAM_S0045_137.wav,s e-0 v ɛ-0 nz h o-1 ɲ ɨ-2 ŋz k ɔ-0 nz t͡ɕ i-0 mz k əː-0 p u-4 kpz h ɔ-4 tz l e-0 nz l eaː-0 ŋ̟z l eaː-3 ŋ̟z,s e-0 v ɛ-0 nz h o-1 ɲ ŋz k ɔ-0 nz t͡ɕ i-0 mz k o-0 uz t u-4 kpz h aː-4 tz l e-0 nz l eaː-0 ŋ̟z l a-1 ŋ̟z
+TQA_7_NAM_S0045_21,audio_data/private_test/TQA_7_NAM_S0045_21.wav,t əː-4 m əː-1 iz tʰ aː-3 uz k ə-5 uz h a-2 iz t͡ɕ aː-3 l əː-1 iz ɓ ɨ-4 kz t͡ɕ eaː-0 ŋ̟z tʰ ɨ-4 n a-0 mz ɗ i-0,t əː-4 m ɨə-0 iz tʰ aː-3 uz k o-0 aː-4 iz t͡ɕ əː-1 l əː-4 iz ɓ əː-4 t͡ɕ a-0 ŋ̟z tʰ n a-0 mz ɗ i-0
+TQA_7_NAM_S0045_282,audio_data/private_test/TQA_7_NAM_S0045_282.wav,ɓ o-1 k ə-0 uz ɓ o-4 m ɛ-5 tʰ a-0 iz ɲ a-0 uz ə-4 pz t͡ɕ ɨ-4 ŋz,ɓ o-1 k o-0 ŋmz ɓ o-4 m ɛ-5 tʰ a-0 iz ɲ aː-0 uz ə-4 pz t͡ɕ ɨ-4 ŋz
+TQA_7_NAM_S0045_247,audio_data/private_test/TQA_7_NAM_S0045_247.wav,k ɔ-4 ɓ aː-4 kz ɓ o-1 n o-0 ŋmz,k ɔ-4 ɓ aː-4 kz ɓ o-1 n o-0 ŋmz
+TQA_7_NAM_S0045_42,audio_data/private_test/TQA_7_NAM_S0045_42.wav,k ə-0 iz k aː-0 mz v aː-1 ŋz tʰ e-0 mz t͡ɕ aː-4 iz,k ə-0 iz k a-0 mz v aː-1 ŋz tʰ e-0 nz t͡ɕ aː-4 iz
+TQA_7_NAM_S0045_61,audio_data/private_test/TQA_7_NAM_S0045_61.wav,t əː-4 s ɛ-2 t͡ɕ aː-3 l əː-1 iz ɗ ə-0 iz l aː-1 k ə-0 uz k uə-3 t əː-4,t əː-4 s t͡ɕ aː-3 l əː-1 iz ɗ ə-0 iz l aː-1 k ə-0 uz k uə-3 t əː-4
+TQA_7_NAM_S0045_81,audio_data/private_test/TQA_7_NAM_S0045_81.wav,z a-0 uz s u-0 mz s w e-0 əː-0 z a-0 uz s u-0 mz s w e-0 əː-0 t͡ɕ e-0 nz ɓ aː-2 iz,z a-0 uz s o-0 ŋmz s e-0 əː-0 s ɔ-0 uz s o-0 ŋmz s w e-0 iz əː-0 t͡ɕ e-0 nz ɲ ɨ-0 ŋz ɓ aː-2 iz
+TQA_7_NAM_S0045_156,audio_data/private_test/TQA_7_NAM_S0045_156.wav,t͡ɕ i-0 mz s ɛ-3 s o-4 ŋmz əː-0 t͡ɕ e-0 nz k ə-0 iz n e-0 nz f aː-3 iz ɓ aː-4 mz v aː-1 uz k eaː-1 ŋ̟z k ə-0 iz ɓ a-1 ŋz k aː-3 h aː-0 iz t͡ɕ ə-0 nz t͡ɕ ɔ-0 x ɔ-3 iz ŋ aː-2,t͡ɕ i-0 s aː-3 s o-4 ŋmz əː-0 t͡ɕ e-0 nz k ə-0 iz n e-0 nz f aː-3 iz ɓ aː-4 mz v aː-1 uz k ŋ̟z k ə-0 iz ɓ a-1 ŋz k aː-3 h aː-0 iz t͡ɕ ə-0 nz t͡ɕ ɔ-0 x ɔ-3 iz ŋ aː-2 aː-4
+DNL_Nu_6_S0007_30,audio_data/private_test/DNL_Nu_6_S0007_30.wav,k aː-4 uz v aː-1 t͡ɕ i-0 mz s ɛ-3,k aː-4 v aː-1 t͡ɕ i-0 mz
+DNL_Nu_6_S0007_94,audio_data/private_test/DNL_Nu_6_S0007_94.wav,n e-4 uz ɲ ɨ-0 ɛ-0 mz tʰ ə-4 iz t ɨ-4 kz z ə-5 nz tʰ i-1 h a-2 iz l ə-4 iz ɓ ɔ-4 ŋmz v aː-1 tʰ o-3 iz tʰ ə-5 tz m eaː-5 ŋ̟z ɲ ɛ-4,n e-4 ɲ ɨ-0 ɛ-0 mz tʰ ə-4 iz t͡ɕ u-4 kz z a-5 ŋz tʰ i-1 aː-0 iz m e-4 ɓ ɔ-4 ŋmz v aː-1 tʰ o-3 tʰ ə-5 tz tʰ ɔ-3 ɓ aː-0 uz ɗ e-4
+TQA_7_NAM_S0045_153,audio_data/private_test/TQA_7_NAM_S0045_153.wav,v i-1 v ə-5 iz x i-0 k ə-1 nz ŋ i-3 n ɔ-4 k ɔ-0 m o-5 tz t͡ɕ ə-0 nz l e-0 nz aː-4 pz s aː-4 tz ɓ u-5 ŋmz h aː-0 iz t͡ɕ ə-0 nz k ɔ-1 tʰ a-0 iz ɲ a-0 uz k ɔ-0 l e-0 nz t͡ɕ ɔ-0 ɗ əː-2 m ɔ-3 iz,v i-1 v ə-5 iz x i-0 k ə-1 nz ŋ i-3 n ɔ-4 k ɔ-0 m o-5 tz t͡ɕ ə-0 nz l e-0 nz aː-4 pz s aː-4 tz ɓ o-5 ŋmz h aː-0 iz t͡ɕ ə-0 nz k ɔ-4 tʰ a-0 iz ɲ a-0 uz k ɔ-0 l e-0 nz t͡ɕ ɔ-0 ɗ əː-0 m ɔ-3 iz
+TQA_7_NAM_S0045_15,audio_data/private_test/TQA_7_NAM_S0045_15.wav,h i-1 ŋ̟z eaː-3 ŋ̟z s o-4 m o-5 tz l aː-1 k ɔ-0 nz t͡ɕ i-0 mz k eaː-4 ŋ̟z k u-5 tz,h i-1 ŋ̟z i-1 ŋ̟z s o-4 m o-5 tz l aː-1 k ɔ-0 nz t͡ɕ i-0 mz k ɛ-4 ŋ̟z k o-5
+DNL_Nu_6_S0007_32,audio_data/private_test/DNL_Nu_6_S0007_32.wav,n a-1 iz ɓ aː-5 nz t͡ɕ i-0 mz əː-0 iz,tʰ iz ɓ aː-5 nz t͡ɕ i-0 mz əː-0 iz
+TQA_7_NAM_S0045_147,audio_data/private_test/TQA_7_NAM_S0045_147.wav,m ɔ-3 t͡ɕ i-0 mz s ɛ-3 v aː-1 m ɔ-3 t͡ɕ i-0 mz ɓ o-1 k ə-0 uz h i-1 ŋ̟z t aː-0 mz z aː-4 kz ɲ ɔ-3 ŋ a-4 nz v aː-1 k ɨ-4 ŋz v i-1 t͡ɕ u-4 ŋmz a-0 nz h aː-5 tz ŋ u-2 k o-4 kpz,m ɔ-3 iz t͡ɕ i-0 mz s aː-3 v aː-1 m ɔ-3 t͡ɕ i-0 mz ɓ o-1 k ə-0 uz h i-1 ŋ̟z t aː-0 mz z aː-4 tz ɲ ɔ-3 ŋ a-4 nz v aː-1 uz k u-4 mz v i-1 t͡ɕ u-4 ŋmz aː-0 nz h aː-5 tz ŋ u-2 k o-4 kpz
+TQA_7_NAM_S0045_160,audio_data/private_test/TQA_7_NAM_S0045_160.wav,m o-2 iz ŋ ɨə-1 iz ɗ ɔ-5 kpz m o-5 tz ɗ w aː-5 nz k ə-5 uz ɗ ɔ-5 kpz t͡ɕ ɨə-4 kz ɗ i-0 h ə-0 nz,m o-0 iz v ɨə-1 ɗ ɔ-5 kpz m o-5 tz ɗ w aː-5 nz k ə-5 uz ɗ ɔ-5 kpz t͡ɕ ɨə-4 kz ɗ i-0 h ə-0 nz
+TQA_7_NAM_S0045_249,audio_data/private_test/TQA_7_NAM_S0045_249.wav,i-0 mz ɲ ɨ-0 t ɨə-5 ŋz ɗ aː-4,i-0 mz ɲ ɨ-0 t ɨə-5 ŋz ɗ aː-4
+TQA_7_NAM_S0045_212,audio_data/private_test/TQA_7_NAM_S0045_212.wav,v i-1 tʰ e-4 k aː-4 kz k ə-5 uz x o-0 ŋmz n e-0 nz ɓ a-4 tz t͡ɕ i-0 mz v aː-1 ŋ a-4 tz h w aː-0 m aː-1 x o-0 ŋmz ɗ e-3 i-0 t əː-4 iz z aː-4 t͡ɕ i-5 k uə-3 t͡ɕ u-4 ŋmz,v i-1 tʰ e-4 k aː-4 kz k ə-5 uz x o-0 ŋmz n e-0 nz ɓ aː-4 tz t͡ɕ i-0 mz v aː-1 ŋ a-4 tz h aː-0 m aː-1 x o-0 ŋmz ɗ e-3 t əː-4 iz z aː-4 t͡ɕ i-5 k uə-3 t͡ɕ u-4 ŋmz
+TQA_7_NAM_S0045_214,audio_data/private_test/TQA_7_NAM_S0045_214.wav,t əː-4 k u-2 ŋmz ɗ o-1 ŋmz i-0 v əː-4 iz i-0 k iə-4 nz k uə-3 k ə-5 uz,t əː-4 k u-2 ŋmz ɗ o-1 ŋmz i-0 v əː-4 iz i-0 k iə-4 nz k uə-3 k ə-5 uz
+TQA_7_NAM_S0045_290,audio_data/private_test/TQA_7_NAM_S0045_290.wav,t ɨə-4 ŋz t ɨə-4 ŋz ŋ w iə-2 nz t͡ɕ i-4 k̟z ɗ aː-2 z u-1 ŋmz ɓ o-1 k ə-0 uz ɗ ɨə-0 t i-0 nz ɣ ɔ-4 pz f ə-1 nz ɗ eaː-4 ŋ̟z tʰ a-4 ŋz ɲ iə-1 uz t͡ɕ ə-5 nz k w aː-0 nz t͡ɕ ɔ-5 ŋmz,t əː-4 t ŋ w iə-4 nz t͡ɕ i-4 k̟z ɗ aː-2 z u-1 ŋmz ɓ o-1 k ə-0 uz ɗ ɨə-0 t i-0 nz ɣ ɔ-4 pz f ə-1 nz ɗ eaː-4 ŋ̟z tʰ a-4 ŋz ɲ iə-1 uz t͡ɕ ə-5 nz k w aː-0 nz t͡ɕ ɔ-5 ŋmz
+TQA_7_NAM_S0045_8,audio_data/private_test/TQA_7_NAM_S0045_8.wav,t əː-4 ɗ o-4 k aː-4 kz k ə-5 uz h i-1 ŋ̟z eaː-3 ŋ̟z s o-4 s a-4 uz v aː-1 t͡ɕ i-0 mz ɣ i-1 v ə-5 iz,t əː-4 ɗ o-1 k aː-4 kz k ə-5 uz h i-1 ŋ̟z ɲ ŋ̟z s o-4 s a-4 uz m aː-1 t͡ɕ i-0 mz ɣ i-1 v ə-5 iz
+TQA_7_NAM_S0045_24,audio_data/private_test/TQA_7_NAM_S0045_24.wav,aː-0 h i-1 ŋ̟z eaː-3 ŋ̟z s o-4 s a-4 uz l aː-1 k ɔ-0 nz k w aː-5,aː-1 h i-1 ŋ̟z ŋ̟z s o-4 s ɔ-4 uz l aː-1 k ɔ-0 nz k w
+TQA_7_NAM_S0045_210,audio_data/private_test/TQA_7_NAM_S0045_210.wav,t əː-4 m w o-4 nz n ɔ-4 iz v əː-4 iz k aː-4 kz k ə-5 uz ə-4 iz,t əː-4 m w o-4 nz n ɔ-4 iz v əː-4 iz k aː-4 kz k ə-5 uz ə-4 iz
+DNL_Nu_6_S0007_80,audio_data/private_test/DNL_Nu_6_S0007_80.wav,ɲ ɨ-0 ŋz x i-3 l ɛ-0 uz t ɔ-4 tz m o-5 tz k aː-4 iz ɗ aː-2 tʰ a-4 ŋz,ɲ ɨ-0 ŋz tʰ h iə-3 l ɛ-0 t ɔ-4 tz m o-5 tz k aː-4 iz t aː-4 t a-4 ŋz t aː-0 tʰ a-4 ŋz
+TQA_7_NAM_S0045_273,audio_data/private_test/TQA_7_NAM_S0045_273.wav,ɓ ə-1 iz t͡ɕ i-0 mz k u-0 ɣ ə-5 tz ɣ u-1 k aː-0 h aː-4 tz,ɓ ə-1 iz t͡ɕ i-0 mz k o-0 ɣ ə-5 tz h o-1 k aː-0 h aː-4 tz
+TQA_7_NAM_S0045_204,audio_data/private_test/TQA_7_NAM_S0045_204.wav,h eaː-1 ŋ̟z ɗ o-5 ŋmz k uə-3 k aː-4 kz k ə-5 uz ɓ ɛ-4 ɣ ə-0 iz z aː-0 t͡ɕ w iə-5 nz ɣ i-1 ɗ a-0 uz l ɔ-1 ŋmz,h i-1 ŋ̟z ɗ o-5 ŋmz k uə-3 k aː-4 kz k ə-5 uz ɓ ɛ-4 ɣ ə-0 iz z aː-0 t͡ɕ w iə-5 nz ɣ i-1 ɗ a-0 uz l ɔ-1 ŋmz
+TQA_7_NAM_S0045_33,audio_data/private_test/TQA_7_NAM_S0045_33.wav,h ə-0 nz əː-0 iz k ə-5 uz ɗ ɔ-5 kpz t͡ɕ ɔ-0 t͡ɕ ɔ-0 ɓ ɔ-5 nz t əː-4 ŋ ɛ-0 ɓ aː-1 iz t͡ɕ i-0 mz ɛ-4 nz ɲ ɛ-4,h ə-0 nz əː-0 iz k ə-5 uz ɗ ɔ-5 kpz t͡ɕ ɔ-0 t ɓ ɔ-5 nz t əː-4 ŋ ɛ-0 ɓ aː-1 iz t͡ɕ i-0 mz ɛ-4 nz ŋ ɛ-0
+TQA_7_NAM_S0045_237,audio_data/private_test/TQA_7_NAM_S0045_237.wav,x w e-0 əː-0 iz k ə-5 uz ɗ ɔ-5 kpz t͡ɕ ɔ-0 ɓ ɔ-5 nz t əː-4 ŋ ɛ-0,x w e-0 əː-0 iz k ə-5 uz ɗ ɔ-5 kpz t͡ɕ ɔ-0 ɓ ɔ-5 nz t əː-4 ŋ ɛ-0
+TQA_7_NAM_S0045_140,audio_data/private_test/TQA_7_NAM_S0045_140.wav,ɓ e-0 t͡ɕ e-0 nz m a-5 tz h o-1 ɓ ə-1 iz tʰ iə-0 nz ŋ aː-0 t͡ɕ a-4 ŋz m w o-4 tz ɗ aː-0 ŋz ɓ əː-0 iz l o-5 iz,ɓ e-0 t͡ɕ e-0 nz m a-5 tz h o-1 ɓ ə-1 iz tʰ ɛ-0 nz ŋ aː-0 t͡ɕ a-4 ŋz m o-4 tz ɗ aː-0 ŋz ɓ əː-0 iz l o-5 iz
+TQA_7_NAM_S0045_23,audio_data/private_test/TQA_7_NAM_S0045_23.wav,h w aː-0 əː-0 iz ɗ e-4 nz l ɨə-5 tz k ə-5 uz z o-1 iz,x aː-0 iz ɗ e-4 nz l ə-5 tz k ə-5 uz z o-1 iz
+DNL_Nu_6_S0007_43,audio_data/private_test/DNL_Nu_6_S0007_43.wav,k aː-4 ɓ əː-0 iz z ɨə-4 iz s w o-4 iz,ɗ tz m ɨə-0 iz z əː-4 s w iz
+TQA_7_NAM_S0045_215,audio_data/private_test/TQA_7_NAM_S0045_215.wav,t əː-4 k u-2 ŋmz m w o-4 nz n ɔ-4 iz k aː-4 kz ɓ aː-5 nz x o-0 ŋmz n e-0 nz ɓ a-4 tz t͡ɕ i-0 mz v aː-1 ŋ a-4 tz h w aː-0,t əː-4 k ŋmz m o-4 nz n ɔ-4 iz k aː-4 kz ɓ aː-5 nz x o-0 ŋmz n e-0 nz ɓ a-4 tz t͡ɕ i-0 mz v aː-1 ŋ a-4 pz h w aː-0
+DNL_Nu_6_S0007_35,audio_data/private_test/DNL_Nu_6_S0007_35.wav,tʰ i-4 k̟z l a-4 mz tʰ i-4 k̟z l a-4 mz,t i-4 tz z a-4 mz t ə-4 tz z a-4 mz
+TQA_7_NAM_S0045_82,audio_data/private_test/TQA_7_NAM_S0045_82.wav,h w aː-0 x w ɛ-0 s a-4 kz n əː-0 iz n əː-0 iz,h aː-0 nz x w e-0 s a-4 pz n əː-0 iz n əː-0 iz
+TQA_7_NAM_S0045_240,audio_data/private_test/TQA_7_NAM_S0045_240.wav,ɓ əː-1 t͡ɕ ɛ-0 ɗ ɔ-4 nz x eaː-4 k̟z,ɓ əː-1 t͡ɕ ɛ-0 ɗ ɔ-4 nz x a-4 kz
+TQA_7_NAM_S0045_179,audio_data/private_test/TQA_7_NAM_S0045_179.wav,ɓ o-0 ŋmz k u-4 kpz h ɛ-4 uz l aː-3 ɗ i-0 v i-1 tʰ ɨə-0 ŋz s ɔ-4 tz,ɓ o-0 mz k u-4 kpz h uz l aː-5 ɗ i-0 v i-1 tʰ ɨə-0 ŋz s aː-4 tz
+TQA_7_NAM_S0045_13,audio_data/private_test/TQA_7_NAM_S0045_13.wav,t əː-4 v aː-1 k aː-4 kz k ə-5 uz k u-1 ŋmz k e-3 n o-4 iz t iə-4 pz t e-0 nz k uə-3 k aː-4 kz l w aː-1 iz t͡ɕ i-0 mz t͡ɕ ɔ-0 ŋmz ɓ ɨ-4 kz t͡ɕ eaː-0 ŋ̟z ɲ ɛ-4,t əː-4 v aː-1 k aː-4 kz k ə-5 uz k u-1 ŋmz k ə-4 iz n o-4 t iə-4 pz t e-0 nz k uə-3 k aː-4 kz l w aː-1 iz t͡ɕ i-0 mz t͡ɕ ɔ-0 ɓ ɨ-4 kz t͡ɕ eaː-0 ŋ̟z ɲ ɛ-4
+TQA_7_NAM_S0045_18,audio_data/private_test/TQA_7_NAM_S0045_18.wav,aː-0 h i-1 ŋ̟z eaː-3 ŋ̟z s o-4 ɓ aː-0 l aː-1 k ɔ-0 nz t͡ɕ i-0 mz z ɛ-3 k w aː-5 tz,aː-0 h i-1 ŋ̟z i-1 ŋ̟z s o-4 ɓ aː-0 l aː-1 k ɔ-0 nz t͡ɕ i-0 mz z aː-3 k w aː-5 tz
+TQA_7_NAM_S0045_161,audio_data/private_test/TQA_7_NAM_S0045_161.wav,t͡ɕ i-0 mz s əː-0 nz k aː-0 v aː-1 ɓ o-0 ŋmz k u-4 kpz t͡ɕ a-4 ŋz,t͡ɕ i-0 mz s əː-0 nz k aː-0 v aː-1 ɓ o-0 ŋmz k u-4 kpz t͡ɕ a-4 ŋz
+TQA_7_NAM_S0045_193,audio_data/private_test/TQA_7_NAM_S0045_193.wav,h ə-0 nz əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz z u-4 pz t əː-4 k ə-0 uz n a-1 iz ɲ ɛ-4,h ə-0 nz əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz z u-4 pz t əː-4 k ə-0 uz n a-1 iz ɲ ɛ-4
+TQA_7_NAM_S0045_59,audio_data/private_test/TQA_7_NAM_S0045_59.wav,ɲ ɨ-2 ŋz k ə-0 uz tʰ əː-0 t aː-3 v ɛ-3 ɗ ɛ-5 pz k uə-3 k ə-0 iz k o-4 iz x i-0 m uə-1 s w ə-0 nz v e-1,ɲ ŋz k ə-0 uz tʰ əː-0 t aː-3 v ɛ-5 ɗ ɛ-5 pz k uə-3 k ə-0 iz k o-4 x i-0 m o-1 s w ə-0 nz v e-1
+TQA_7_NAM_S0045_287,audio_data/private_test/TQA_7_NAM_S0045_287.wav,t͡ɕ u-4 ŋmz v ə-2 nz ɲ əː-4 ɗ ɨə-1 ŋz v e-1,t͡ɕ u-4 ŋmz v a-0 nz ɲ əː-4 ɗ ɨə-1 ŋz v e-1
+DNL_Nu_6_S0007_77,audio_data/private_test/DNL_Nu_6_S0007_77.wav,z əː-1 z aː-0 t͡ɕ əː-0 iz ɓ aː-4 uz k ɔ-0 nz z aː-0 s ə-0 nz t͡ɕ əː-0 iz v əː-4 iz k aː-4 kz ɓ aː-5 nz,z əː-1 t͡ɕ aː-0 t͡ɕ əː-0 iz ɓ aː-1 uz k ɔ-0 nz z aː-0 s ə-0 nz t͡ɕ əː-0 iz v əː-4 iz k aː-4 kz ɓ aː-5 nz
+TQA_7_NAM_S0045_106,audio_data/private_test/TQA_7_NAM_S0045_106.wav,h ɔ-5 ɲ aː-1 t͡ɕ i-0 mz ɗ u-3 k aː-4 kz l w aː-5 iz ɗ u-3 k aː-4 kz m a-1 uz s a-4 kz,h ɔ-5 ɲ aː-1 t͡ɕ i-0 mz ɗ i-3 k aː-4 kz l w aː-5 iz ɗ o-3 k aː-4 kz m aː-1 uz s a-4 kz
+TQA_7_NAM_S0045_188,audio_data/private_test/TQA_7_NAM_S0045_188.wav,t͡ɕ ɨə-4 kz x i-0 ɓ i-5 ɓ ɔ-3 v aː-1 uz l o-1 ŋmz t͡ɕ i-0 mz tʰ i-1 h w aː-0 s o-4 ŋmz tʰ e-4 n aː-1 uz,t͡ɕ ɨə-4 kz x i-0 ɓ i-5 ɓ ɔ-3 v aː-1 uz l o-1 ŋmz t͡ɕ i-0 mz v aː-1 h w aː-0 s o-4 ŋmz tʰ e-4 n aː-1 uz
+DNL_Nu_6_S0007_62,audio_data/private_test/DNL_Nu_6_S0007_62.wav,t͡ɕ i-0 mz ɓ a-0 iz t͡ɕ e-0 nz t͡ɕ əː-1 iz,t͡ɕ i-0 mz ɓ a-0 iz t͡ɕ e-0 nz t͡ɕ əː-1 iz
+TQA_7_NAM_S0045_157,audio_data/private_test/TQA_7_NAM_S0045_157.wav,v i-1 k iə-0 nz z u-1 ŋmz ɗ o-1 ŋmz tʰ əː-1 iz h aː-0 iz t͡ɕ ə-0 nz,v i-1 k w e-0 nz z ŋmz ɗ o-1 ŋmz tʰ əː-1 iz v i-0 t͡ɕ ə-0 nz
+DNL_Nu_6_S0007_49,audio_data/private_test/DNL_Nu_6_S0007_49.wav,k aː-4 ɓ əː-0 iz z ɨə-4 iz s w o-4 iz tʰ ə-4 iz t͡ɕ i-0 mz h ɔ-4 tz t͡ɕ e-0 nz k eaː-1 ŋ̟z,k aː-4 k e-0 z o-1 iz s əː-4 iz tʰ ə-4 iz t͡ɕ i-0 mz h ɔ-4 tz t͡ɕ i-0 nz k a-1 ŋ̟z
+TQA_7_NAM_S0045_170,audio_data/private_test/TQA_7_NAM_S0045_170.wav,tʰ aː-3 uz əː-0 iz k ə-5 uz ɗ ɔ-5 kpz ɗ w aː-5 nz t iə-4 pz tʰ ɛ-0 uz ɗ i-0,tʰ aː-3 əː-0 iz k ə-5 uz ɗ ɔ-5 kpz k w aː-4 nz t iə-4 pz tʰ ɛ-0 uz ɗ i-0
+TQA_7_NAM_S0045_294,audio_data/private_test/TQA_7_NAM_S0045_294.wav,x w e-0 əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz z u-4 pz t əː-4 ɲ ɨ-2 ŋz k ə-0 uz h ɔ-3 iz n a-1 iz ɲ ɛ-4,x w e-0 əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz z u-4 pz t əː-4 ɲ ɨ-2 ŋz k ə-0 uz h ɔ-3 iz n a-1 iz ɲ ɛ-4
+TQA_7_NAM_S0045_145,audio_data/private_test/TQA_7_NAM_S0045_145.wav,v i-1 s aː-0 uz m ɔ-3 k uə-3 k aː-4 kz l w aː-1 iz t͡ɕ i-0 mz x o-0 ŋmz z o-4 ŋmz ɲ a-0 uz,v i-1 s aː-0 uz m ɔ-3 k uə-3 k aː-4 kz l w aː-1 iz t͡ɕ i-0 mz x o-0 ŋmz z o-4 ŋmz ɲ ə-0 uz
+DNL_Nu_6_S0007_47,audio_data/private_test/DNL_Nu_6_S0007_47.wav,tʰ e-4 z o-1 iz h aː-0 iz ɓ aː-5 nz k u-1 ŋmz ɗ i-0 t͡ɕ əː-0 iz,tʰ e-4 z o-1 iz h aː-0 iz ɓ aː-5 nz k u-1 ŋmz ɗ i-0 t͡ɕ əː-0 iz
+TQA_7_NAM_S0045_223,audio_data/private_test/TQA_7_NAM_S0045_223.wav,tʰ e-4 t͡ɕ i-0 mz ɣ i-1 ɓ iə-4 tz ɗ ɨə-0 tʰ ɨ-0 v aː-1 l aː-1 ɓ iə-3 uz h iə-5 nz k uə-3 h w aː-1 ɓ i-1 ŋ̟z,tʰ e-4 s i-0 ŋ̟z ŋ i-1 ɓ iə-4 tz ɗ ɨə-0 tʰ ɨ-0 l aː-1 ɓ iə-3 uz h iə-5 nz k uə-3 h aː-1 ɓ i-1 ŋ̟z
+DNL_Nu_6_S0007_58,audio_data/private_test/DNL_Nu_6_S0007_58.wav,t͡ɕ i-0 mz ɓ a-0 iz t͡ɕ e-0 nz t͡ɕ əː-1 iz,t͡ɕ i-0 mz ɓ aː-4 uz t͡ɕ e-0 nz t͡ɕ əː-1 iz
+TQA_7_NAM_S0045_167,audio_data/private_test/TQA_7_NAM_S0045_167.wav,ɓ o-0 ŋmz k u-4 kpz ɗ aː-2 ŋ ɛ-0 tʰ ə-4 iz t iə-4 ŋz s əː-0 nz k aː-0 ɓ w o-1 nz tʰ aː-3 mz,ɓ o-0 ŋmz t u-4 tz ɗ aː-0 ŋ ɛ-0 tʰ ə-4 iz t iə-4 ŋz s ə-0 nz k aː-0 ɓ o-1 nz tʰ aː-3 mz
+DNL_Nu_6_S0007_16,audio_data/private_test/DNL_Nu_6_S0007_16.wav,n ɔ-4 aː-0 nz w i-3 z o-1 iz ɣ ɨ-3 iz t a-5 ŋz ɓ o-0 ŋmz h o-1 ŋmz t͡ɕ iə-4 kz x a-0 nz v aː-1 ŋz ɔ-4 ŋmz,n ɔ-4 a-0 nz z o-1 iz ɣ o-3 t aː-5 uz ɓ ɔ-0 ŋmz h ɔ-1 ŋmz k o-0 ŋmz h ɔ-5 kpz t͡ɕ iə-4 kz x a-0 ŋz v aː-1 ŋz o-4 ŋmz
+DNL_Nu_6_S0007_89,audio_data/private_test/DNL_Nu_6_S0007_89.wav,v aː-1 ɓ aː-4 uz k ɔ-0 nz ɗ aː-2 tʰ o-3 iz l aː-5 iz h e-4 tz s eaː-5 k̟z v aː-1 n ɔ-4 iz,v aː-1 iz t aː-4 mz k ɔ-0 nz ɗ aː-2 tʰ ŋmz l w aː-5 iz h e-4 tz s a-5 ŋ̟z h aː-1 n ɔ-4 iz
+TQA_7_NAM_S0045_100,audio_data/private_test/TQA_7_NAM_S0045_100.wav,m o-2 iz l ə-1 nz ɗ aː-5 iz ɓ aː-1 ŋz v o-2 k eaː-4 ŋ̟z l aː-5 iz f aː-4 tz z aː-0 ɲ ɨ-2 ŋz t iə-4 ŋz v i-0 v u-0 v i-0 v u-4 tz,m o-2 iz l ə-1 nz ɗ aː-5 iz ɓ aː-1 ŋz v o-2 k ŋ̟z l aː-5 iz f aː-4 tz z aː-0 ɲ ɨ-0 ŋz t iə-4 ŋz i-0 v v i-0 v u-4 tz
+TQA_7_NAM_S0045_189,audio_data/private_test/TQA_7_NAM_S0045_189.wav,t͡ɕ ɨə-4 kz x i-0 ɓ i-5 ɓ ɔ-3 v aː-1 uz l o-1 ŋmz,t͡ɕ ɨə-4 kz x i-0 ɓ i-5 ɓ ɔ-3 v aː-1 uz l o-1 ŋmz
+TQA_7_NAM_S0045_131,audio_data/private_test/TQA_7_NAM_S0045_131.wav,əː-0 k ə-5 uz t͡ɕ aː-3 l əː-1 iz ɗ i-0,əː-0 iz k uz t͡ɕ aː-3 l əː-1 iz ɗ i-0
+TQA_7_NAM_S0045_219,audio_data/private_test/TQA_7_NAM_S0045_219.wav,t͡ɕ i-0 mz ɓ aː-4 uz h iə-5 uz m uə-1 s w ə-0 nz s aː-0 ŋz l aː-1 t͡ɕ i-0 mz ɛ-4 nz,t͡ɕ i-0 mz ɓ aː-4 uz h iə-5 uz ɓ o-1 s w ə-0 nz s aː-0 ŋz l aː-1 t͡ɕ i-0 mz ɛ-4 nz
+TQA_7_NAM_S0045_198,audio_data/private_test/TQA_7_NAM_S0045_198.wav,ɗ iə-1 uz ɣ i-1 t͡ɕ ɔ-0 tʰ ə-4 iz k aː-4 kz k ə-5 uz ɓ ɛ-4 z ə-4 tz v o-0 t i-1 ŋ̟z ɗ o-4 iz v əː-4 iz t͡ɕ i-0 mz,ɗ iə-1 uz ɣ i-1 t͡ɕ ɔ-0 tʰ ə-4 iz k aː-4 kz k ə-5 uz ɓ ɛ-4 z ə-4 tz v o-0 t i-4 ŋ̟z ɗ o-4 iz v əː-4 iz t͡ɕ i-0 mz
+TQA_7_NAM_S0045_186,audio_data/private_test/TQA_7_NAM_S0045_186.wav,tʰ i-1 h o-0 mz n a-0 iz t͡ɕ a-4 kz n ɔ-4 v ə-2 nz ɗ aː-0 ŋz t a-4 mz n a-4 ŋz m a-5 tz t͡ɕ əː-1 iz,ɔ-4 tʰ i-1 h o-0 mz n a-0 iz t͡ɕ a-4 kz n ɔ-4 v nz ɗ aː-0 ŋz t a-4 mz n a-4 ŋz m ə-5 tz t͡ɕ əː-1 iz
+TQA_7_NAM_S0045_272,audio_data/private_test/TQA_7_NAM_S0045_272.wav,s e-0 n o-4 iz v əː-4 iz ɓ o-4 nz t͡ɕ u-4 ɓ ɔ-4 iz k aː-4 ɓ a-0 iz s w o-4 ŋmz z o-1 iz l aː-5 iz v u-5 tz ɓ a-0 iz l e-0 nz ɗ e-0 n ɔ-4 iz v əː-4 iz ɓ aː-0,s ɛ-0 n o-4 v əː-4 iz ɓ o-4 t͡ɕ o-4 ɓ ɔ-4 iz k aː-4 ɓ a-0 iz s o-4 ŋmz z o-1 iz l aː-5 iz v o-5 tz ɓ a-0 iz l e-0 nz ɗ e-0 n o-4 ŋmz v əː-4 iz ɓ aː-0
+DNL_Nu_6_S0007_25,audio_data/private_test/DNL_Nu_6_S0007_25.wav,t əː-4 tʰ ə-4 iz ɓ o-0 ŋmz h o-1 ŋmz ɗ ɨə-5 kz t iə-0 n a-4 ŋz aː-0 nz w i-3 k ə-5 uz aː-0,t əː-4 tʰ ə-4 iz ɓ o-0 ŋmz h o-1 ŋmz ɗ ɨə-5 kz h ɔ-5 kpz ŋ a-4 nz ɓ aː-0 nz k ə-5 uz aː-1
+TQA_7_NAM_S0045_16,audio_data/private_test/TQA_7_NAM_S0045_16.wav,tʰ aː-3 uz əː-0 iz t əː-4 m əː-1 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz ɓ ɨ-4 kz t͡ɕ eaː-0 ŋ̟z s o-4 h aː-0 iz,tʰ aː-3 uz əː-0 iz t əː-4 m əː-1 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz ɓ ə-4 kz t͡ɕ a-0 ŋ̟z s o-4 h aː-0 uz
+TQA_7_NAM_S0045_150,audio_data/private_test/TQA_7_NAM_S0045_150.wav,v i-1 s aː-0 uz k ɔ-4 tʰ ɨə-1 ŋz ɗ ɨ-4 ŋz ɓ a-1 ŋz m o-5 tz t͡ɕ ə-0 nz,v i-1 s aː-0 uz k ɔ-1 tʰ ɨə-1 ŋz ɗ ɨ-4 ŋz ɓ a-1 ŋz m o-5 tz t͡ɕ ə-0 nz
+TQA_7_NAM_S0045_112,audio_data/private_test/TQA_7_NAM_S0045_112.wav,m a-5 tz h o-1 k aː-1 ŋz k aː-1 ŋz s eaː-0 ŋ̟z tʰ e-0 mz m e-0 ŋ̟z m o-0 ŋmz,m a-5 tz h o-1 k aː-1 ŋz tʰ e-0 k aː-1 ŋz s a-0 ŋ̟z tʰ e-0 mz m ə-0 ŋ̟z m o-0 ŋmz
+TQA_7_NAM_S0045_37,audio_data/private_test/TQA_7_NAM_S0045_37.wav,h o-0 mz n a-0 iz l aː-1 ŋz m əː-3 h o-5 iz,h o-0 mz n a-0 iz v e-1 m əː-4 h o-5 iz
+TQA_7_NAM_S0045_146,audio_data/private_test/TQA_7_NAM_S0045_146.wav,m ɔ-3 k uə-3 t͡ɕ i-0 mz l iə-0 nz k w aː-0 nz ɗ e-4 nz tʰ ɨ-4 kz a-0 nz k uə-3 t͡ɕ u-4 ŋmz,m ɔ-3 k uə-3 t͡ɕ i-0 mz l nz k w aː-0 nz ɗ e-4 nz ə-4 kz a-0 nz k uə-3 t͡ɕ u-4 ŋmz
+TQA_7_NAM_S0045_79,audio_data/private_test/TQA_7_NAM_S0045_79.wav,ɓ o-5 f ə-5 nz t͡ɕ aː-3 l əː-1 iz t͡ɕ ɔ-0 k ə-0 uz əː-0 ɗ ə-0 uz l aː-1 ə-0 iz,ɓ o-5 f ə-5 nz t͡ɕ aː-3 l əː-1 iz t͡ɕ ɔ-0 k ə-0 uz əː-0 əː-0 ɗ ə-0 uz l aː-1 k ɔ-3
+TQA_7_NAM_S0045_88,audio_data/private_test/TQA_7_NAM_S0045_88.wav,t ɨ-1 t͡ɕ i-3 t ɨ-1 ŋ ɨ-2 t͡ɕ i-3 h w aː-5 tz ɗ o-5 ŋmz l aː-1 m əː-3 h o-5 iz l ɨə-5 nz ɓ a-0 iz z ə-2 nz l o-4 iz z u-3 t͡ɕ aː-0 uz v ə-2 iz,t t͡ɕ i-3 t ɨ-1 ŋ ɨ-0 t͡ɕ h w aː-5 tz ɗ o-5 ŋmz l aː-1 m h o-5 iz l ɨə-5 nz ɓ a-0 iz z nz l o-4 iz z u-4 t͡ɕ aː-0 uz v ə-0 iz
+TQA_7_NAM_S0045_194,audio_data/private_test/TQA_7_NAM_S0045_194.wav,v i-1 s aː-0 uz t iə-4 ŋz h aː-4 tz k uə-3 t͡ɕ i-0 mz t͡ɕ əː-3 n e-0 nz ɓ w o-1 nz tʰ aː-3 mz,v i-1 s aː-0 uz t iə-4 ŋz h a-4 tz k uə-3 t͡ɕ i-0 mz t͡ɕ ɔ-3 n e-0 nz ɓ w o-1 nz tʰ aː-3
+TQA_7_NAM_S0045_271,audio_data/private_test/TQA_7_NAM_S0045_271.wav,ɓ aː-4 kz ɓ o-1 n o-0 ŋmz ɗ ɨ-4 ŋz i-0 mz ɲ ɨ-0 t ɨə-5 ŋz ɗ aː-4,ɓ aː-4 kz ɓ o-1 l o-0 ŋmz ɗ u-4 ŋz i-0 mz ɲ ɨ-0 tʰ o-5 ŋmz ɗ aː-4
+TQA_7_NAM_S0045_162,audio_data/private_test/TQA_7_NAM_S0045_162.wav,ɓ e-0 nz ɓ əː-1 z aː-1 uz z ɨə-2 ɗ aː-4 mz k ɔ-3 z aː-5 iz k ɔ-4 ɓ o-0 ŋmz k u-4 kpz t͡ɕ a-4 ŋz,ɓ e-0 nz ɓ əː-1 z aː-1 uz z ɗ aː-4 mz k ɔ-3 z aː-5 iz k ɔ-4 ɓ o-0 ŋmz k u-4 kpz t͡ɕ a-4 ŋz
+TQA_7_NAM_S0045_67,audio_data/private_test/TQA_7_NAM_S0045_67.wav,k aː-4 kz k ə-5 uz m w o-4 nz t͡ɕ i-0 mz ɛ-4 nz n ɔ-4 iz ɣ i-1 x i-0 m uə-1 s w ə-0 nz v e-1,k aː-4 kz k ə-5 uz m o-4 nz t͡ɕ i-0 mz ɛ-4 n ɔ-4 iz ɣ i-1 x i-0 m o-1 s w ə-0 nz v e-1
+DNL_Nu_6_S0007_81,audio_data/private_test/DNL_Nu_6_S0007_81.wav,ɓ aː-4 uz k ɔ-0 nz z ə-4 tz t ɨ-4 kz,ɓ aː-4 k ɔ-0 nz ɓ aː-4 uz k ɔ-0 nz z ə-4 tz
+TQA_7_NAM_S0045_268,audio_data/private_test/TQA_7_NAM_S0045_268.wav,tʰ aː-3 uz əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz ɗ i-0,tʰ aː-4 uz əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz ɗ i-0
+DNL_Nu_6_S0007_60,audio_data/private_test/DNL_Nu_6_S0007_60.wav,x o-0 ŋmz l ɔ-0 t͡ɕ i-0 mz əː-0 iz,k əː-0 ŋz l aː-0 t͡ɕ i-0 ɓ əː-0 iz
+TQA_7_NAM_S0045_1,audio_data/private_test/TQA_7_NAM_S0045_1.wav,k ə-5 uz əː-0 iz t͡ɕ u-4 ŋmz m i-1 ŋ̟z k u-1 ŋmz tʰ i-0 ɣ ɔ-5 iz t e-0 nz ɲ ɨ-2 ŋz l w aː-1 iz t͡ɕ i-0 mz k ɔ-4 t e-0 nz t͡ɕ ɔ-0 ŋmz ɓ ɨ-4 kz t͡ɕ eaː-0 ŋ̟z n a-1 iz ɲ ɛ-4,uz əː-0 iz t͡ɕ u-4 ŋmz m i-1 ŋ̟z k u-1 ŋmz tʰ i-0 ɣ ɔ-5 iz t e-0 ɲ ɨ-2 ŋz l w aː-1 iz t͡ɕ i-0 mz k ɔ-4 t e-0 nz t͡ɕ ɔ-0 nz ɓ u-4 kpz t͡ɕ eaː-0 ŋ̟z n a-1 iz ɲ ɛ-4
+TQA_7_NAM_S0045_232,audio_data/private_test/TQA_7_NAM_S0045_232.wav,k aː-4 kz l w aː-1 iz t͡ɕ i-0 mz k ɔ-4 z ə-4 tz ɲ iə-1 uz l əː-5 iz i-4 k̟z m aː-0 ŋz l aː-5 iz t͡ɕ ɔ-0 k ɔ-0 nz ŋ ɨə-1 iz ɲ ɨ-0 z u-4 pz ɲ ə-0 nz z ə-0 nz ɓ aː-3 uz v e-5 m uə-1 m aː-1 ŋz,k aː-4 kz l w aː-1 iz t͡ɕ i-0 mz k ɔ-4 z ə-4 tz ɲ iə-1 uz l iz i-0 m aː-0 ŋz l aː-5 iz t͡ɕ ɔ-0 k ɔ-0 nz ŋ ɨə-1 iz ɲ ɨ-0 z u-4 pz n ə-0 ŋz z ə-0 nz ɓ aː-3 uz v ə-5 m uə-1 m aː-1 ŋz
+TQA_7_NAM_S0045_279,audio_data/private_test/TQA_7_NAM_S0045_279.wav,ɓ o-1 k ə-0 uz ɗ ɨə-5 kz k ɔ-0 nz ŋ ɨə-1 iz ɗ ɨə-0 v e-1 n w o-0 iz t ɨ-1 k eaː-4 k̟z ɗ ə-0 iz n a-0 mz ŋ i-1 nz n a-0 mz,ɓ o-1 k ə-0 uz ɗ ɨə-5 kz k ɔ-0 nz ŋ ɨə-1 iz ɗ ɨə-0 v e-1 n o-0 iz t ɨ-1 k eaː-4 k̟z t e-0 n a-0 mz ŋ i-1 nz n a-0 mz
+DNL_Nu_6_S0007_97,audio_data/private_test/DNL_Nu_6_S0007_97.wav,l ə-1 nz s a-0 uz ɛ-0 mz m aː-1 k ɔ-4 v ɛ-3 m a-5 tz t ɨ-4 kz z ə-5 nz ɛ-0 mz s ɛ-2 tʰ o-3 iz ɓ ɔ-4 ŋmz aː-0,tʰ ə-1 s ɔ-0 uz ɛ-0 mz l aː-1 k ɔ-4 ɗ o-5 l t u-4 kz s a-0 uz x ɛ-0 mz s tʰ o-3 ɓ aː-4 uz m aː-5
+DNL_Nu_6_S0007_55,audio_data/private_test/DNL_Nu_6_S0007_55.wav,o-0 iz ɓ aː-5 nz k aː-4 əː-0 iz,o-0 iz ɓ ə-5 nz k aː-4 əː-0 iz
+TQA_7_NAM_S0045_93,audio_data/private_test/TQA_7_NAM_S0045_93.wav,ɲ ɨ-2 ŋz k əː-0 nz z ɔ-4 ɲ ɛ-5 l aː-1 m a-5 tz n ɨə-4 kz h o-1 i-0 z əː-0 p aː-0 t͡ɕ aː-0 uz m i-1 ŋ̟z z u-0 ŋmz ɗ o-5 ŋmz,ɲ ɨ-2 ŋz k ɔ-0 nz z ɔ-4 ɲ ɛ-5 l aː-1 m a-5 tz n ɨə-4 kz h o-1 i-0 z ɔ-0 t aː-0 t͡ɕ aː-0 uz m i-1 ŋ̟z z o-0 ŋmz ɗ o-5 ŋmz
+DNL_Nu_6_S0007_61,audio_data/private_test/DNL_Nu_6_S0007_61.wav,k aː-4 ɓ əː-0 iz z ɨə-4 iz s w o-4 iz,ɓ əː-0 z ɨə-1 s o-4 iz
+TQA_7_NAM_S0045_63,audio_data/private_test/TQA_7_NAM_S0045_63.wav,k ɔ-3 m ɔ-5 kpz s eaː-0 ŋ̟z t͡ɕ ə-0 nz ɗ e-0,k ɔ-3 m ɔ-5 kpz s eaː-0 ŋ̟z t͡ɕ ə-0 nz ɗ e-0
+DNL_Nu_6_S0007_74,audio_data/private_test/DNL_Nu_6_S0007_74.wav,t əː-4 k ɔ-4 ɓ aː-5 nz aː-0 ɓ aː-5 nz k e-3 ɗ i-0,t əː-4 k ɔ-4 ɓ aː-5 nz aː-1 ɓ aː-5 nz k e-3 ɗ i-0
+TQA_7_NAM_S0045_217,audio_data/private_test/TQA_7_NAM_S0045_217.wav,t əː-4 ɗ o-4 ɲ ɛ-4 t͡ɕ i-0 mz ɣ i-1 ɓ aː-4 uz h iə-5 uz m uə-1 s w ə-0 nz s aː-0 ŋz,t əː-4 ɗ o-1 ɲ ɛ-4 t͡ɕ i-0 nz z i-1 tz ɓ aː-4 uz h iə-5 uz m o-1 s w ə-0 nz s aː-0 ŋz
+TQA_7_NAM_S0045_149,audio_data/private_test/TQA_7_NAM_S0045_149.wav,k ɔ-1 nz t͡ɕ i-0 mz ɨ-0 ŋz k ɔ-4 m ɔ-3 v ɨə-1 k ɨ-4 ŋz v ɨə-1 s a-4 kz ɗ e-3 ɓ a-4 tz v aː-1 s ɛ-4 k ɔ-0 nz m o-1 iz,k ɔ-1 nz t͡ɕ i-0 mz ɨ-0 ŋz k ɔ-4 m ɔ-3 v ɨə-1 k u-4 ŋmz mz v s a-4 kz ɗ e-3 ɓ a-4 tz v aː-1 s ɛ-4 k ɔ-0 nz m o-1 iz
+TQA_7_NAM_S0045_40,audio_data/private_test/TQA_7_NAM_S0045_40.wav,k ɔ-3 m ɔ-5 kpz s eaː-0 ŋ̟z t͡ɕ ə-0 nz ɗ e-0,k m ɔ-5 uz s eaː-0 ŋ̟z t͡ɕ ə-0 nz ɗ e-0
+TQA_7_NAM_S0045_201,audio_data/private_test/TQA_7_NAM_S0045_201.wav,ɓ e-0 ɗ o-4 iz v əː-4 iz h w aː-0 h aː-0 iz k ə-5 uz l aː-1 mz s aː-0 uz,ɓ e-0 ɗ o-4 iz v əː-4 iz h w h aː-0 iz k ə-5 uz k ə-1 mz z aː-0 uz
+TQA_7_NAM_S0045_92,audio_data/private_test/TQA_7_NAM_S0045_92.wav,t͡ɕ i-0 mz z ɨ-1 ŋz t ə-0 iz ŋ w iə-0 nz,t͡ɕ i-0 nz z ɨ-1 ŋz t ə-0 iz ŋ w e-0 nz
+TQA_7_NAM_S0045_119,audio_data/private_test/TQA_7_NAM_S0045_119.wav,tʰ iə-0 nz ŋ aː-0 k ɔ-4 ɓ o-5 l o-0 ŋmz t͡ɕ a-4 ŋz m w o-4 tz t͡ɕ iə-4 kz k o-3 z aː-1 iz tʰ ɨə-1 ŋz s w iə-0 nz ɓ əː-0 iz l o-5 iz k w eaː-0 ŋ̟z h o-1,tʰ iə-0 nz ŋ aː-0 k ɔ-4 ɓ o-5 l o-0 ŋmz t͡ɕ a-4 ŋz m o-4 tz t͡ɕ iə-4 kz k o-3 z aː-1 iz tʰ ɨə-1 ŋz s w iə-0 nz ɓ əː-0 iz l ə-5 iz k w eaː-0 ŋ̟z h o-1
+TQA_7_NAM_S0045_65,audio_data/private_test/TQA_7_NAM_S0045_65.wav,k ə-0 iz k aː-0 mz v aː-1 ŋz tʰ e-0 mz t͡ɕ aː-4 iz,k ə-0 iz k aː-0 mz v aː-1 ŋz tʰ e-0 nz t͡ɕ aː-4 iz
+DNL_Nu_6_S0007_18,audio_data/private_test/DNL_Nu_6_S0007_18.wav,tʰ e-4 l aː-1 m ə-1 mz k ə-0 iz ɗ o-5 iz ɗ ə-4 tz ɲ o-0 l e-0 nz,tʰ e-4 n aː-1 ɓ a-1 ŋz k ə-0 iz t o-5 iz ɗ ə-4 tz ɲ o-0 l e-0 nz
+DNL_Nu_6_S0007_98,audio_data/private_test/DNL_Nu_6_S0007_98.wav,ɓ aː-5 nz v ɨə-1 ŋ ɛ-0 s ɔ-0 ŋmz k ə-0 uz k ə-0 uz t͡ɕ w iə-5 nz t əː-4 k e-3 ɗ u-4 ŋmz x o-0 ŋmz,ɓ aː-5 nz v ɨə-1 ŋ ɛ-0 s ɔ-0 ŋmz k ə-0 uz k ə-0 uz t͡ɕ w iə-5 nz t əː-4 k i-1 t u-4 x o-0 ŋmz
+DNL_Nu_6_S0007_4,audio_data/private_test/DNL_Nu_6_S0007_4.wav,ɗ e-3 t əː-4 ɗ ɔ-5 kpz t͡ɕ ɨə-4 kz ɓ aː-5 nz ɲ aː-0,ɗ e-3 t əː-4 ɗ ɔ-5 kpz t͡ɕ ɨə-4 kz ɓ aː-5 nz ɲ aː-0
+DNL_Nu_6_S0007_83,audio_data/private_test/DNL_Nu_6_S0007_83.wav,t͡ɕ ɔ-0 ŋmz k w o-5 kpz tʰ i-0 v ə-5 tz t a-0 iz ɣ ə-4 uz k ɔ-0 nz tʰ a-4 ŋz,t͡ɕ ɔ-0 ŋmz k o-5 kpz tʰ i-0 v ə-5 t a-0 iz z ə-4 uz k ɔ-0 nz tʰ a-4 ŋz
+DNL_Nu_6_S0007_68,audio_data/private_test/DNL_Nu_6_S0007_68.wav,ɗ u-4 ŋmz z o-1 iz ɗ ə-4 iz ɓ aː-5 nz aː-0,ɗ u-4 ŋmz z o-1 iz ɗ ə-4 iz m aː-5 aː-1
+TQA_7_NAM_S0045_267,audio_data/private_test/TQA_7_NAM_S0045_267.wav,ɓ aː-1 iz tʰ əː-0 t aː-3 z aː-4 ŋz v ɛ-3 k uə-3 m o-2 iz l w aː-1 iz t͡ɕ i-0 mz ɗ e-4 nz ɓ əː-1 t͡ɕ ɛ-0 x aː-4 kz ɲ a-0 uz ɲ ɨ-0 tʰ e-4 n aː-1 uz,ɓ aː-1 iz tʰ əː-0 t aː-3 z aː-4 ŋz v k uə-3 m o-2 iz l w aː-1 iz t͡ɕ i-0 mz ɗ e-4 nz ɓ əː-1 t͡ɕ aː-0 x aː-4 kz ɲ a-0 uz ɲ ɨ-0 tʰ e-4 n aː-1 uz
+TQA_7_NAM_S0045_52,audio_data/private_test/TQA_7_NAM_S0045_52.wav,t͡ɕ ɔ-5 nz i-0 ɗ u-4 ŋmz,t͡ɕ ɔ-0 i-0 ɗ u-4 ŋmz
+TQA_7_NAM_S0045_83,audio_data/private_test/TQA_7_NAM_S0045_83.wav,s e-4 pz k aː-4 kz t ɨ-1 ŋ ɨ-2 s a-0 uz v aː-1 uz m o-5 tz ɲ ɔ-4 mz tʰ i-4 k̟z h əː-5 pz,s e-4 pz k aː-4 kz t əː-4 ŋ ɨ-2 s a-0 uz v aː-1 v o-5 tz ɲ ɔ-4 mz tʰ i-4 k̟z h ə-5 pz
+DNL_Nu_6_S0007_104,audio_data/private_test/DNL_Nu_6_S0007_104.wav,t͡ɕ ɔ-0 ŋmz k w o-5 kpz tʰ i-0 l ɛ-0 uz k ə-0 iz aː-0 iz tʰ a-4 ŋz,t͡ɕ ɔ-0 ŋmz k o-5 tz tʰ i-0 l ɛ-0 uz k ə-0 iz aː-0 iz tʰ a-4 ŋz
+TQA_7_NAM_S0045_278,audio_data/private_test/TQA_7_NAM_S0045_278.wav,ɓ o-1 k ə-0 uz t u-0 ŋmz k eaː-4 ŋ̟z t o-3 t iə-0 nz ɓ o-1 k ə-0 uz ɲ aː-1 l aː-1 l w aː-1 iz ɓ o-1 k ə-0 uz n w i-4 t͡ɕ w iə-0 nz l aː-1 mz t o-3 t͡ɕ e-0 nz v eaː-4 k̟z ɗ aː-4,ɓ o-1 k ə-0 uz t o-0 ŋmz k aː-4 iz t o-3 t iə-0 nz ɓ o-1 k ə-0 uz ɲ aː-1 l aː-1 l w aː-1 iz ɓ o-1 k o-0 ŋmz m u-4 t͡ɕ w iə-0 nz l aː-1 mz t o-4 t͡ɕ e-0 nz v eaː-4 k̟z ɗ aː-4
+DNL_Nu_6_S0007_3,audio_data/private_test/DNL_Nu_6_S0007_3.wav,t͡ɕ u-4 ŋmz m i-1 ŋ̟z k u-1 ŋmz ɗ ɔ-5 kpz ɓ aː-1 iz h aː-5 tz n a-4 ŋz ɓ ɛ-4 k ɔ-0 nz ɲ ɛ-4,t͡ɕ u-4 m i-1 ŋ̟z k u-1 ŋmz ɗ ɔ-5 kpz ɓ aː-1 iz h aː-5 tz n a-4 ŋz ɗ e-4 k ɔ-0 nz ɲ
+DNL_Nu_6_S0007_76,audio_data/private_test/DNL_Nu_6_S0007_76.wav,tʰ o-3 iz ɓ ɔ-4 ŋmz,tʰ o-3 iz ɗ ɔ-4 ŋmz
+TQA_7_NAM_S0045_39,audio_data/private_test/TQA_7_NAM_S0045_39.wav,z o-1 iz m uə-1 s w ə-0 nz k u-2 ŋmz v e-1,z o-3 m s w ə-0 nz k u-1 ŋmz v e-1
+TQA_7_NAM_S0045_172,audio_data/private_test/TQA_7_NAM_S0045_172.wav,ɗ ɛ-0 mz v e-1 ɓ ɔ-3 v aː-1 uz l o-1 ŋmz s əː-0 nz k aː-0 k ɔ-0 nz,ɗ ɛ-0 mz v e-1 ɓ ɔ-3 ɓ ɔ-1 l o-1 ŋmz s əː-0 nz k aː-0 k ɔ-0 nz t͡ɕ
+TQA_7_NAM_S0045_17,audio_data/private_test/TQA_7_NAM_S0045_17.wav,h i-1 ŋ̟z eaː-3 ŋ̟z s o-4 h aː-0 iz l aː-1 k ɔ-0 nz t͡ɕ i-0 mz k u-0 ɣ a-4 iz x w e-0 əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz ɗ i-0,h i-1 ŋ̟z ŋ̟z s o-4 x aː-0 iz l aː-1 k ɔ-0 nz t͡ɕ i-0 mz ɣ a-4 iz k w e-0 əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz ɗ
+TQA_7_NAM_S0045_283,audio_data/private_test/TQA_7_NAM_S0045_283.wav,x i-0 t͡ɕ i-0 mz n ɔ-0 nz m əː-4 iz z aː-0 ɗ əː-1 iz ɓ o-4 m ɛ-5 x o-0 ŋmz m əː-4 mz m o-1 iz m aː-1 m əː-4 mz s ɨə-2 t͡ɕ ɨə-4 t͡ɕ ɔ-0 ŋmz z iə-1 uz t͡ɕ ɔ-0 k ɔ-0 nz,x i-0 t͡ɕ i-0 mz n aː-0 nz m əː-4 iz z aː-0 ɗ əː-1 iz ɓ m ɛ-5 x o-0 ŋmz ɓ əː-4 mz m o-1 iz m aː-1 ɓ əː-4 mz s t͡ɕ ɨə-4 t͡ɕ a-0 mz z iə-1 uz t͡ɕ ɔ-0 k ɔ-0 nz
+DNL_Nu_6_S0007_70,audio_data/private_test/DNL_Nu_6_S0007_70.wav,tʰ ɛ-0 uz t əː-4 tʰ i-1 t͡ɕ i-0 mz ɓ a-0 iz t͡ɕ e-0 nz ɓ ə-1 uz t͡ɕ əː-1 iz,tʰ ɛ-0 uz t h i-1 ŋ̟z t͡ɕ i-0 mz ɓ a-0 iz t͡ɕ e-0 nz t͡ɕ əː-1 iz
+TQA_7_NAM_S0045_165,audio_data/private_test/TQA_7_NAM_S0045_165.wav,k u-4 kpz s u-0 ŋmz s ɨə-4 ŋz x o-0 nz t aː-3 t͡ɕ i-0 mz v ɛ-4 uz v ɔ-0 nz m aː-2 iz z o-1 iz m əː-4 iz ɓ a-0 iz v e-1 v e-1 t͡ɕ əː-1 iz s eaː-0 ŋ̟z tʰ a-3 mz,k kpz s o-0 ŋmz s əː-4 ŋz x o-0 nz t aː-3 t͡ɕ i-1 mz v ɛ-4 v ɔ-0 nz m aː-4 iz z o-1 iz m əː-4 iz ɓ a-0 iz v e-1 ɓ o-5 uz t͡ɕ əː-1 iz s eaː-0 ŋ̟z tʰ aː-3 ŋz
+TQA_7_NAM_S0045_185,audio_data/private_test/TQA_7_NAM_S0045_185.wav,k ɔ-1 nz ɓ o-0 ŋmz h w aː-0 k u-4 kpz v aː-1 k aː-4 kz k ə-5 uz ɗ ɨ-1 ŋz ŋ a-4 tz n ɔ-4,k ɔ-1 nz ɓ o-0 ŋmz h w aː-0 z aː-4 l aː-1 k aː-4 kz k ə-5 uz ɗ ɨ-1 ŋz m a-4 tz n ɔ-4
+DNL_Nu_6_S0007_8,audio_data/private_test/DNL_Nu_6_S0007_8.wav,n ɔ-4 aː-0 nz w i-3 z o-1 iz ɣ ɨ-3 iz t a-5 ŋz ɓ o-0 ŋmz h o-1 ŋmz t͡ɕ iə-4 kz x a-0 nz v aː-1 ŋz ɔ-4 ŋmz,l ɔ-4 tʰ aː-0 ŋz k uə-3 z o-5 tz ŋ ɨə-1 iz t aː-5 kz ɓ o-0 ŋmz tʰ o-1 ŋmz t͡ɕ iə-4 x o-0 ŋmz z aː-1 ə-4 ŋmz
+TQA_7_NAM_S0045_168,audio_data/private_test/TQA_7_NAM_S0045_168.wav,tʰ i-1 z aː-0 s əː-0 nz k aː-0 ɗ aː-2 ɓ i-5 ɲ o-4 tz t͡ɕ ɔ-0 ŋmz l o-1 ŋmz,tʰ i-1 z aː-0 s ə-0 nz k aː-0 ɗ aː-2 ɓ i-5 ɲ o-4 tz t͡ɕ ɔ-0 ŋmz l o-1 ŋmz
+TQA_7_NAM_S0045_3,audio_data/private_test/TQA_7_NAM_S0045_3.wav,t əː-4 m əː-1 iz h ə-0 nz t͡ɕ aː-3 l əː-1 iz,t əː-4 m o-1 iz h ə-0 nz t͡ɕ aː-3 l əː-1 iz
+DNL_Nu_6_S0007_24,audio_data/private_test/DNL_Nu_6_S0007_24.wav,tʰ ɛ-0 uz ɓ aː-5 nz ɓ o-0 ŋmz h o-1 ŋmz ɗ ɨə-5 kz n a-4 ŋz aː-0 nz w i-3 h a-0 iz z u-4 pz h aː-5 tz l aː-4 k ə-0 iz n a-3 iz m ə-1 mz,z ɛ-0 ɓ aː-5 nz ɓ ɔ-0 ŋmz h o-1 ŋmz ɗ ɨə-5 kz tʰ aː-3 h aː-5 nz n aː-1 mz a-0 nz tʰ ŋ̟z h a-0 iz z u-4 h aː-5 l aː-4 k ə-0 iz l a-1 iz n a-4 mz
+TQA_7_NAM_S0045_248,audio_data/private_test/TQA_7_NAM_S0045_248.wav,ɓ ə-1 uz t͡ɕ əː-1 iz m e-0 ŋ̟z m o-0 ŋmz,ɗ ŋz ɲ i-1 nz m ə-4 iz m ɔ-0 ŋmz
+TQA_7_NAM_S0045_228,audio_data/private_test/TQA_7_NAM_S0045_228.wav,t͡ɕ i-4 ŋ̟z l aː-1 t͡ɕ i-0 mz k u-4 m ɛ-1 uz,t͡ɕ i-4 ŋ̟z l aː-1 t͡ɕ i-0 mz k u-4 m ɛ-1 uz
+TQA_7_NAM_S0045_203,audio_data/private_test/TQA_7_NAM_S0045_203.wav,m aː-1 k ə-5 uz k ə-1 nz ɓ iə-4 tz z a-1 ŋz ɓ o-0 ŋmz h w aː-0 ɗ aː-0 ŋz t͡ɕ əː-3 n e-0 nz ɗ ə-4 tz ɗ ɛ-5 pz,aː-0 m aː-1 x o-0 ŋmz k ə-1 nz ɓ iə-4 tz ɓ ɔ-0 ŋmz h aː-0 ɗ aː-0 ŋz t͡ɕ ɔ-3 n e-0 nz z ə-4 tz ɗ ɛ-5 pz
+TQA_7_NAM_S0045_218,audio_data/private_test/TQA_7_NAM_S0045_218.wav,h ə-0 nz k ə-5 uz t͡ɕ aː-3 l əː-1 iz z u-4 pz t əː-4,h ə-0 nz k ə-5 uz t͡ɕ aː-3 l əː-1 iz z u-4 pz t əː-4
+TQA_7_NAM_S0045_86,audio_data/private_test/TQA_7_NAM_S0045_86.wav,t əː-4 s a-4 pz s e-4 pz ɲ ɨ-0 s a-0 uz,k əː-4 s ɛ-2 s ə-4 pz s e-4 pz ɲ ɨ-0 s a-0 uz
+TQA_7_NAM_S0045_34,audio_data/private_test/TQA_7_NAM_S0045_34.wav,ɗ ɨə-5 kz tʰ o-0 iz t əː-4 ɗ ɔ-5 kpz ɲ ɛ-4,ɗ ɨə-5 kz tʰ o-0 iz t əː-4 ɗ ɔ-5 kpz ɲ ɛ-4
+DNL_Nu_6_S0007_6,audio_data/private_test/DNL_Nu_6_S0007_6.wav,m ɛ-5 m a-5 tz t͡ɕ əː-1 iz tʰ aː-3 h aː-5 tz n a-4 ŋz s w o-4 ŋmz ɗ ə-4 tz t͡ɕ əː-0 iz,m ɛ-5 l aː-5 iz t͡ɕ əː-1 tʰ aː-3 h aː-5 tz n a-4 ŋz s o-4 ŋmz ɗ ə-4 tz t͡ɕ əː-0 iz
+TQA_7_NAM_S0045_87,audio_data/private_test/TQA_7_NAM_S0045_87.wav,t ɨ-1 ŋ ɨ-2 t͡ɕ i-3 s ɨ-5 v ə-5 tz l aː-1 t͡ɕ i-0 mz ɛ-4 nz k eaː-4 ŋ̟z h w aː-0 k ɔ-1 nz n ɔ-0 nz,k ɨ-1 m ɨ-2 t͡ɕ i-3 s ə-5 v ə-5 tz l aː-1 t͡ɕ i-0 mz ɛ-4 nz h aː-0 k eaː-4 ŋ̟z m ə-1 mz n ɔ-0 nz
+TQA_7_NAM_S0045_269,audio_data/private_test/TQA_7_NAM_S0045_269.wav,ɣ ɛ-4 pz ɗ u-4 ŋmz l aː-1 ə-0 iz n o-4 iz v əː-4 iz h aː-0 iz ɗ aː-1 nz k ɔ-1 h aː-5 k eaː-4 ŋ̟z z ɛ-0 uz m ɨ-1 ŋz,ɣ ɛ-4 tz ɗ u-4 ŋmz l aː-1 aː-0 n o-4 v əː-4 iz h aː-0 iz ɗ aː-1 nz k ɔ-4 h aː-5 k eaː-4 ŋ̟z z ɛ-0 uz m ɨ-1 ŋz
+TQA_7_NAM_S0045_262,audio_data/private_test/TQA_7_NAM_S0045_262.wav,k ə-0 uz tʰ əː-0 n aː-1 uz t͡ɕ ɔ-0 tʰ ə-4 iz ɓ əː-1 t͡ɕ ɛ-0 z ə-4 tz v w i-0 x i-0 k ɔ-4 x eaː-4 k̟z ɗ e-4 nz,k ə-0 uz tʰ əː-0 n aː-1 uz t͡ɕ ɔ-0 tʰ ə-4 iz ɓ əː-1 t͡ɕ e-0 nz z ə-4 tz v i-0 x i-0 k ɔ-4 x a-4 tz ɗ e-4 nz
+TQA_7_NAM_S0045_266,audio_data/private_test/TQA_7_NAM_S0045_266.wav,n əː-3 ɗ ə-1 iz h w aː-0 t͡ɕ a-4 ŋz,n əː-4 ɗ ə-1 iz h w aː-0 t͡ɕ a-4 ŋz
+TQA_7_NAM_S0045_35,audio_data/private_test/TQA_7_NAM_S0045_35.wav,t͡ɕ i-0 mz ɛ-4 nz,s i-0 nz ɛ-4 nz
+DNL_Nu_6_S0007_72,audio_data/private_test/DNL_Nu_6_S0007_72.wav,ɓ aː-5 nz v aː-1 t əː-4 tʰ ə-4 iz k aː-4 v aː-1 t͡ɕ i-0 mz k u-1 ŋmz ɗ i-0 t͡ɕ əː-0 iz n ɨə-2 ɗ ɔ-4,ɓ aː-5 nz v aː-1 t əː-4 tʰ ə-4 iz k aː-4 v aː-1 t͡ɕ i-0 mz k u-1 ŋmz ɗ i-0 t͡ɕ əː-0 iz n ɗ ɔ-4
+TQA_7_NAM_S0045_101,audio_data/private_test/TQA_7_NAM_S0045_101.wav,t ɨ-1 t͡ɕ e-0 nz n e-1 nz t͡ɕ əː-1 iz s eaː-0 ŋ̟z tʰ a-3 mz z o-4 ŋmz ɲ ɨ-0 k ɔ-4 h aː-1 ŋz t͡ɕ a-0 mz t͡ɕ iə-4 kz,t ɨ-1 t͡ɕ e-0 nz n e-1 nz t͡ɕ əː-1 iz s eaː-0 ŋ̟z tʰ aː-3 mz z o-4 ŋmz ɲ ɨ-0 k ɔ-4 h aː-1 ŋz t͡ɕ a-0 mz t͡ɕ iə-4 kz
+TQA_7_NAM_S0045_181,audio_data/private_test/TQA_7_NAM_S0045_181.wav,s aː-4 ŋz h o-0 mz s a-0 uz tʰ ə-4 iz s əː-0 nz k aː-0 ɗ aː-2 t͡ɕ e-4 tz,s aː-4 ŋz h o-0 mz s ə-0 uz tʰ ə-4 iz s əː-0 nz k aː-0 ɗ aː-2 t͡ɕ e-4 tz
+TQA_7_NAM_S0045_32,audio_data/private_test/TQA_7_NAM_S0045_32.wav,aː-0 h i-1 ŋ̟z eaː-3 ŋ̟z s o-4 m ɨə-1 iz l aː-1 k ɔ-0 nz t͡ɕ i-0 mz ɓ i-1 mz ɓ i-5 pz ɗ ə-4 iz,aː-0 h i-1 ŋ̟z ŋ̟z s o-4 m ɨə-1 iz l aː-1 k ɔ-0 nz t͡ɕ i-0 mz m i-1 ŋ̟z ɓ i-5 pz ɗ ə-4 tz
+TQA_7_NAM_S0045_231,audio_data/private_test/TQA_7_NAM_S0045_231.wav,tʰ ɛ-0 uz k aː-4 kz k ə-5 uz k aː-4 kz l w aː-1 iz t͡ɕ i-0 mz m aː-0 ŋz ɗ e-4 nz l əː-5 iz i-4 k̟z ɣ i-1 t͡ɕ ɔ-0 k ɔ-0 nz ŋ ɨə-1 iz,tʰ ɛ-0 uz k aː-4 kz k ə-5 uz k aː-4 kz l w aː-1 iz t͡ɕ i-0 m aː-0 ŋz ɗ e-4 nz l əː-0 i-4 k̟z ɣ i-1 t͡ɕ ɔ-0 k ɔ-0 nz ŋ ɨə-1 iz
+TQA_7_NAM_S0045_154,audio_data/private_test/TQA_7_NAM_S0045_154.wav,n e-4 uz tʰ ə-4 iz ŋ w i-0 h iə-3 mz k ɔ-1 k ɔ-4 tʰ e-3 ɓ a-0 iz ɗ i-0 t͡ɕ o-4 nz tʰ ə-5 tz ɲ eaː-0 ŋ̟z,n e-4 uz tʰ ə-4 iz ŋ w i-0 h iə-3 mz k ɔ-4 k ɔ-4 tʰ e-3 ɓ a-0 iz ɗ i-0 t͡ɕ o-4 ŋmz tʰ ə-5 tz ɲ eaː-0 ŋ̟z
+TQA_7_NAM_S0045_116,audio_data/private_test/TQA_7_NAM_S0045_116.wav,z ɨə-5 tʰ ɛ-0 uz ɓ aː-1 iz ɗ ɔ-5 kpz n a-1 iz t aː-3 l aː-5 iz h i-1 ŋ̟z eaː-3 ŋ̟z k uə-3 m o-5 tz l w aː-1 iz t͡ɕ i-0 mz m aː-1 k aː-4 kz ɓ aː-5 nz iə-0 uz ɲ ɛ-4,z ɨə-5 tʰ ɛ-0 uz ɓ aː-1 iz ɗ ɔ-5 kpz h a-0 iz t aː-3 ŋz l aː-5 iz h i-1 ŋ̟z i-1 ŋ̟z k m o-5 tz l w aː-1 iz t͡ɕ i-0 mz m aː-1 k aː-4 kz ɓ aː-5 nz tʰ i-4 k̟z ɲ ɛ-4
+TQA_7_NAM_S0045_178,audio_data/private_test/TQA_7_NAM_S0045_178.wav,ɗ e-0 mz ə-4 iz s əː-0 nz k aː-0 l iə-1 ɗ əː-1 iz,ɗ e-0 mz ə-4 iz s o-0 nz k aː-0 iz l ɨə-1 ɗ əː-1 iz
+TQA_7_NAM_S0045_192,audio_data/private_test/TQA_7_NAM_S0045_192.wav,n ɔ-4 s w ɛ-1 ɲ ɨ-2 ŋz k eaː-1 ŋ̟z h w aː-0 t ɨə-0 iz t a-4 nz ɗ ɔ-4 nz n a-4 ŋz m a-5 tz t͡ɕ əː-1 iz v aː-1 s u-0 ŋmz s ɨə-4 ŋz x o-0 nz t aː-3 x i-0 ŋ ɛ-0 s əː-0 nz k aː-0 h ɔ-4 tz,n ɔ-4 s w ɛ-1 ɲ ɨ-2 ŋz k eaː-4 ŋ̟z t͡ɕ a-4 ŋz t ɨə-0 iz t a-4 nz ɗ ɔ-4 tz n a-4 ŋz m ə-5 tz t͡ɕ əː-1 iz v aː-1 s o-0 ŋmz s ɨə-4 ŋz h əː-0 nz t aː-3 x i-0 ŋ ɛ-0 s əː-0 nz k aː-0 aː-4 tz
+TQA_7_NAM_S0045_164,audio_data/private_test/TQA_7_NAM_S0045_164.wav,k u-4 kpz əː-0 iz k u-4 kpz s i-0 ŋ̟z s a-4 nz l aː-1 mz s aː-0 uz,k u-4 əː-0 iz k u-4 tz s i-0 nz s a-4 nz l aː-1 mz s aː-0 uz
+TQA_7_NAM_S0045_171,audio_data/private_test/TQA_7_NAM_S0045_171.wav,ɓ o-2 ŋmz k ɔ-4 ɓ aː-0 k ə-5 uz ɓ ɛ-4 ɗ i-0 v aː-1 uz v ɨə-1 nz k a-4 tz k aː-3 ɗ aː-4 mz k ɔ-3 z aː-5 iz l ə-2 nz h w aː-0 k u-4 kpz,ɓ ŋmz k ɔ-4 h aː-0 iz k ə-5 uz ɓ ɛ-4 ɗ i-0 v aː-1 uz ɓ ɨə-1 nz k a-4 tz k aː-3 ɗ aː-4 mz x ɔ-3 z aː-5 iz l a-0 nz ɓ o-0 ŋmz k u-4 kpz
+TQA_7_NAM_S0045_10,audio_data/private_test/TQA_7_NAM_S0045_10.wav,t əː-4 m əː-1 iz h ə-0 nz t͡ɕ aː-3 l əː-1 iz z u-4 pz t əː-4,t əː-4 m ə-0 iz h a-0 nz t͡ɕ aː-3 l əː-1 iz h o-5 t əː-4
+DNL_Nu_6_S0007_101,audio_data/private_test/DNL_Nu_6_S0007_101.wav,t͡ɕ ɔ-0 ŋmz k w o-5 kpz tʰ i-0 t͡ɕ a-5 iz ɓ aː-4 uz tʰ a-4 ŋz h a-0 iz tʰ uə-0,t͡ɕ a-0 uz k uə-3 x i-0 t͡ɕ a-5 iz ɓ aː-4 uz tʰ a-4 ŋz h aː-0 iz tʰ ɨə-0
+DNL_Nu_6_S0007_59,audio_data/private_test/DNL_Nu_6_S0007_59.wav,k aː-4 n ɔ-4 iz,k aː-1 n ɔ-4 iz
+TQA_7_NAM_S0045_227,audio_data/private_test/TQA_7_NAM_S0045_227.wav,tʰ aː-3 uz əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz h o-5 t əː-4,tʰ aː-3 uz əː-0 nz k ə-5 uz t͡ɕ aː-3 l əː-1 iz k o-5 t əː-4
+DNL_Nu_6_S0007_37,audio_data/private_test/DNL_Nu_6_S0007_37.wav,o-0 iz ɓ aː-5 nz k aː-4 əː-0 iz,o-0 iz m aː-5 k aː-4 əː-0
+TQA_7_NAM_S0045_105,audio_data/private_test/TQA_7_NAM_S0045_105.wav,tʰ aː-3 uz əː-0 iz k ə-5 uz ɗ ɔ-5 kpz ɗ w aː-5 nz ɓ aː-0 ɗ i-0,tʰ aː-3 uz əː-0 iz k ə-5 uz ɗ ɔ-5 kpz ɗ aː-5 nz ɓ aː-0 ɗ i-0
+TQA_7_NAM_S0045_152,audio_data/private_test/TQA_7_NAM_S0045_152.wav,n e-4 uz n ɔ-4 n a-1 mz h a-3 nz s w o-4 ŋmz tʰ i-1 ɗ ɨ-4 ŋz z ə-5 iz s ɛ-2 z ə-4 tz x ɔ-4 x a-0 nz,n e-4 uz n ɔ-4 n a-1 mz h ɔ-3 ŋmz s o-4 ŋmz tʰ i-1 ɗ u-4 ŋz v ə-5 iz s ɛ-2 z ə-4 tz x ɔ-4 x a-0 nz
+TQA_7_NAM_S0045_2,audio_data/private_test/TQA_7_NAM_S0045_2.wav,t əː-4 ɗ o-4 k aː-4 kz k ə-5 uz t͡ɕ ɔ-0 ŋmz h i-1 ŋ̟z eaː-3 ŋ̟z s o-4 m o-5 tz l aː-1 k ɔ-0 nz ɣ i-1 v ə-5 iz,t əː-4 ɗ o-4 k aː-4 kz k ə-5 uz t͡ɕ ɨə-4 kz h i-1 ŋ̟z ŋ̟z s o-4 m o-5 tz l aː-1 t͡ɕ i-0 mz ɣ i-1 v ə-5 iz
+DNL_Nu_6_S0007_73,audio_data/private_test/DNL_Nu_6_S0007_73.wav,v iə-5 tz n aː-0 mz əː-0 iz ɓ aː-5 nz k ɔ-4 m w o-4 nz ŋ ɛ-0 m o-5 tz k ə-0 uz t͡ɕ w iə-5 nz x o-0 ŋmz,v iə-5 tz n aː-0 mz əː-0 iz ɓ aː-5 nz k ɔ-4 m o-4 nz ŋ m k ə-0 uz t͡ɕ w iə-5 nz x o-0 ŋmz
+DNL_Nu_6_S0007_5,audio_data/private_test/DNL_Nu_6_S0007_5.wav,h aː-5 tz n a-4 ŋz ɓ ɛ-4 k ɔ-0 nz,h a-5 tz n a-4 ŋz ɓ ɛ-4 k ɔ-0 nz
+TQA_7_NAM_S0045_19,audio_data/private_test/TQA_7_NAM_S0045_19.wav,ɓ ə-0 iz z əː-1 t əː-4 m əː-1 iz ɓ aː-5 nz h ə-0 nz t͡ɕ aː-3 l əː-1 iz ɓ ɨ-4 kz t͡ɕ eaː-0 ŋ̟z s o-4 ɓ o-4 nz,ɓ ə-0 iz z əː-1 t əː-4 m əː-1 iz ɓ aː-5 nz h əː-0 iz t͡ɕ aː-3 l əː-1 iz ɓ ɨə-4 kz t͡ɕ eaː-0 ŋ̟z s o-4 ɓ o-4 nz
+TQA_7_NAM_S0045_134,audio_data/private_test/TQA_7_NAM_S0045_134.wav,t i-1 mz ɓ o-5 f ə-5 nz k ə-0 uz t͡ɕ aː-3 l əː-1 iz t͡ɕ ɔ-0 k ə-0 uz h ɔ-3 iz əː-0 ɗ ə-0 uz,t mz ɓ o-5 f ə-5 nz k ə-0 uz t͡ɕ aː-3 l əː-1 iz t͡ɕ ɔ-0 k ə-0 uz h iz əː-0 ɗ ə-0 uz
+DNL_Nu_6_S0007_86,audio_data/private_test/DNL_Nu_6_S0007_86.wav,ŋ a-1 iz m aː-0 iz k ɔ-4 k w o-5 kpz k w o-5 kpz k w o-5 kpz l e-2 tʰ iə-4 uz ɲ i-0,ŋ a-1 m aː-0 iz k ɔ-4 k o-5 k o-5 k uə-3 l ɛ-2 t͡ɕ iə-4 uz ɲ i-0
+TQA_7_NAM_S0045_72,audio_data/private_test/TQA_7_NAM_S0045_72.wav,k aː-3 mz əː-0 nz ɓ aː-5 nz ɗ aː-2 v e-1 ɗ ə-0 iz t͡ɕ əː-0 iz k u-1 ŋmz t͡ɕ u-4 ŋmz t o-0 iz,k aː-3 mz əː-0 nz ɓ aː-5 nz ɗ aː-2 v e-1 ɗ ə-0 iz t͡ɕ əː-0 iz k u-1 ŋmz t͡ɕ u-4 ŋmz t o-0 iz
+DNL_Nu_6_S0007_315,audio_data/private_test/DNL_Nu_6_S0007_315.wav,m uə-1 n aː-1 uz v ɨə-1 nz k u-2 ŋmz z ɨ-5 kz z əː-2 ŋ aː-4 tz h ɨə-0 ŋz,m o-5 iz l aː-1 ŋz v ɨə-1 nz k u-2 l ɨə-5 kz v h aː-4 kz tʰ ɨə-0 ŋz
+TQA_7_NAM_S0045_49,audio_data/private_test/TQA_7_NAM_S0045_49.wav,x i-0 l əː-4 nz tʰ e-0 mz m o-5 tz t w o-3 iz,x i-0 l əː-4 nz tʰ e-0 mz m o-5 tz t w o-3 iz
+DNL_Nu_6_S0007_67,audio_data/private_test/DNL_Nu_6_S0007_67.wav,aː-0 t əː-4 tʰ ə-4 iz k aː-4 ɓ əː-0 iz z ɨə-4 iz s w o-4 iz k ə-5 uz aː-0,aː-0 tʰ əː-1 tʰ ŋ̟z k aː-4 mz m əː-0 nz z ɨə-4 s w o-4 iz k ə-5 uz aː-0
+TQA_7_NAM_S0045_94,audio_data/private_test/TQA_7_NAM_S0045_94.wav,ɓ ə-1 uz t͡ɕ əː-1 iz t͡ɕ ɔ-0 ŋmz s eaː-0 ŋ̟z s ɔ-0 iz ɓ ɔ-4 ŋmz s w o-4 ŋmz m a-5 tz h o-3,ɓ ə-1 uz t͡ɕ əː-1 iz t͡ɕ ɔ-0 ŋmz s eaː-0 ŋ̟z s aː-0 ɓ ɔ-4 ŋmz s o-4 ŋmz ɗ a-4 iz h o-3
+DNL_Nu_6_S0007_12,audio_data/private_test/DNL_Nu_6_S0007_12.wav,ɗ e-3 t əː-4 ɗ e-3 t əː-4 ɗ ɔ-5 kpz l aː-5 iz ɓ aː-5 nz ŋ ɛ-0 ɲ ɛ-4,ɗ e-3 t əː-4 ɗ e-3 t əː-4 ɗ ɔ-5 kpz l aː-5 iz ɓ aː-5 nz ɲ ɛ-0 ɲ ɛ-4
+TQA_7_NAM_S0045_163,audio_data/private_test/TQA_7_NAM_S0045_163.wav,m o-5 tz t͡ɕ u-4 s əː-0 nz k aː-0 s aː-1 s w o-4 ŋmz h ɔ-4 tz z a-1 ŋz,m o-5 tz t͡ɕ u-4 s ə-0 nz k aː-0 s aː-1 s o-4 ŋmz h aː-4 tz z ŋz
+TQA_7_NAM_S0045_211,audio_data/private_test/TQA_7_NAM_S0045_211.wav,k aː-3 t͡ɕ i-0 mz v aː-1 h w aː-0 k u-1 ŋmz t o-0 ɗ iə-3 mz t͡ɕ ɔ-0 k w o-5 kpz s o-4 ŋmz t͡ɕ əː-3 n e-0 nz t ɨə-0 iz ɗ ɛ-5 pz h əː-0 nz,k aː-3 t͡ɕ i-0 mz v aː-1 h aː-0 k u-1 ŋmz t o-0 ɗ iə-3 mz t͡ɕ ɔ-0 k o-5 kpz s o-4 ŋmz t͡ɕ ɔ-3 n e-0 nz t ɨə-0 iz ɗ ɛ-5 pz h əː-0 nz
+TQA_7_NAM_S0045_6,audio_data/private_test/TQA_7_NAM_S0045_6.wav,tʰ aː-3 uz əː-0 iz k ə-5 uz k ɔ-4 tʰ e-3 t͡ɕ aː-3 l əː-1 iz h o-5 t əː-4 x o-0 ŋmz,k ə-5 uz əː-0 iz k tʰ aː-3 uz əː-0 iz k ə-5 uz k ɔ-4 tʰ e-3 t͡ɕ aː-3 l əː-1 iz h ɔ-5 t əː-4 x o-0 ŋmz
+TQA_7_NAM_S0045_177,audio_data/private_test/TQA_7_NAM_S0045_177.wav,t o-4 iz z o-1 iz m aː-1 t͡ɕ a-3 ŋz aː-0 iz t͡ɕ ɔ-0 k ɔ-0 nz t͡ɕ i-0 mz x o-4 nz x o-3 m o-5 tz z ɔ-5 tz n ɨə-4 kz,t əː-4 iz z o-1 iz t͡ɕ aː-3 ŋz aː-0 iz t͡ɕ ɔ-0 k ɔ-0 nz t͡ɕ i-0 mz x o-4 nz x o-3 m o-5 tz z ɔ-5 tz n ɨə-4 kz
+DNL_Nu_6_S0007_29,audio_data/private_test/DNL_Nu_6_S0007_29.wav,ɗ e-3 t əː-4 ɗ ɔ-5 kpz ɓ aː-5 nz ŋ ɛ-0 n aː-1 uz,ɗ e-4 t əː-4 ɗ ɔ-5 kpz ɓ aː-5 nz ɲ e-0 n aː-1 uz
+TQA_7_NAM_S0045_226,audio_data/private_test/TQA_7_NAM_S0045_226.wav,t͡ɕ i-0 mz ɣ i-1 m a-5 tz z o-4 ŋmz m ɛ-1 uz a-0 nz ɗ e-0 mz t͡ɕ w iə-0 nz ɓ a-4 tz t͡ɕ w o-5 tz v ə-5 iz k aː-4 kz k ə-5 uz,t͡ɕ i-0 mz ɣ i-1 z o-4 ŋmz m ə-5 tz m ɛ-1 uz a-0 mz ɗ e-0 nz t͡ɕ e-0 nz ɓ a-4 kz t͡ɕ o-5 tz v ə-5 iz ɗ aː-4 pz k
+TQA_7_NAM_S0045_159,audio_data/private_test/TQA_7_NAM_S0045_159.wav,t͡ɕ u-4 ŋmz m i-1 ŋ̟z l aː-5 iz ɗ ɔ-5 kpz ɓ aː-1 iz ɗ ɔ-5 kpz t͡ɕ i-0 mz s əː-0 nz k aː-0 v aː-1 ɓ o-0 ŋmz k u-4 kpz t͡ɕ a-4 ŋz ɲ ɛ-4,t͡ɕ u-4 m i-1 ŋ̟z l aː-5 iz ɗ ɔ-5 kpz ɓ aː-1 iz ɗ ɔ-5 kpz t͡ɕ i-0 mz s əː-0 nz k aː-0 v aː-1 uz ɓ o-0 ŋmz k u-4 kpz t͡ɕ a-4 ŋz ɲ ɛ-4
+DNL_Nu_6_S0007_48,audio_data/private_test/DNL_Nu_6_S0007_48.wav,t əː-4 ɗ ɔ-5 kpz l aː-5 iz l ə-1 nz n ɨə-2 t͡ɕ u-4 ŋmz m i-1 ŋ̟z k u-1 ŋmz ŋ ɛ-0 ɲ ɛ-4,t əː-4 ɗ ɔ-5 kpz l aː-5 iz l ə-1 nz n t͡ɕ u-4 ŋmz m i-1 ŋ̟z k u-4 ŋmz ŋ ɛ-0 ɲ e-4
+TQA_7_NAM_S0045_175,audio_data/private_test/TQA_7_NAM_S0045_175.wav,k u-4 kpz t w aː-3 h ɨə-0 ŋz tʰ əː-0 mz ŋ aː-1 uz ŋ aː-5 tz aː-0 nz w i-3 t͡ɕ i-0 mz s əː-0 nz k aː-0,k u-4 kpz t w aː-3 h ɨə-0 ŋz tʰ ə-0 mz ŋ aː-1 uz ŋ aː-5 tz aː-0 nz i-5 iz t͡ɕ i-0 mz s əː-0 nz k aː-0 z
+TQA_7_NAM_S0045_138,audio_data/private_test/TQA_7_NAM_S0045_138.wav,ɓ o-5 f ə-5 nz i-0 nz ɗ ə-5 mz l aː-1 ɓ o-5 f ə-5 nz t͡ɕ aː-3 l əː-1 iz t͡ɕ ɔ-0 k ə-0 uz h ɔ-3 iz əː-0 ɗ ə-0 uz,eaː-4 ŋ̟z ɓ o-5 s ə-5 nz i-0 nz ɗ ə-5 mz l aː-1 ɓ o-5 s ə-5 nz t͡ɕ aː-3 l əː-1 iz t͡ɕ ɔ-0 k ə-0 uz h ɔ-3 iz əː-0 ɗ ə-0 uz
+TQA_7_NAM_S0045_169,audio_data/private_test/TQA_7_NAM_S0045_169.wav,ɓ o-0 ŋmz k u-4 kpz m w o-4 nz k ɨ-4 uz t͡ɕ i-0 mz ɲ ɨ-0 ŋz t͡ɕ a-3 ŋz l aː-1 mz ɗ ɨə-5 kz ɣ i-1,ɓ o-0 ŋmz k u-4 kpz m o-4 nz k ɨ-4 uz t͡ɕ i-0 mz ɲ ɨ-0 ŋz t͡ɕ aː-3 ŋz l aː-1 mz ɗ ɨə-5 kz ɣ i-1
+TQA_7_NAM_S0045_89,audio_data/private_test/TQA_7_NAM_S0045_89.wav,s a-0 uz ɗ ə-0 iz t əː-4 v aː-1 k aː-4 kz k ə-5 uz s ɛ-2 k u-1 ŋmz ɗ ɔ-5 kpz ɓ aː-1 iz t͡ɕ i-0 mz z ɨ-1 ŋz t ə-0 iz ŋ w iə-0 nz,s a-0 uz ɗ ə-0 iz t əː-4 v aː-1 k aː-4 kz k ə-5 uz s ɛ-2 k u-1 ŋmz ɗ ɔ-5 kpz ɓ aː-1 iz t͡ɕ i-0 mz iz ɗ ɨ-1 ŋz t ə-0 iz ŋ w iə-0 nz
+DNL_Nu_6_S0007_82,audio_data/private_test/DNL_Nu_6_S0007_82.wav,ɓ aː-4 uz k ɔ-0 nz z ə-4 tz ɓ w o-1 nz,ɓ ɔ-4 k ɔ-0 nz z ə-4 tz m o-1 nz
+TQA_7_NAM_S0045_55,audio_data/private_test/TQA_7_NAM_S0045_55.wav,s e-0 t͡ɕ i-0 mz ɛ-4 nz v e-1 ɗ e-3 m əː-3 h o-5 iz s w ə-0 nz,s ɛ-0 t͡ɕ i-0 mz aː-4 nz v e-1 ɗ e-3 m ɔ-3 h o-5 iz s w ə-0 nz
+TQA_7_NAM_S0045_225,audio_data/private_test/TQA_7_NAM_S0045_225.wav,ɗ ɔ-4 l aː-1 t͡ɕ i-0 mz ɓ o-1 k ə-0 uz,ɗ ɔ-4 l aː-1 t͡ɕ i-0 mz ɓ o-1 k ə-0 uz
+TQA_7_NAM_S0045_132,audio_data/private_test/TQA_7_NAM_S0045_132.wav,tʰ ɛ-0 uz t əː-4 ɓ o-5 f ə-5 nz i-0 mz ɗ ə-5 mz t͡ɕ ɔ-0 ŋmz ɲ ɨ-2 ŋz k ə-0 uz t͡ɕ e-0 nz t͡ɕ aː-3 l əː-1 iz t͡ɕ ɔ-0 k ə-0 uz h ɔ-3 iz əː-0 ɗ ə-0 uz,tʰ ɛ-0 uz t əː-4 ɓ o-5 f ə-5 nz i-0 mz ɗ ə-5 mz t͡ɕ ɔ-0 ŋmz ɲ ɨ-2 ŋz k ə-0 uz t͡ɕ e-0 nz t͡ɕ aː-3 l əː-1 iz t͡ɕ ɔ-0 k ə-0 uz h ɔ-3 iz əː-0 ɗ ə-0 uz
+DNL_Nu_6_S0007_102,audio_data/private_test/DNL_Nu_6_S0007_102.wav,tʰ aː-4 iz ɗ o-5 k uə-3 ɓ aː-4 uz tʰ e-4 n aː-1 uz,tʰ aː-4 iz ɗ o-5 k uə-3 ɓ aː-5 nz tʰ e-4 n aː-1
+DNL_Nu_6_S0007_100,audio_data/private_test/DNL_Nu_6_S0007_100.wav,ɗ ɨə-5 kz tʰ ə-1 iz z əː-1 z aː-0 t͡ɕ əː-0 iz ɓ aː-4 uz k ɔ-0 nz z aː-0 ŋ w aː-1 iz s ə-0 nz t͡ɕ əː-0 iz v əː-4 iz k aː-4 kz ɓ aː-5 nz,ɗ ɨə-5 kz tʰ ə-1 iz z əː-1 z aː-0 t͡ɕ əː-0 iz ɓ a-4 uz k ɔ-0 nz z aː-0 ŋ w aː-1 iz s ə-0 nz t͡ɕ əː-0 iz v əː-4 iz k aː-4 kz ɓ aː-5 nz
+TQA_7_NAM_S0045_253,audio_data/private_test/TQA_7_NAM_S0045_253.wav,ɗ ə-5 uz v aː-1 uz t͡ɕ o-2 k u-2,ɗ ə-5 uz ɓ aː-1 uz t͡ɕ o-0 k u-2
+DNL_Nu_6_S0007_2,audio_data/private_test/DNL_Nu_6_S0007_2.wav,tʰ e-4 z əː-1 t͡ɕ u-4 ŋmz m i-1 ŋ̟z ɗ ɔ-5 kpz ɓ aː-1 iz ɣ i-1 ɲ i-3,tʰ e-4 m i-1 ŋ̟z tʰ ə-4 iz z əː-1 t͡ɕ u-4 ŋmz m i-1 ŋ̟z ɗ ɔ-5 kpz ɓ aː-1 iz ɣ i-1 ɲ e-3
+TQA_7_NAM_S0045_9,audio_data/private_test/TQA_7_NAM_S0045_9.wav,ɗ ɔ-4 l aː-1 k ɔ-0 nz k w aː-5 k aː-4 kz k ə-5 uz əː-0 iz h i-1 ŋ̟z eaː-3 ŋ̟z s o-4 ɓ a-3 iz l aː-1 t͡ɕ i-0 mz ɣ i-1 v ə-5 iz,ɗ ɔ-4 l aː-1 k w k aː-4 kz k ə-5 uz əː-0 iz h i-1 ŋ̟z i-1 ŋ̟z s o-4 ɓ iz l aː-1 t͡ɕ i-0 mz z i-1 v ə-5 iz
+TQA_7_NAM_S0045_241,audio_data/private_test/TQA_7_NAM_S0045_241.wav,ɓ əː-1 t͡ɕ ɛ-0 k w eaː-0 ŋ̟z h o-1 s w o-4 tz ŋ a-1 iz ɗ ɔ-4 nz x eaː-4 k̟z,ɓ əː-1 t͡ɕ ɛ-0 k w a-0 ŋ̟z h o-1 s o-4 tz ŋ a-1 iz ɗ ɔ-4 nz x a-4 kz
+TQA_7_NAM_S0045_184,audio_data/private_test/TQA_7_NAM_S0045_184.wav,k aː-4 kz k ə-5 uz ɗ aː-2 ɗ e-3 m a-5 kz n ɔ-4 t͡ɕ e-4 tz v i-1 ɗ ɔ-4 iz x aː-4 tz,k aː-4 kz k ə-5 uz ɗ aː-2 ɗ e-3 m a-5 tz n ɔ-4 t͡ɕ e-4 tz v i-1 ɗ ɔ-4 iz x aː-4 kz
+DNL_Nu_6_S0007_85,audio_data/private_test/DNL_Nu_6_S0007_85.wav,tʰ ə-4 iz v ɛ-3 m a-5 tz k uə-3 ɓ aː-4 uz tʰ ə-1 iz h o-3 ɲ əː-1 ɲ əː-1 ɓ aː-4 uz k ɔ-0 nz l aː-1,h ə-1 iz v e-4 m aː-5 tz k uə-3 ɓ aː-0 ŋz h ə-0 iz v e-4 m ə-5 tz k uə-3 ɓ aː-4 uz tʰ ə-1 iz ŋ o-3 ɲ o-1 ɲ əː-1 ɓ aː-4 uz k ɔ-0 nz l aː-1
+TQA_7_NAM_S0045_139,audio_data/private_test/TQA_7_NAM_S0045_139.wav,ɗ aː-5 iz ɓ aː-1 ŋz t͡ɕ aː-0 uz l ɨə-5 nz t͡ɕ e-0 nz n e-1 nz t͡ɕ əː-1 iz s eaː-0 ŋ̟z tʰ a-4 mz,aː-0 ɗ aː-5 iz ɓ aː-1 ŋz t͡ɕ aː-0 uz l ɨə-5 nz t͡ɕ e-0 nz n e-1 nz t͡ɕ əː-1 iz s eaː-0 ŋ̟z tʰ a-4 mz
+TQA_7_NAM_S0045_213,audio_data/private_test/TQA_7_NAM_S0045_213.wav,x w e-0 əː-0 iz k ə-5 uz m w o-4 nz n ɔ-4 iz ɣ i-1,x w e-0 əː-0 iz k ə-5 uz m o-4 nz n ɔ-4 iz ɣ i-1
+DNL_Nu_6_S0007_20,audio_data/private_test/DNL_Nu_6_S0007_20.wav,v ə-5 iz tʰ ɛ-0 uz ɓ aː-5 nz l aː-0 nz tʰ i-1 m ɛ-5 m a-5 tz t͡ɕ əː-1 iz tʰ aː-3 h aː-5 tz n a-4 ŋz aː-0 nz w i-3 h a-0 iz tʰ aː-3 h aː-5 tz n a-4 ŋz s w o-4 ŋmz ɗ ə-4 tz t͡ɕ əː-0 iz,v ə-5 iz tʰ ɛ-0 uz ɓ aː-5 nz l aː-0 nz tʰ i-1 ɛ-5 m a-5 tz t͡ɕ əː-1 t ɨə-5 h aː-4 n a-4 ŋz a-0 nz u-4 h ə-0 tʰ aː-3 h aː-1 n a-4 ŋz k u-4 ŋmz ɗ ə-4 tz t͡ɕ əː-0 iz
+TQA_7_NAM_S0045_252,audio_data/private_test/TQA_7_NAM_S0045_252.wav,t͡ɕ u-4 v u-4 tz ɓ a-0 iz l e-0 nz,t͡ɕ u-4 v o-5 kpz ɓ a-0 iz l e-0 nz
+TQA_7_NAM_S0045_4,audio_data/private_test/TQA_7_NAM_S0045_4.wav,ə-0 iz ɗ ɔ-4 l aː-1 t͡ɕ i-0 mz k eaː-4 ŋ̟z k u-5 tz t əː-4 k w e-0 nz,aː-0 ɗ ɔ-4 l aː-1 t͡ɕ i-0 nz k eaː-4 ŋ̟z k uə-3 ɗ aː-4 k w e-0
+TQA_7_NAM_S0045_246,audio_data/private_test/TQA_7_NAM_S0045_246.wav,ɗ e-4 nz t͡ɕ əː-0 iz i-0 mz l a-5 ŋz,ɗ e-4 nz t͡ɕ əː-0 iz i-0 mz l aː-5 ŋz
+TQA_7_NAM_S0045_25,audio_data/private_test/TQA_7_NAM_S0045_25.wav,v ə-5 iz h ə-0 nz əː-0 iz k ə-5 uz k ɔ-4 ɓ iə-4 tz h i-1 ŋ̟z eaː-3 ŋ̟z s o-4 ɓ a-3 iz l aː-1 k ɔ-0 nz t͡ɕ i-0 mz ɣ i-1 x o-0 ŋmz,v ə-5 iz tʰ əː-0 nz əː-0 iz ɲ ŋz k ə-5 uz k ɔ-4 ɓ iə-4 tz h i-1 ŋ̟z ɛ-5 ŋ̟z s o-4 ɓ iz l aː-1 k ɔ-0 nz t͡ɕ i-0 mz tʰ i-1 h o-0 ŋmz
+TQA_7_NAM_S0045_128,audio_data/private_test/TQA_7_NAM_S0045_128.wav,ə-0 iz h o-1 i-0 z əː-0 p aː-0 uz əː-0 t ə-0 iz ŋ w iə-0 nz,aː-0 x o-1 i-0 z o-0 ɓ aː-0 uz əː-0 t ə-0 iz ŋ w iə-0 nz
+TQA_7_NAM_S0045_80,audio_data/private_test/TQA_7_NAM_S0045_80.wav,k ɔ-3 m ɔ-5 kpz s eaː-0 ŋ̟z əː-0 t͡ɕ e-0 nz ɗ e-0,k aː-3 uz m a-1 uz s eaː-0 ŋ̟z əː-0 t͡ɕ ə-0 nz ɗ e-0
+DNL_Nu_6_S0007_7,audio_data/private_test/DNL_Nu_6_S0007_7.wav,h aː-5 tz n a-4 ŋz ɣ a-5 pz ɓ o-0 ŋmz h o-1 ŋmz ɓ i-5 ɣ a-2 iz k eaː-1 ŋ̟z ɗ aː-0 ŋz s u-5 tz s w i-1 x ɔ-4 kpz,h aː-5 tz n a-4 ŋz ɣ a-4 pz ɓ o-0 ŋmz h o-1 ŋmz ɓ i-5 t ə-0 iz k a-1 ŋ̟z ɗ aː-0 ŋz z o-5 tz m o-1 iz x ɔ-4 kpz
+TQA_7_NAM_S0045_30,audio_data/private_test/TQA_7_NAM_S0045_30.wav,aː-0 h i-1 ŋ̟z eaː-3 ŋ̟z s o-4 t͡ɕ i-4 nz l aː-1 k ɔ-0 nz t͡ɕ i-0 mz v aː-1 ŋz eaː-0 ŋ̟z ɓ ə-0 iz z əː-1 ɗ e-4 nz h ə-0 nz ɗ ə-4 iz,aː-0 h i-1 i-1 ŋ̟z s o-4 t͡ɕ i-4 l aː-1 k ɔ-0 nz t͡ɕ i-0 mz ɓ aː-1 ŋz eaː-0 ŋ̟z ɓ ə-0 iz z əː-1 ɗ e-4 nz h ə-0 nz ɗ ə-4 tz
+TQA_7_NAM_S0045_208,audio_data/private_test/TQA_7_NAM_S0045_208.wav,k ə-5 uz m w o-4 nz k ə-5 uz m w o-4 nz n ɔ-4 iz ɣ i-1 v əː-4 iz k aː-4 kz ɓ aː-5 nz ə-4 iz,k ə-5 uz m o-4 nz k ə-5 uz m o-4 nz n ɔ-4 iz ɣ i-1 v əː-4 iz k aː-4 kz ɓ aː-5 nz ə-4 iz
+TQA_7_NAM_S0045_60,audio_data/private_test/TQA_7_NAM_S0045_60.wav,k ə-5 uz t͡ɕ aː-3 l əː-1 iz ɗ i-0,k ə-5 uz t͡ɕ aː-3 l əː-1 iz ɗ i-0
+TQA_7_NAM_S0045_22,audio_data/private_test/TQA_7_NAM_S0045_22.wav,ɓ ɨ-4 kz t͡ɕ eaː-0 ŋ̟z tʰ ɨ-4 n a-0 mz l aː-1 k ɔ-0 nz ɓ ɔ-4 iz k aː-4,m tz x eaː-4 ŋ̟z tʰ ɨ-4 n a-0 mz l aː-1 k ɔ-0 nz ɓ ɔ-4 iz k aː-4
+TQA_7_NAM_S0045_29,audio_data/private_test/TQA_7_NAM_S0045_29.wav,x w e-0 əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz z u-4 pz t əː-4 h i-1 ŋ̟z eaː-3 ŋ̟z s o-4 t͡ɕ i-4 nz ɗ i-0,x w əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz z u-4 pz t əː-4 h i-1 ŋ̟z i-1 ŋ̟z s o-4 t͡ɕ i-4 nz ɗ i-0
+TQA_7_NAM_S0045_236,audio_data/private_test/TQA_7_NAM_S0045_236.wav,k u-0 ŋmz k ə-4 pz ŋ w o-1 nz tʰ ɨ-5 kz f ə-3 mz t͡ɕ ɔ-0 k ɔ-0 nz ŋ ɨə-1 iz,k ŋmz k ə-4 pz ŋ o-1 nz tʰ ɨə-5 kz ə-1 mz t͡ɕ ɔ-0 k ɔ-0 nz ŋ ɨə-1 iz
+TQA_7_NAM_S0045_97,audio_data/private_test/TQA_7_NAM_S0045_97.wav,n əː-0 iz ɗ ə-0 iz k ə-4 tz l e-0 nz ɲ ɨ-2 ŋz t iə-4 ŋz t͡ɕ i-0 mz z i-4 uz z i-4 tz,n əː-0 iz ɗ ə-0 iz k ə-4 tz l e-0 nz ɲ ŋz t iə-4 mz t͡ɕ i-0 mz z uz z i-4 k̟z
+DNL_Nu_6_S0007_33,audio_data/private_test/DNL_Nu_6_S0007_33.wav,t͡ɕ i-0 mz k ɔ-4 ɓ iə-4 tz ɓ əː-0 iz,ɲ i-0 mz k ɔ-4 ɓ iə-4 tz ɓ əː-0 iz
+TQA_7_NAM_S0045_224,audio_data/private_test/TQA_7_NAM_S0045_224.wav,x w e-0 əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz ɗ i-0,x w əː-0 nz k ə-5 uz t͡ɕ aː-3 l əː-1 iz ɗ i-0
+TQA_7_NAM_S0045_111,audio_data/private_test/TQA_7_NAM_S0045_111.wav,ɲ ɨ-2 ŋz t ɨ-1 ŋ ɨ-2 t aː-3 v ɛ-3 ɗ ɛ-5 pz k uə-3 m a-5 tz k uə-3 i-0 z əː-0 p aː-0 uz l aː-1 t͡ɕ aː-0 uz m i-1 ŋ̟z z u-0 ŋmz ɗ o-5 ŋmz,ɲ ɨ-2 ŋz t ə-1 uz m ɨ-2 k aː-3 v aː-3 ɗ ɛ-5 pz k uə-3 m a-5 tz h o-1 i-0 z o-0 aː-0 uz l aː-1 t͡ɕ aː-0 m i-1 ŋ̟z l o-0 ŋmz ɗ o-5 ŋmz
+TQA_7_NAM_S0045_78,audio_data/private_test/TQA_7_NAM_S0045_78.wav,tʰ aː-3 uz əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz z u-4 pz t o-0 iz ɲ ɛ-4,tʰ aː-3 əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz z u-4 pz t o-0 iz ɲ ɛ-4
+TQA_7_NAM_S0045_243,audio_data/private_test/TQA_7_NAM_S0045_243.wav,h aː-5 k eaː-4 ŋ̟z a-0 nz m ɨ-1 ŋz,h aː-5 nz k eaː-4 ŋ̟z l ɛ-0 uz m ɨ-1 ŋz
+TQA_7_NAM_S0045_288,audio_data/private_test/TQA_7_NAM_S0045_288.wav,v i-1 tʰ e-4 t ɨ-1 s ɨə-0 ŋ ɨə-1 iz t aː-0 ɗ aː-2 h w ə-4 nz l w iə-5 nz ɓ o-1 k ə-0 uz ɗ e-3 ɗ ɨə-0 tʰ ɨ-0,v i-1 tʰ e-4 t ɨ-1 s ɨə-0 ŋ ɨə-1 iz t aː-0 ɗ aː-2 h w ə-4 nz l iə-5 nz ɓ o-1 k ə-0 uz ɗ e-3 ɗ ɨə-0 tʰ ɨ-0
+TQA_7_NAM_S0045_274,audio_data/private_test/TQA_7_NAM_S0045_274.wav,k ə-0 uz tʰ əː-0 n aː-1 uz t͡ɕ ɔ-0 tʰ ə-4 iz ɓ ə-1 iz t͡ɕ i-0 mz k u-0 z ə-4 tz tʰ i-4 k̟z ɓ əː-1 t͡ɕ ɛ-0,k ə-0 uz tʰ əː-0 n aː-1 uz t͡ɕ ɔ-0 tʰ ə-4 iz ɓ ə-1 iz t͡ɕ i-0 mz k o-0 z ə-4 tz i-4 k̟z ɓ əː-4 t͡ɕ ɛ-0
+TQA_7_NAM_S0045_285,audio_data/private_test/TQA_7_NAM_S0045_285.wav,t͡ɕ u-4 ŋmz k ɔ-4 tʰ e-3 ɓ a-0 iz z aː-0 t əː-4 iz m o-5 tz ŋ i-1 nz t aː-4 mz t͡ɕ a-0 mz k i-0 l o-0 m ɛ-4 tz,t͡ɕ u-4 ŋmz k ɔ-4 tʰ e-3 ɓ a-0 iz s aː-0 t əː-4 iz m o-5 tz ŋ i-1 nz t aː-4 mz t͡ɕ a-0 mz k i-0 l o-0 m ɛ-4 tz
+DNL_Nu_6_S0007_38,audio_data/private_test/DNL_Nu_6_S0007_38.wav,t͡ɕ i-0 mz x o-0 ŋmz ɓ iə-4 tz ɓ əː-0 iz,t͡ɕ i-0 mz x o-0 ŋmz z u-4 tz ɗ əː-0 iz
+DNL_Nu_6_S0007_66,audio_data/private_test/DNL_Nu_6_S0007_66.wav,s a-0 uz x i-0 ɗ ɔ-5 kpz s ɔ-0 ŋmz ɓ aː-1 iz tʰ əː-0 tʰ i-1 tʰ ɛ-0 uz l aː-0 nz k aː-4 əː-0 ɗ ə-0 uz ɲ i-3,s a-0 uz x i-0 ɗ ɔ-5 kpz s ɔ-0 ŋmz ɓ aː-1 iz tʰ əː-0 tʰ ɛ-0 uz z aː-5 tʰ i-1 k aː-4 əː-0 ɗ ə-0 uz ɲ i-3 e-3
+DNL_Nu_6_S0007_14,audio_data/private_test/DNL_Nu_6_S0007_14.wav,m ɛ-5 m a-5 tz t͡ɕ əː-1 iz tʰ aː-3 h aː-5 tz n a-4 ŋz s w o-4 ŋmz ɗ ə-4 tz t͡ɕ əː-0 iz,v i-0 m aː-5 tz t͡ɕ əː-1 tʰ aː-3 h aː-5 l aː-4 ŋz s w o-4 ŋmz ɗ ə-4 tz t͡ɕ əː-0 iz
+TQA_7_NAM_S0045_284,audio_data/private_test/TQA_7_NAM_S0045_284.wav,ɓ o-1 k ə-0 uz z ə-4 tz tʰ o-0 ŋmz m i-0 ŋ̟z,v o-1 k ɔ-0 nz z ə-4 tz tʰ o-0 ŋmz m i-0 ŋ̟z
+DNL_Nu_6_S0007_69,audio_data/private_test/DNL_Nu_6_S0007_69.wav,v ə-5 iz tʰ ɛ-0 uz v iə-5 tz n aː-0 mz tʰ i-1 t͡ɕ i-0 mz əː-0 ɗ ə-0 uz,v ə-5 iz tʰ ɛ-0 uz v iə-5 tz n aː-0 mz tʰ i-1 t͡ɕ i-0 mz əː-0 ɗ ə-0 uz
+DNL_Nu_6_S0007_21,audio_data/private_test/DNL_Nu_6_S0007_21.wav,tʰ ɛ-0 uz t əː-4 tʰ i-1 m ɛ-5 m a-5 tz t͡ɕ əː-1 iz tʰ aː-3 h aː-5 tz n a-4 ŋz s w o-4 ŋmz ɗ ə-4 tz t͡ɕ əː-0 iz,tʰ ɛ-0 uz t əː-4 tʰ i-1 m ɛ-5 m a-5 tz t͡ɕ əː-1 iz tʰ aː-3 h aː-4 tz m aː-4 ŋz s o-4 ŋmz ɗ ə-4 tz t͡ɕ əː-0 iz
+TQA_7_NAM_S0045_68,audio_data/private_test/TQA_7_NAM_S0045_68.wav,t əː-4 m əː-1 iz x w e-0 t͡ɕ aː-3 l əː-1 iz,t əː-4 m ə-1 iz x w e-0 tʰ a-1 ŋ̟z n əː-0 iz
+TQA_7_NAM_S0045_36,audio_data/private_test/TQA_7_NAM_S0045_36.wav,t͡ɕ i-0 mz ɛ-4 nz ɓ ə-5 nz ɗ i-0 ɗ ə-0 uz,t͡ɕ i-0 mz ɛ-4 nz ɓ ə-4 tz ɗ i-0 ɗ ə-0 uz
+TQA_7_NAM_S0045_46,audio_data/private_test/TQA_7_NAM_S0045_46.wav,ɛ-4 nz ɓ a-0 iz t͡ɕ aː-0 uz k eaː-4 ŋ̟z v ə-2 iz,ɗ e-4 nz ɓ a-0 iz t͡ɕ aː-1 uz k eaː-4 ŋ̟z v ə-0 iz
+TQA_7_NAM_S0045_118,audio_data/private_test/TQA_7_NAM_S0045_118.wav,t əː-4 tʰ i-4 k̟z l w aː-1 iz t͡ɕ i-0 mz tʰ iə-0 nz ŋ aː-0,t əː-4 tʰ i-4 k̟z l aː-1 iz s i-0 mz tʰ iə-0 nz ŋ aː-0
+DNL_Nu_6_S0007_15,audio_data/private_test/DNL_Nu_6_S0007_15.wav,h aː-5 tz n a-4 ŋz ɣ a-5 pz ɓ o-0 ŋmz h o-1 ŋmz ɓ i-5 ɣ a-2 iz k eaː-1 ŋ̟z ɗ aː-0 ŋz ŋ o-1 iz s u-5 tz s w i-1 x ɔ-4 kpz,h aː-5 tz n aː-4 ŋz ɣ a-5 pz ɓ ɔ-0 ŋmz h o-1 ŋmz ɓ i-5 ɣ a-0 iz k ŋ̟z ɗ aː-0 ŋz ŋmz s o-5 tz h a-4 pz
+TQA_7_NAM_S0045_44,audio_data/private_test/TQA_7_NAM_S0045_44.wav,t͡ɕ əː-1 iz l a-4 kz ɓ w i-5 m ɨə-0 z əː-0 iz,t͡ɕ əː-1 iz ɗ aː-4 kz m o-5 iz m ɨə-0 z əː-0 iz
+DNL_Nu_6_S0007_88,audio_data/private_test/DNL_Nu_6_S0007_88.wav,ɓ aː-4 uz k ɔ-0 nz l aː-1 mz v iə-5 kz ɓ aː-4 uz k ɔ-0 nz ɗ o-1 ŋmz i-0 ŋ ɛ-0 l əː-1 iz tʰ ə-1 iz,ɓ aː-1 uz k ɔ-0 nz l aː-1 mz v iə-5 kz ɓ aː-1 uz k ɔ-0 nz ɗ o-1 ŋmz i-0 ɲ i-0 l i-5 k̟z tʰ ə-1 iz
+TQA_7_NAM_S0045_76,audio_data/private_test/TQA_7_NAM_S0045_76.wav,ɓ e-0 z a-0 uz s u-0 mz s w e-0 n ɨə-0 ŋz ɓ aː-2 iz,ɓ e-0 z a-0 uz s o-0 ŋmz s e-0 iz n ɨə-0 ŋz ɓ aː-4 iz
+TQA_7_NAM_S0045_5,audio_data/private_test/TQA_7_NAM_S0045_5.wav,t əː-4 ɗ o-4 k ə-5 uz h i-1 ŋ̟z eaː-3 ŋ̟z s o-4 ɓ o-4 nz l aː-1 t͡ɕ i-0 mz ɣ i-1 v ə-5 iz,t əː-4 ɗ ɔ-4 k ŋmz i-4 h i-1 ŋ̟z ɲ ŋ̟z s əː-4 ɓ o-4 nz l aː-1 t͡ɕ i-0 mz z i-1 v ə-5 iz
+TQA_7_NAM_S0045_70,audio_data/private_test/TQA_7_NAM_S0045_70.wav,m uə-1 s w ə-0 nz əː-0 iz ɲ əː-1 k ɔ-4 ɓ aː-5 nz m aː-1 k ə-0 iz k o-4 iz ɗ ə-0 mz t͡ɕ o-1 iz n a-3 iz l o-5 kpz,iz m o-5 s w ə-0 nz əː-0 iz ɲ əː-1 k ɔ-4 ɓ aː-5 m aː-1 k ə-0 iz k o-4 iz ɗ mz t͡ɕ o-1 iz n aː-3 iz l o-5 kpz
+TQA_7_NAM_S0045_259,audio_data/private_test/TQA_7_NAM_S0045_259.wav,x eaː-4 k̟z ɗ e-4 nz ɓ əː-1 t͡ɕ ɛ-0 l aː-1 ɲ ɨ-2 ŋz l w aː-1 iz t͡ɕ i-0 mz n aː-1 uz,x a-4 tz ɗ e-4 nz ɓ ɔ-1 t͡ɕ ɛ-0 l aː-1 ɲ ɨ-2 ŋz l w aː-1 iz t͡ɕ i-0 mz n aː-1 uz
+TQA_7_NAM_S0045_264,audio_data/private_test/TQA_7_NAM_S0045_264.wav,k ə-0 uz tʰ əː-0 t͡ɕ ɔ-0 tʰ ə-4 iz ɓ əː-1 t͡ɕ ɛ-0 z ə-4 tz v w i-0 x i-0 k ɔ-4 x eaː-4 k̟z ɗ e-4 nz l aː-1,k ə-0 uz tʰ əː-0 t͡ɕ ɔ-0 tʰ ə-4 iz ɓ əː-1 t͡ɕ ɛ-0 z ə-4 tz v i-0 x i-0 k ɔ-4 x eaː-4 k̟z ɗ e-4 nz l aː-1
+TQA_7_NAM_S0045_277,audio_data/private_test/TQA_7_NAM_S0045_277.wav,ɛ-0 mz s i-0 nz ɗ ɔ-5 kpz ɓ aː-1 iz ɓ o-1 k ə-0 uz t u-0 ŋmz k eaː-4 ŋ̟z,ɛ-0 mz s i-0 nz ɗ ɔ-5 kpz ɓ aː-1 iz ɓ o-4 k ə-0 uz t o-0 ŋmz k eaː-4 ŋ̟z
+TQA_7_NAM_S0045_261,audio_data/private_test/TQA_7_NAM_S0045_261.wav,x eaː-4 k̟z ɗ e-4 nz ɓ əː-1 t͡ɕ ɛ-0 l aː-1 ɲ ɨ-2 ŋz l w aː-1 iz t͡ɕ i-0 mz s ə-0 uz k ɔ-1 nz ɓ o-1 n o-0 ŋmz ɓ ɔ-4 iz k aː-3 t͡ɕ i-0 mz k u-0,x eaː-4 k̟z ɗ e-4 nz ɓ əː-1 t͡ɕ ɛ-0 l aː-1 ɲ ɨ-2 ŋz l w aː-5 iz t͡ɕ i-0 mz s ə-0 uz k ɔ-1 ɓ o-1 nz o-0 ŋmz ɓ ɔ-4 iz k aː-4 t͡ɕ i-0 mz k o-0
+TQA_7_NAM_S0045_95,audio_data/private_test/TQA_7_NAM_S0045_95.wav,m a-5 tz h o-1 k aː-1 ŋz s eaː-0 ŋ̟z tʰ e-0 mz v aː-1 ɲ ɨ-0 z o-5 ŋmz z aː-0 m e-0 ŋ̟z m o-0 ŋmz,m a-5 kz h o-1 k aː-1 ŋz s eaː-0 ŋ̟z tʰ e-0 mz v aː-1 ɲ ɨ-0 z o-5 ŋmz z aː-0 m e-4 ŋ̟z m o-0 ŋmz
+TQA_7_NAM_S0045_48,audio_data/private_test/TQA_7_NAM_S0045_48.wav,t͡ɕ i-0 mz əː-0 iz t͡ɕ i-0 mz n ɔ-4 iz ɣ i-1,t͡ɕ i-0 mz əː-0 iz t͡ɕ i-0 mz n ɔ-4 iz ɣ i-1
+DNL_Nu_6_S0007_103,audio_data/private_test/DNL_Nu_6_S0007_103.wav,t͡ɕ ɔ-0 ŋmz k w o-5 kpz tʰ i-0 t͡ɕ a-5 iz ɓ aː-4 uz tʰ a-4 ŋz v aː-1 ɓ aː-4 uz k ɔ-4 tʰ aː-4 iz ɗ o-5 z ə-4 tz v w i-0,t͡ɕ ɔ-0 ŋmz k o-5 kpz tʰ i-0 t͡ɕ iz ɓ aː-4 uz tʰ a-4 ŋz v aː-1 tʰ a-5 nz k ɔ-4 h aː-4 iz ɗ o-5 z ə-4 tz v w i-0
+TQA_7_NAM_S0045_148,audio_data/private_test/TQA_7_NAM_S0045_148.wav,m ɔ-3 v ɛ-5 tz x w a-1 mz x w a-1 mz ɲ ɨ-0 k aː-4 iz s ɨ-1 ŋz t͡ɕ ə-0 uz v ɨə-1 z a-1 iz v ɨə-1 k ɨ-4 ŋz z u-4 pz t͡ɕ u-4 ŋmz z e-2 z aː-1 ŋz m o-3 v əː-2 k aː-4 kz h aː-5 tz k ɨ-4 ŋz,m v ɛ-5 tz x w a-1 mz x w a-1 mz ɲ ɨ-0 k aː-4 iz s ɨ-1 ŋz t͡ɕ ə-0 nz v ɨə-1 z a-1 iz v ɨə-1 k u-4 ŋz z u-4 pz t͡ɕ u-4 ŋmz z e-0 z aː-1 ŋz m o-3 v əː-0 k aː-4 kz h aː-5 tz k u-4 ŋmz
+DNL_Nu_6_S0007_27,audio_data/private_test/DNL_Nu_6_S0007_27.wav,s a-0 uz ɗ ə-0 iz t əː-4 v aː-1 v əː-4 iz ɓ aː-5 nz k u-1 ŋmz t i-1 mz h iə-3 uz v e-1 k aː-4 v aː-1 t͡ɕ i-0 mz k w aː-0 ɓ aː-1 iz tʰ əː-0 k aː-4 v aː-1 t͡ɕ i-0 mz ɲ ɛ-4,s a-0 uz ɗ ə-0 iz t əː-4 v aː-5 v əː-4 iz ɓ aː-5 nz k u-1 ŋmz t i-1 mz h iə-3 uz v e-1 k aː-4 v aː-1 t͡ɕ i-0 mz k w aː-0 ɓ aː-1 iz tʰ əː-0 k aː-4 v aː-1 t͡ɕ i-0 mz ɲ ɛ-4
+TQA_7_NAM_S0045_38,audio_data/private_test/TQA_7_NAM_S0045_38.wav,l ɨə-5 nz ɓ a-0 iz ɲ ɨ-0 z ə-2 nz l o-4 iz,l iə-5 nz ɓ aː-1 iz ŋ i-0 z a-0 nz l o-4 iz
+TQA_7_NAM_S0045_7,audio_data/private_test/TQA_7_NAM_S0045_7.wav,h i-1 ŋ̟z eaː-3 ŋ̟z z o-1 iz ɓ o-4 nz l aː-1 t͡ɕ i-0 mz ɣ ɔ-2 k iə-4 nz,h i-1 ŋ̟z i-1 ŋ̟z k uə-3 ɓ o-4 l aː-1 t͡ɕ i-0 mz ɣ aː-2 k iə-4 nz
+DNL_Nu_6_S0007_305,audio_data/private_test/DNL_Nu_6_S0007_305.wav,m uə-1 n aː-1 uz v ɨə-1 nz k u-2 ŋmz z ɨ-5 kz z əː-2 ŋ aː-4 tz h ɨə-0 ŋz,m o-5 iz l aː-1 v ɨə-1 nz k u-2 ɨə-5 kz h ɗ x aː-4 tz tʰ ɨə-0 ŋz
+TQA_7_NAM_S0045_102,audio_data/private_test/TQA_7_NAM_S0045_102.wav,ɗ aː-1 nz k u-1 ŋmz h w aː-1 ə-0 mz,ɗ aː-1 nz k u-1 ŋmz h w aː-1 ə-0 mz
+TQA_7_NAM_S0045_133,audio_data/private_test/TQA_7_NAM_S0045_133.wav,k ə-5 uz t͡ɕ aː-3 l əː-1 iz t͡ɕ ɔ-0 t əː-4 k ə-0 uz n a-1 iz ɲ ɛ-4,aː-0 k ə-5 uz t͡ɕ aː-3 l əː-1 iz t͡ɕ ɔ-0 t əː-4 k ə-0 uz n a-1 iz ɲ ɛ-4
+DNL_Nu_6_S0007_105,audio_data/private_test/DNL_Nu_6_S0007_105.wav,tʰ aː-4 iz ɗ o-5 k uə-3 ɓ aː-4 uz tʰ e-4 n aː-1 uz,tʰ aː-4 iz ɗ o-5 tz k uə-3 ɓ aː-4 uz t͡ɕ i-4 n aː-1 uz
+TQA_7_NAM_S0045_151,audio_data/private_test/TQA_7_NAM_S0045_151.wav,k ɔ-1 k ɔ-4 k əː-0 tʰ e-3 t ɨə-0 ŋz ɗ o-4 iz l əː-4 nz,k ɔ-4 k ɔ-4 k əː-0 tʰ e-3 t ɨə-0 ŋz ɗ o-4 iz l əː-4 nz
+TQA_7_NAM_S0045_90,audio_data/private_test/TQA_7_NAM_S0045_90.wav,m o-2 iz ŋ ɨə-1 iz ɗ ɔ-5 kpz m o-5 tz ɗ w aː-5 nz ɲ ɛ-4,m o-2 iz ŋ ɨə-1 ɗ ɔ-5 ŋmz m o-5 tz l w aː-5 iz ɲ ɛ-4
+TQA_7_NAM_S0045_74,audio_data/private_test/TQA_7_NAM_S0045_74.wav,ɓ o-5 f ə-5 nz n aː-1 uz t͡ɕ ɔ-0 ŋmz m o-2 iz k ə-0 uz s a-0 uz t͡ɕ aː-3 l əː-1 iz t͡ɕ ɔ-0 k ə-0 uz h ɔ-3 iz əː-0 ɗ ə-0 uz,ɓ o-5 f ə-5 nz n aː-1 uz t͡ɕ ɔ-0 m o-2 iz k ə-0 uz s a-0 uz t͡ɕ aː-3 l əː-1 iz t͡ɕ ɔ-0 k ə-0 uz h iz əː-0 ɗ ə-0 uz
+TQA_7_NAM_S0045_254,audio_data/private_test/TQA_7_NAM_S0045_254.wav,ɣ ɛ-4 t͡ɕ əː-0 iz ɗ o-0 ŋmz ɗ u-3,ɣ ɛ-4 t͡ɕ əː-0 iz ɗ o-0 ŋmz ɗ i-3
+TQA_7_NAM_S0045_107,audio_data/private_test/TQA_7_NAM_S0045_107.wav,z i-4 uz z i-4 tz ɓ a-0 iz ɗ e-4 nz ɗ ə-5 uz əː-0 ɲ ɨ-2 ŋz ɓ w i-5 k ə-0 iz k w eaː-0 ŋ̟z h o-1,z iə-4 uz z iə-4 tz ɓ a-0 iz ɗ e-4 nz t ə-5 uz əː-0 ɲ ɨ-2 ŋz ɓ w k ə-0 iz k w eaː-0 ŋ̟z f o-1
+TQA_7_NAM_S0045_222,audio_data/private_test/TQA_7_NAM_S0045_222.wav,t͡ɕ i-0 mz t͡ɕ w iə-0 nz ɓ a-4 tz s ə-0 uz ɗ ɔ-4 l aː-1 t͡ɕ i-0 mz s ə-0 uz,t͡ɕ i-0 mz t͡ɕ iə-0 nz ɓ tz s ə-0 uz ɗ ɔ-4 l aː-1 iz t͡ɕ i-0 mz s ə-0 uz
+TQA_7_NAM_S0045_108,audio_data/private_test/TQA_7_NAM_S0045_108.wav,t iə-4 ŋz h ɔ-4 tz z o-5 nz v aː-0 ŋz k aː-3 m a-5 tz n ɨə-4 kz,t iə-4 ŋz h aː-4 tz l o-5 nz v aː-0 ŋz k aː-3 m ə-5 tz n ɨə-4 kz
+TQA_7_NAM_S0045_291,audio_data/private_test/TQA_7_NAM_S0045_291.wav,s a-0 uz n a-1 iz m a-5 kz z u-1 ɗ aː-2 k ɔ-4 ɲ ɨ-2 ŋz f ɨə-0 ŋz t iə-5 nz tʰ o-0 ŋmz m i-0 ŋ̟z l iə-0 nz l aː-5 kz,s a-0 uz n a-1 iz m a-5 kpz z u-1 ɗ aː-2 k ɔ-4 ɲ ŋz f ɨə-0 ŋz t iə-5 nz tʰ o-0 ŋmz m i-0 ŋ̟z l iə-0 nz l aː-1 kz
+DNL_Nu_6_S0007_52,audio_data/private_test/DNL_Nu_6_S0007_52.wav,s w o-4 ŋmz ɗ ə-0 iz m aː-1 t͡ɕ əː-0 iz,s w o-4 ŋmz ɗ ə-0 iz m aː-1 t͡ɕ əː-0 iz
+DNL_Nu_6_S0007_17,audio_data/private_test/DNL_Nu_6_S0007_17.wav,ŋ ɛ-0 h aː-5 tz m ə-1 mz tʰ i-1 tʰ ə-1 mz n ɔ-4 f aː-3 h əː-0 iz ɗ ə-4 tz s w o-4 ŋmz ɗ ə-4 tz,ŋ ɛ-0 h aː-5 l a-1 mz tʰ i-1 tʰ a-1 nz n ɔ-4 h əː-0 iz ə-4 mz s o-4 ŋmz ɗ ə-1 nz
+TQA_7_NAM_S0045_197,audio_data/private_test/TQA_7_NAM_S0045_197.wav,x w e-0 əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz z u-4 pz t əː-4 k ə-0 uz n a-1 iz ɲ ɛ-4,x w e-0 əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz z u-4 pz t əː-4 k ə-0 uz n a-1 iz ɲ ɛ-4
+DNL_Nu_6_S0007_31,audio_data/private_test/DNL_Nu_6_S0007_31.wav,k aː-4 ɓ əː-0 iz z ɨə-4 iz s w o-4 iz tʰ ə-4 iz t͡ɕ i-0 mz h ɔ-4 tz t͡ɕ e-0 nz k ə-0 iz ɓ ɛ-1 nz z u-3,k aː-4 ɓ əː-0 iz z ɨə-1 t͡ɕ o-4 tʰ ə-4 iz t͡ɕ i-0 nz h ɔ-4 tz t͡ɕ e-0 nz k ə-0 iz ɓ ɛ-4 ŋ o-3
+DNL_Nu_6_S0007_22,audio_data/private_test/DNL_Nu_6_S0007_22.wav,aː-0 ɓ aː-5 nz t͡ɕ aː-3 l əː-1 iz ɗ u-4 ŋmz z o-1 iz ɗ ə-4 iz,ɓ aː-5 nz t͡ɕ aː-3 əː-1 iz ɗ u-4 ŋmz z o-1 iz ɗ ə-4 iz
+DNL_Nu_6_S0007_84,audio_data/private_test/DNL_Nu_6_S0007_84.wav,t͡ɕ u-4 ɣ ə-4 uz k ɔ-0 nz v aː-1 tʰ aː-4 iz ɗ o-5 k uə-3 ɓ aː-4 uz z ə-4 tz t ɨ-4 kz v aː-1 tʰ aː-4 iz ɗ o-5 k uə-3 ɓ aː-4 uz z ə-4 tz t ɨ-4 kz,l aː-1 ɓ uz k ɔ-0 nz t͡ɕ l aː-1 tʰ aː-4 iz ɗ o-5 k uə-3 ɓ aː-4 uz z ə-4 tz t ɨ-4 v ŋz tʰ aː-4 iz ɓ o-5 k uə-3 ɓ aː-4 uz h i-0 tz t kz
+TQA_7_NAM_S0045_295,audio_data/private_test/TQA_7_NAM_S0045_295.wav,t͡ɕ i-0 mz ɓ o-1 k ə-0 uz ə-4 pz t͡ɕ ɨ-4 ŋz n w o-0 iz k ɔ-0 nz m əː-4 iz n əː-3 tʰ e-4 n aː-1 uz,t͡ɕ i-0 mz ɓ o-1 k ə-0 uz ə-4 pz t͡ɕ u-4 ŋz n o-0 iz k ɔ-0 nz m əː-4 iz n ɔ-3 tʰ e-4 n aː-1 uz
+TQA_7_NAM_S0045_158,audio_data/private_test/TQA_7_NAM_S0045_158.wav,n e-0 nz t͡ɕ u-4 ŋmz x o-0 ŋmz tʰ e-3 ɗ i-0 l aː-5 iz ɓ i-1 ŋ̟z tʰ ɨə-1 ŋz t͡ɕ e-0 nz m a-5 tz ɗ ə-4 tz,n e-0 nz t͡ɕ u-4 ŋmz x o-0 ŋmz tʰ e-3 ɗ i-0 l aː-5 iz ɓ i-1 ŋ̟z tʰ ɨə-1 ŋz t͡ɕ e-0 nz m ə-5 tz ɗ ə-4 tz
+TQA_7_NAM_S0045_200,audio_data/private_test/TQA_7_NAM_S0045_200.wav,x o-0 ŋmz ɲ əː-4 t͡ɕ ɔ-0 t͡ɕ i-0 mz w o-4 ŋmz n ɨə-4 kz ɗ e-3 n ɔ-4 h aː-4 tz x o-0 h ɔ-5 ŋmz,o-0 ŋmz ɲ əː-4 t͡ɕ ɔ-0 t͡ɕ i-0 mz o-4 ŋmz n ɨə-4 kz ɗ e-3 n ɔ-4 x aː-4 tz x o-0 h ə-5 uz
+TQA_7_NAM_S0045_84,audio_data/private_test/TQA_7_NAM_S0045_84.wav,t͡ɕ i-0 mz ɛ-4 nz z u-3 m əː-3 h o-5 iz l ɨə-5 nz ɓ a-0 iz h w aː-0 z ə-2 nz l o-4 iz z u-3 t͡ɕ aː-0 uz k eaː-4 ŋ̟z v ə-2 iz m ə-1 mz n ɔ-0 nz,t͡ɕ i-0 mz ɛ-4 nz m əː-0 h o-5 iz l ɨə-5 nz ɓ a-0 iz h w aː-0 s ə-4 nz l o-4 iz z i-3 t͡ɕ aː-0 uz k aː-4 iz v v ə-5 iz m ə-1 mz n ɔ-0 nz
+TQA_7_NAM_S0045_117,audio_data/private_test/TQA_7_NAM_S0045_117.wav,h ə-0 nz əː-0 iz k ə-5 uz k e-3 l aː-5 iz ɗ i-0,h ə-0 əː-0 k ə-5 uz k e-3 l aː-5 iz ɓ i-0
+TQA_7_NAM_S0045_292,audio_data/private_test/TQA_7_NAM_S0045_292.wav,h iə-5 nz t aː-5 iz əː-0 m o-5 tz s o-4 n ɨə-4 kz ŋ ɨə-1 iz t aː-0 v ə-2 nz s ɨ-3 z u-5 ŋmz ɓ ɨ-0 uz ɗ iə-5 nz ɓ o-1 k ə-0 uz,h iə-5 nz t aː-5 iz əː-0 m o-5 tz s o-4 n ɨə-4 kz m ɨə-1 iz t aː-0 v nz s aː-3 z u-1 ŋmz ɓ ɨ-0 uz ɗ iə-5 nz ɓ o-5 k ə-0 uz
+TQA_7_NAM_S0045_66,audio_data/private_test/TQA_7_NAM_S0045_66.wav,h w aː-0 x w ɛ-0 s a-4 kz n əː-0 iz n əː-0 iz,h aː-1 x w ɛ-4 s a-4 kz n əː-0 iz n əː-4 iz
+DNL_Nu_6_S0007_40,audio_data/private_test/DNL_Nu_6_S0007_40.wav,t͡ɕ i-0 mz ɓ a-0 iz t͡ɕ e-0 nz t͡ɕ əː-1 iz,t͡ɕ i-0 mz m aː-0 iz z i-0 mz t͡ɕ əː-1 iz
+TQA_7_NAM_S0045_58,audio_data/private_test/TQA_7_NAM_S0045_58.wav,k aː-4 kz k ə-5 uz h a-2 iz t i-1 mz z u-4 pz t əː-4,k aː-4 kz k ə-5 h a-0 iz t i-1 mz z u-4 pz t əː-4
+TQA_7_NAM_S0045_293,audio_data/private_test/TQA_7_NAM_S0045_293.wav,ɓ ɨ-0 uz ɗ iə-5 nz n a-1 iz k ɔ-4 h a-3 nz m o-5 tz l w aː-5 iz t ɛ-0 mz z iə-0 ŋz,ɓ ɨ-0 uz ɗ iə-5 nz n a-1 iz k ɔ-4 h a-1 nz m o-5 tz l w aː-5 iz t ɛ-0 mz z iə-0 ŋz
+DNL_Nu_6_S0007_54,audio_data/private_test/DNL_Nu_6_S0007_54.wav,t͡ɕ i-0 mz t͡ɕ aː-3 l əː-1 iz,t͡ɕ i-0 mz t͡ɕ aː-3 l əː-1 iz
+TQA_7_NAM_S0045_286,audio_data/private_test/TQA_7_NAM_S0045_286.wav,ɲ ɨ-0 ŋz z u-1 ɓ a-0 iz s aː-0 ɗ e-4 nz ɗ ə-0 uz,ɲ ɨ-0 ŋz h o-1 ɓ a-0 iz s aː-0 ɗ e-4 nz ɗ ə-0 uz
+DNL_Nu_6_S0007_92,audio_data/private_test/DNL_Nu_6_S0007_92.wav,ɓ aː-4 uz aː-0 n e-4 uz ɲ ɨ-0 n e-4 uz ɲ ɨ-0 ŋ ɨə-1 iz x aː-4 kz tʰ a-4 ŋz tʰ i-1 k ɔ-0 iz ɲ ɨ-0 ɛ-0 mz l aː-1 tʰ uə-0,ɓ aː-4 uz a-0 nz ɛ-4 ɲ ɨ-0 n e-4 uz ɲ ɨ-0 ŋ ɨə-1 iz x aː-4 kz tʰ a-4 mz tʰ i-1 k ɔ-0 ɲ ɨ-0 ɛ-0 mz l tʰ
+DNL_Nu_6_S0007_28,audio_data/private_test/DNL_Nu_6_S0007_28.wav,h a-0 iz ɗ ɔ-4 v iə-5 tz n aː-0 mz aː-0,h a-0 iz ɗ ɔ-4 v iə-5 tz n aː-0 mz aː-1
+TQA_7_NAM_S0045_31,audio_data/private_test/TQA_7_NAM_S0045_31.wav,k ə-5 uz t͡ɕ aː-3 l əː-1 iz h i-1 ŋ̟z eaː-3 ŋ̟z s o-4 m ɨə-1 iz ɗ i-0,k ə-5 uz t͡ɕ aː-3 l əː-1 iz m i-1 ŋ̟z ŋ a-1 ŋ̟z s o-4 m əː-0 iz ɗ i-0
+TQA_7_NAM_S0045_206,audio_data/private_test/TQA_7_NAM_S0045_206.wav,h eaː-1 ŋ̟z ɗ o-5 ŋmz k uə-3 k aː-4 kz k ə-5 uz ɓ ɛ-4 ɣ ə-0 iz z aː-0 t͡ɕ w iə-5 nz ɗ a-0 uz l ɔ-1 ŋmz v aː-1 uz s aː-4 ŋz h o-0 mz s a-0 uz,h i-1 ŋ̟z ɗ o-5 ŋmz k uə-3 k aː-4 kz k ə-5 uz ɓ ɛ-4 ɣ ə-0 iz z aː-0 t͡ɕ w iə-5 nz ɗ a-0 uz l ɔ-1 ŋmz v aː-1 uz s aː-4 ŋz h o-0 mz s a-0 uz
+TQA_7_NAM_S0045_127,audio_data/private_test/TQA_7_NAM_S0045_127.wav,ɓ o-5 f ə-5 nz i-0 nz ɗ ə-0 mz t͡ɕ ɔ-0 ŋmz k ə-0 uz s a-0 uz t͡ɕ aː-3 l əː-1 iz t͡ɕ ɔ-0 k ə-0 uz h ɔ-3 iz n aː-1 uz,ɓ o-5 v ə-5 nz i-0 mz ɗ ə-5 ŋmz t͡ɕ ɔ-0 ŋmz k ə-0 uz s a-0 uz t͡ɕ aː-3 l əː-1 iz t͡ɕ ɔ-0 k ə-0 uz h ɔ-3 iz n aː-1 uz
+TQA_7_NAM_S0045_256,audio_data/private_test/TQA_7_NAM_S0045_256.wav,s əː-0 nz k aː-0 h aː-4 tz ɣ ə-5 tz ɣ u-1,k aː-0 h aː-4 tz ɣ ə-5 tz ɣ o-1
+DNL_Nu_6_S0007_78,audio_data/private_test/DNL_Nu_6_S0007_78.wav,t͡ɕ ɔ-0 ŋmz k w o-5 kpz tʰ i-0 t͡ɕ a-5 iz ɓ aː-4 uz tʰ a-4 ŋz v aː-1 ɓ aː-4 uz z ə-4 tz v w i-0 s ɨə-4 ŋz v i-1 m i-1 ŋ̟z tʰ a-4 ŋz,t͡ɕ ɔ-0 ŋmz k w o-5 kpz tʰ i-0 t͡ɕ a-0 iz ɓ uz k aː-1 uz tʰ a-4 ŋz v aː-1 ɓ aː-4 ŋz z ə-4 tz v i-0 s o-4 v i-1 m i-1 ŋ̟z tʰ a-4
+TQA_7_NAM_S0045_205,audio_data/private_test/TQA_7_NAM_S0045_205.wav,k ə-5 uz t͡ɕ aː-3 l əː-1 iz z u-4 pz t əː-4 ɲ ɛ-4 tʰ aː-3 uz,k ə-5 uz t͡ɕ aː-3 l əː-1 iz l iz t əː-4 ɲ ɛ-4 tʰ aː-3 uz
+TQA_7_NAM_S0045_255,audio_data/private_test/TQA_7_NAM_S0045_255.wav,k aː-3 t w aː-4 nz t͡ɕ i-0 mz k u-0,k aː-3 t w aː-4 nz t͡ɕ i-0 mz k u-2
+TQA_7_NAM_S0045_26,audio_data/private_test/TQA_7_NAM_S0045_26.wav,aː-0 t əː-4 ɓ iə-4 tz h i-1 ŋ̟z eaː-3 ŋ̟z s o-4 ɓ a-3 iz l aː-1 k ɔ-0 nz t͡ɕ i-0 mz s ə-0 uz,aː-0 t əː-4 ɓ iə-4 tz h i-1 ŋ̟z i-1 ŋ̟z s o-4 ɓ a-1 iz l aː-1 k ɔ-0 nz t͡ɕ i-0 uz s ə-0 uz
+TQA_7_NAM_S0045_115,audio_data/private_test/TQA_7_NAM_S0045_115.wav,ɲ ɨ-2 ŋz l w aː-1 iz t͡ɕ i-0 mz k w eaː-0 ŋ̟z h o-1 i-0 z əː-0 p aː-0 uz l aː-1 ɗ aː-5 iz ɓ aː-1 ŋz tʰ iə-0 nz ŋ aː-0 t͡ɕ i-0 mz k əː-0 p u-4 kpz,ɲ ŋz l w aː-1 iz t͡ɕ i-0 mz k w eaː-0 ŋ̟z h o-1 i-0 z o-0 ɓ aː-0 uz l aː-1 ɗ aː-5 iz ɓ aː-1 ŋz tʰ iə-0 nz ŋ aː-0 t͡ɕ i-0 mz k əː-0 ɓ u-4 kpz
+DNL_Nu_6_S0007_93,audio_data/private_test/DNL_Nu_6_S0007_93.wav,ɛ-0 mz ɗ ɨ-1 ŋz tʰ aː-4 iz ɗ o-5 v ɛ-3 m a-5 tz ɓ w o-1 nz h a-0 iz h a-0 iz t ɨ-4 kz z ə-5 nz ɲ ɛ-4,ɛ-0 mz t ɨ-1 tʰ t͡ɕ ɔ-0 ɓ ɛ-4 m aː-5 tz ɓ o-1 iz h a-0 iz h a-0 iz t u-4 kz z ə-5 nz v e-4
+TQA_7_NAM_S0045_251,audio_data/private_test/TQA_7_NAM_S0045_251.wav,ɗ əː-2 s w o-4 ŋmz k eaː-1 ŋ̟z m e-1 mz,ɗ əː-0 s o-4 ŋmz k i-1 ŋ̟z m e-1 nz
+TQA_7_NAM_S0045_136,audio_data/private_test/TQA_7_NAM_S0045_136.wav,i-0 ɓ e-0 t͡ɕ e-0 nz m a-5 tz h o-1 ɓ ə-1 iz tʰ iə-0 nz ŋ aː-0 t͡ɕ a-3 ŋz m w o-4 tz ɗ aː-0 ŋz ɓ əː-0 iz l o-5 iz,i-0 ɓ e-0 t͡ɕ e-0 nz m a-5 tz h o-1 ɓ ə-1 iz tʰ iə-0 nz ŋ aː-0 t͡ɕ a-4 ŋz ɓ u-4 tz ɗ aː-0 ŋz ɓ əː-0 iz l o-5 iz
+TQA_7_NAM_S0045_71,audio_data/private_test/TQA_7_NAM_S0045_71.wav,m w o-0 nz tʰ u-4 m ɨ-1 ŋz v w i-0,m w o-4 nz tʰ u-4 m ɨ-1 ŋz v i-0
+TQA_7_NAM_S0045_114,audio_data/private_test/TQA_7_NAM_S0045_114.wav,k w eaː-0 ŋ̟z h o-1 i-0 z əː-0 p aː-0 uz k ɔ-4 ɲ ɨ-2 ŋz l w aː-1 iz t͡ɕ i-0 mz n aː-1 uz,k w eaː-0 ŋ̟z h o-1 i-0 l əː-0 ɓ aː-0 uz k ɔ-4 ɲ ɨ-2 ŋz l w aː-1 iz t͡ɕ i-0 mz tʰ aː-4 uz
+TQA_7_NAM_S0045_12,audio_data/private_test/TQA_7_NAM_S0045_12.wav,ɓ ə-0 iz z əː-1 t͡ɕ u-4 ŋmz m i-1 ŋ̟z ɗ aː-2 ɓ iə-4 tz h e-4 tz t e-0 nz k uə-3 k aː-4 kz l w aː-1 iz t͡ɕ i-0 mz t͡ɕ ɔ-0 ŋmz ɓ ɨ-4 kz t͡ɕ eaː-0 ŋ̟z t͡ɕ e-0 nz z o-1 iz,z əː-1 t͡ɕ u-4 m i-1 ŋ̟z ɗ aː-2 ɓ iə-4 tz h e-4 tz t e-0 iz k uə-3 k aː-4 kz l w aː-1 iz t͡ɕ i-0 t͡ɕ ɔ-0 ŋmz kz t͡ɕ eaː-0 ŋ̟z t͡ɕ e-0 nz z o-1 iz
+TQA_7_NAM_S0045_202,audio_data/private_test/TQA_7_NAM_S0045_202.wav,k a-4 tz k aː-3 ɗ aː-4 mz k ɔ-3 l ə-2 nz ɓ o-0 ŋmz h w aː-0 k u-4 kpz ɓ ɔ-3 v aː-1 uz l o-1 ŋmz s əː-0 nz k aː-0,aː-0 k a-4 tz k aː-3 ɗ aː-4 mz k ɔ-3 l ə-4 nz ɓ o-0 ŋmz k u-4 h w aː-0 k u-4 ɓ ɔ-3 v aː-1 uz l o-1 ŋmz s əː-0 nz k aː-0 mz
+TQA_7_NAM_S0045_235,audio_data/private_test/TQA_7_NAM_S0045_235.wav,z u-4 pz f aː-4 tz t aː-4 nz h aː-5 tz z o-4 ŋmz k ə-0 iz z ɨ-1 ŋz,z u-4 pz f aː-4 tz t aː-4 nz h aː-5 tz ɗ o-4 ŋmz k ə-0 iz z ŋz
+TQA_7_NAM_S0045_28,audio_data/private_test/TQA_7_NAM_S0045_28.wav,h i-1 ŋ̟z eaː-3 ŋ̟z s o-4 t aː-4 mz l aː-1 k ɔ-0 nz t͡ɕ i-0 mz k u-4 m ɛ-1 uz,h i-1 ŋ̟z i-1 ŋ̟z s o-4 t aː-4 mz l aː-1 k ɔ-0 nz t͡ɕ i-0 mz k u-4 m ɛ-1 uz
+DNL_Nu_6_S0007_75,audio_data/private_test/DNL_Nu_6_S0007_75.wav,k ə-0 uz t͡ɕ w iə-5 nz tʰ o-3 iz ɓ ɔ-4 ŋmz,k ə-0 uz t͡ɕ w iə-5 nz tʰ o-1 iz ɓ ɔ-4 ŋmz
+DNL_Nu_6_S0007_99,audio_data/private_test/DNL_Nu_6_S0007_99.wav,v ə-5 iz ɓ aː-5 nz h a-2 iz t͡ɕ ɔ-0 t əː-4 ɓ iə-4 tz z əː-1 z aː-0 t͡ɕ əː-0 iz ɓ aː-4 uz k ɔ-0 nz l aː-1 mz ɣ i-1,v ə-0 iz ɓ aː-5 nz h a-0 iz t͡ɕ ɔ-0 t əː-4 ɓ iə-4 tz z o-1 iz z aː-0 t͡ɕ əː-0 iz ɓ aː-4 uz k ɔ-0 l aː-1 mz ɣ i-1
+TQA_7_NAM_S0045_233,audio_data/private_test/TQA_7_NAM_S0045_233.wav,a-0 nz s ə-0 uz ɓ ɔ-5 k ɔ-4 h aː-5 iz v aː-1 ɗ o-5 ŋmz v ə-5 tz ɣ a-5 mz ɲ ə-4 mz,a-0 nz s ə-0 uz ɓ ɔ-5 k ɔ-4 h aː-5 iz v aː-1 ɗ o-5 ŋmz v ə-5 tz ɣ aː-5 uz ɲ ə-4 mz
+DNL_Nu_6_S0007_53,audio_data/private_test/DNL_Nu_6_S0007_53.wav,tʰ i-4 k̟z l a-4 mz tʰ i-4 k̟z l a-4 mz,t i-4 l a-4 tʰ i-4 k̟z l a-4 ŋz
+TQA_7_NAM_S0045_199,audio_data/private_test/TQA_7_NAM_S0045_199.wav,h aː-0 iz k ə-5 uz ɓ ɛ-4 ɓ a-4 tz t͡ɕ i-0 mz v aː-1 uz l o-1 ŋmz ɲ ɨ-0 ŋz l aː-5 iz x o-0 ŋmz,h aː-0 iz k ə-5 uz ɓ ɛ-4 ɓ a-4 kz t͡ɕ i-0 mz v aː-1 uz l o-1 ŋmz ɲ ɨ-0 ŋz l aː-5 iz x o-0 ŋmz
+TQA_7_NAM_S0045_289,audio_data/private_test/TQA_7_NAM_S0045_289.wav,əː-0 n ɨə-4 kz t aː-0 t͡ɕ ɔ-0 ŋmz k w o-5 kpz x əː-3 iz ŋ iə-2 l aː-0 mz s əː-0 nz t͡ɕ o-4 ŋmz k w ə-0 nz m i-0 ŋ̟z,əː-0 n ɨə-4 kz t aː-0 t͡ɕ ɔ-0 ŋmz k o-5 kz x ɔ-3 iz ŋ iə-4 l aː-0 mz s əː-0 nz t͡ɕ o-4 ŋmz k w ə-0 nz m i-0 ŋ̟z
+TQA_7_NAM_S0045_20,audio_data/private_test/TQA_7_NAM_S0045_20.wav,aː-0 ɓ ɨ-4 kz t͡ɕ eaː-0 ŋ̟z s o-4 ɓ o-4 nz l aː-1 k ɔ-0 nz t͡ɕ i-0 mz ɣ ɔ-2 k iə-4 nz,aː-0 ɓ ɨə-4 kz t͡ɕ eaː-0 ŋ̟z s əː-4 v o-4 nz l aː-1 k ɔ-0 nz t͡ɕ i-0 kpz k iə-4 nz
+DNL_Nu_6_S0007_13,audio_data/private_test/DNL_Nu_6_S0007_13.wav,h aː-5 tz n a-4 ŋz ɓ ɛ-4 k ɔ-0 nz,h aː-5 ŋ a-1 nz ɗ e-4 k ɔ-0 nz
+TQA_7_NAM_S0045_122,audio_data/private_test/TQA_7_NAM_S0045_122.wav,m i-1 ŋ̟z ɗ ɔ-3 t͡ɕ ɔ-4 tz v aː-1 ɲ ɔ-3 ɲ ɨ-0 k w aː-3 əː-4 tz k ɔ-4 k a-5 pz m ɔ-3 tʰ eaː-0 ŋ̟z m eaː-3 ŋ̟z,m i-1 ŋ̟z ɗ ɔ-3 t͡ɕ ɔ-4 tz v aː-1 ɲ ɔ-3 ɲ ɨ-0 k w aː-4 əː-4 tz k ɔ-4 k a-5 pz n ɔ-4 tʰ ŋ̟z m a-5 ŋ̟z
+TQA_7_NAM_S0045_230,audio_data/private_test/TQA_7_NAM_S0045_230.wav,t͡ɕ i-0 mz k ɔ-4 ɓ o-5 l o-0 l o-0 ŋmz ɗ w o-0 iz z ɨ-5 kz z əː-2 s a-4 pz m a-1 uz m uə-4 z ə-4 tz ɗ ɛ-5 pz l aː-1 t͡ɕ i-0 mz k o-0 ŋmz eaː-0 ŋ̟z,t͡ɕ i-0 mz k ɔ-4 ɓ o-5 l o-0 ŋmz ɗ o-0 iz z u-4 kz z əː-0 s a-4 kz m a-1 uz m o-4 z ə-4 tz ɗ ɛ-5 pz l aː-1 t͡ɕ i-0 mz k o-0 ŋmz eaː-0 ŋ̟z
+TQA_7_NAM_S0045_14,audio_data/private_test/TQA_7_NAM_S0045_14.wav,h ə-0 nz əː-0 iz k ə-5 uz k e-3 t͡ɕ ɨə-4 kz ɗ i-0,ə-0 nz iz k ə-5 uz k ɛ-4 t͡ɕ ɨə-4 kz
+TQA_7_NAM_S0045_234,audio_data/private_test/TQA_7_NAM_S0045_234.wav,l aː-1 mz t͡ɕ a-0 nz ɗ ɛ-5 pz ɗ o-1 t͡ɕ aː-0 ŋz t͡ɕ i-4 z aː-0 ɗ i-1 ŋ̟z t ɨ-1 l o-0 ŋmz t͡ɕ i-0 mz,l aː-1 ŋz t͡ɕ a-0 nz ɗ ɛ-5 pz ɗ əː-4 t͡ɕ a-0 nz t͡ɕ i-4 t͡ɕ ɔ-0 ŋmz z aː-0 ɗ i-1 ŋ̟z t ɨ-1 l o-0 ŋmz t͡ɕ i-0 mz
+TQA_7_NAM_S0045_50,audio_data/private_test/TQA_7_NAM_S0045_50.wav,k aː-4 kz k ə-5 uz t͡ɕ aː-3 l əː-1 iz z u-4 pz t əː-4 k aː-4 kz k ə-0 uz h ɔ-3 iz s a-0 uz ɲ ɛ-4,k aː-4 kz k ə-5 uz t͡ɕ aː-3 l əː-1 iz z u-4 pz t əː-4 k aː-4 kz k ə-0 uz h iz s a-0 uz ɲ
+TQA_7_NAM_S0045_98,audio_data/private_test/TQA_7_NAM_S0045_98.wav,t͡ɕ i-0 mz ɗ aː-5 iz ɓ aː-1 ŋz t͡ɕ ə-0 nz v aː-1 ŋz m ɔ-3 ɗ ɔ-3 ɗ aː-0 ŋz t͡ɕ aː-0 uz l ɨə-5 nz,t͡ɕ i-0 mz ɗ aː-5 iz ɓ aː-1 ŋz t͡ɕ ə-0 nz v aː-1 ŋz m ɔ-3 ɗ ɔ-3 ɗ aː-0 ŋz t͡ɕ aː-0 uz l w ɨə-5 nz
+TQA_7_NAM_S0045_129,audio_data/private_test/TQA_7_NAM_S0045_129.wav,ɓ e-0 ɲ ɨ-2 ŋz t iə-4 ŋz t͡ɕ i-0 mz z i-4 uz z i-4 tz k ə-4 tz k w eaː-0 ŋ̟z k w eaː-0 ŋ̟z ɲ aː-1,ɓ e-1 ɲ ŋz t iə-4 nz t͡ɕ i-0 mz l iə-4 uz z i-4 tz k aː-4 kz k w eaː-0 ŋ̟z k w eaː-0 ŋ̟z ɲ aː-1
+TQA_7_NAM_S0045_258,audio_data/private_test/TQA_7_NAM_S0045_258.wav,t əː-4 ɗ ɔ-5 kpz s ɔ-0 ŋmz z o-1 iz ɓ ə-0 iz z əː-1 k aː-4 kz k ə-5 uz t͡ɕ aː-3 l əː-1 iz z u-4 pz t əː-4 ɲ ɨ-2 ŋz k ə-0 uz h ɔ-3 iz n a-1 iz ɲ ɛ-4,t əː-4 ɗ ɔ-5 kpz s ɔ-0 ŋmz z o-1 iz ɓ ə-0 iz z əː-1 k aː-4 kz k ə-5 uz t͡ɕ aː-3 l əː-1 iz z u-4 pz t əː-4 ɲ ɨ-2 ŋz k ə-0 uz h ɔ-3 iz n a-1 iz ɲ ɛ-4
+TQA_7_NAM_S0045_125,audio_data/private_test/TQA_7_NAM_S0045_125.wav,ɗ aː-5 iz ɓ aː-1 ŋz k ɔ-4 t͡ɕ ə-0 nz v aː-1 ŋz m ɔ-3 ɗ ɔ-3 m o-2 iz l ə-1 nz v o-2 k eaː-4 ŋ̟z l aː-5 iz f aː-4 tz z aː-0 n e-0 nz t iə-4 ŋz v i-0 v u-0 v i-0 v u-4 tz,aː-1 ŋz ɗ aː-5 iz ɓ aː-1 ŋz k ɔ-4 t͡ɕ ə-0 nz v aː-1 ŋz m ɔ-3 ɗ ɔ-3 m o-2 iz l ə-1 nz v k a-4 ŋ̟z m iz s aː-4 tz z aː-0 ɲ ɨ-2 ŋz t iə-4 ŋz v i-0 v o-0 v i-0 h u-4 tz
+TQA_7_NAM_S0045_99,audio_data/private_test/TQA_7_NAM_S0045_99.wav,ɓ ɔ-4 ŋmz t͡ɕ ɛ-0 z əː-5 pz m a-5 tz ɗ ə-4 tz,ɓ ɔ-4 ŋmz t͡ɕ ɛ-0 l o-5 pz m a-5 tz ɗ ə-4 tz
+DNL_Nu_6_S0007_87,audio_data/private_test/DNL_Nu_6_S0007_87.wav,ɛ-0 mz h a-2 iz tʰ o-3 iz ɓ ɔ-4 ŋmz tʰ o-3 iz k aː-4 kz ɓ ɔ-4 ŋmz z u-4 pz tʰ ə-1 iz ɲ ɛ-4,ɛ-0 mz h a-0 iz m ɛ-0 mz h aː-2 iz tʰ o-1 ɓ ɔ-4 ŋmz tʰ əː-4 k ə-4 tz ɓ ɔ-0 ŋmz z u-4 kpz tʰ ə-1 iz ɲ iə-4
+DNL_Nu_6_S0007_50,audio_data/private_test/DNL_Nu_6_S0007_50.wav,n a-1 iz ɓ aː-5 nz t͡ɕ i-0 mz əː-0 iz,ŋ a-1 iz ɗ aː-4 nz t͡ɕ i-0 o-0 iz
+TQA_7_NAM_S0045_126,audio_data/private_test/TQA_7_NAM_S0045_126.wav,t əː-4 ɗ o-4 k aː-4 kz k ə-5 uz ɲ ɛ-4,t əː-4 ɗ o-1 nz k aː-4 k ə-5 uz ɲ aː-4 tz
+DNL_Nu_6_S0007_9,audio_data/private_test/DNL_Nu_6_S0007_9.wav,ŋ ɛ-0 h aː-5 tz m ə-1 mz tʰ i-1 tʰ ə-1 mz n ɔ-4 f aː-3 h əː-0 iz ə-4 mz s w o-4 ŋmz ɗ ə-4 tz,ŋ ɛ-0 h aː-5 nz n a-1 mz tʰ i-1 tʰ ə-1 mz n ɔ-4 v aː-3 əː-0 iz ə-4 mz s o-4 ŋmz ɗ ə-4 tz
+TQA_7_NAM_S0045_135,audio_data/private_test/TQA_7_NAM_S0045_135.wav,i-0 ə-0 iz ɗ aː-5 iz ɓ aː-1 ŋz t͡ɕ aː-0 uz l ɨə-5 nz t͡ɕ e-0 nz ɓ ə-1 uz t͡ɕ əː-1 iz s eaː-0 ŋ̟z tʰ a-3 mz,i-0 aː-0 ɗ aː-5 iz ɓ aː-1 ŋz t͡ɕ aː-0 uz l ɨə-5 nz t͡ɕ ə-0 nz n e-1 nz t͡ɕ əː-1 iz s eaː-0 ŋ̟z tʰ aː-3 mz
+TQA_7_NAM_S0045_187,audio_data/private_test/TQA_7_NAM_S0045_187.wav,tʰ aː-3 uz əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz z u-4 pz t əː-4 k ə-0 uz h ɔ-3 iz n a-1 iz ɲ ɛ-4,tʰ aː-3 uz əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz z u-4 pz t əː-4 k ə-0 uz h ɔ-3 iz n a-1 iz ɲ ɛ-4
+DNL_Nu_6_S0007_71,audio_data/private_test/DNL_Nu_6_S0007_71.wav,t͡ɕ i-4 ŋ̟z s aː-4 kz z o-1 iz ɗ ɔ-4,t͡ɕ i-4 ŋ̟z s aː-4 tz z o-1 iz ɗ ɔ-4
+DNL_Nu_6_S0007_36,audio_data/private_test/DNL_Nu_6_S0007_36.wav,t͡ɕ i-0 mz t͡ɕ aː-3 l əː-1 iz,t͡ɕ i-0 mz t͡ɕ aː-3 l əː-1 iz
+TQA_7_NAM_S0045_280,audio_data/private_test/TQA_7_NAM_S0045_280.wav,m o-2 iz n a-0 mz ɓ o-1 k ə-0 uz ɗ ɛ-3 ɲ iə-1 uz l ɨə-4,m o-2 iz n a-0 mz ɓ o-1 k ə-0 uz ɗ e-3 ɲ iə-1 uz l ɨə-4
+TQA_7_NAM_S0045_191,audio_data/private_test/TQA_7_NAM_S0045_191.wav,ɓ o-0 ŋmz k u-4 kpz s o-4 ŋmz tʰ w aː-3 iz m aː-4 iz ɓ e-0 nz ɓ əː-1 z aː-1 uz z ɨə-2 ɗ aː-4 mz k ɔ-3 z aː-5 iz,ɓ o-0 ŋmz k u-4 kpz s o-4 ŋmz h w iz m aː-4 iz ɓ e-0 nz ɓ əː-1 z aː-1 uz s ɨ-2 ɗ aː-4 mz k ɔ-3 z aː-5 iz
+TQA_7_NAM_S0045_216,audio_data/private_test/TQA_7_NAM_S0045_216.wav,t əː-4 v aː-1 k aː-4 kz k ə-5 uz k u-1 ŋmz ɗ o-4 ɲ a-0 uz v e-1 t e-0 nz k uə-3 k aː-4 kz l w aː-1 iz t͡ɕ i-0 mz ɲ ɛ-4 ɗ ɨə-5 kz tʰ o-0 iz,t əː-4 v aː-1 k aː-4 kz k ə-5 uz k u-1 ŋmz ɗ o-4 iz ɲ a-0 uz v e-1 t e-0 nz k uə-3 k aː-4 kz l w aː-1 iz t͡ɕ i-0 mz ɲ ɛ-4 ɗ ɨə-5 tʰ əː-0
+DNL_Nu_6_S0007_56,audio_data/private_test/DNL_Nu_6_S0007_56.wav,t͡ɕ i-0 mz x o-0 ŋmz ɓ iə-4 tz ɓ əː-0 iz,t͡ɕ i-1 mz x o-0 ŋmz ɗ i-4 tz ɓ aː-0 iz
+DNL_Nu_6_S0007_34,audio_data/private_test/DNL_Nu_6_S0007_34.wav,ɗ ɨ-4 ŋz ɗ ə-0 iz m aː-1 t͡ɕ əː-0 iz,v ə-4 nz ɗ e-0 m aː-1 t͡ɕ əː-0 iz
+TQA_7_NAM_S0045_54,audio_data/private_test/TQA_7_NAM_S0045_54.wav,ɓ e-0 t͡ɕ i-0 mz ɛ-4 nz z ə-2 nz ɗ ɨə-1 ŋz t͡ɕ ɔ-0 m uə-1 s w ə-0 nz v e-1,ɓ e-0 t͡ɕ i-0 mz ɛ-4 mz z ə-4 nz ɗ ɨə-1 ŋz t͡ɕ ɔ-0 m uə-1 s w ə-0 nz v e-1
+DNL_Nu_6_S0007_39,audio_data/private_test/DNL_Nu_6_S0007_39.wav,t͡ɕ i-0 mz k ɔ-4 ɗ o-0 iz k eaː-4 ŋ̟z,x i-0 k ɔ-4 l o-0 k eaː-4 ŋ̟z
+TQA_7_NAM_S0045_257,audio_data/private_test/TQA_7_NAM_S0045_257.wav,ɓ əː-1 t͡ɕ ɛ-0 z ə-4 tz m aː-4 tz,o-0 t͡ɕ i-0 z ə-4 tz l aː-4 kz
+TQA_7_NAM_S0045_183,audio_data/private_test/TQA_7_NAM_S0045_183.wav,t o-5 iz ŋ iə-5 pz k ɔ-0 nz t͡ɕ i-0 mz x i-0 n ɔ-4 k ɔ-1 nz s o-4 ŋmz v aː-1 k aː-0 h aː-4 tz,t o-5 iz ŋ iə-5 pz k ɔ-0 nz t͡ɕ i-0 mz x i-0 n ɔ-4 k ɔ-1 nz s o-4 ŋmz v aː-1 k aː-0 h aː-4 tz
+TQA_7_NAM_S0045_141,audio_data/private_test/TQA_7_NAM_S0045_141.wav,s e-0 v ɛ-0 nz h o-1 ɲ ɨ-2 ŋz k ɔ-0 nz t͡ɕ i-0 mz k əː-0 p u-4 kpz h ɔ-4 tz l e-0 nz l eaː-0 ŋ̟z l eaː-3 ŋ̟z,s e-0 v aː-0 nz h o-1 ɲ ɨ-2 ŋz k ɔ-0 nz t͡ɕ i-0 mz k əː-0 v u-4 kpz h a-4 tz l e-0 nz l a-0 ŋ̟z l a-5 ŋ̟z
+TQA_7_NAM_S0045_11,audio_data/private_test/TQA_7_NAM_S0045_11.wav,ə-0 iz ɗ ɔ-4 l aː-1 s i-0 nz k u-4 m ɛ-1 uz k aː-4 kz k ə-5 uz aː-0,aː-0 ɗ ɔ-4 l aː-1 t͡ɕ i-0 mz k o-4 m ɛ-0 uz k aː-4 kz k uz w aː-5 nz
+TQA_7_NAM_S0045_281,audio_data/private_test/TQA_7_NAM_S0045_281.wav,m o-2 iz l ɨə-4 h aː-0 iz t͡ɕ ɨ-4 ŋz,m o-0 iz l ɨə-1 h aː-0 iz t͡ɕ ɨ-4 ŋz
+TQA_7_NAM_S0045_195,audio_data/private_test/TQA_7_NAM_S0045_195.wav,n ɔ-4 iz l aː-1 t iə-4 ŋz h ɔ-4 tz k uə-3 t͡ɕ i-0 mz t͡ɕ əː-3 l e-0 nz ɓ w o-1 nz tʰ aː-3 mz,ɗ ɔ-4 l aː-1 t iə-4 ŋz h ɔ-4 tz k uə-3 t͡ɕ i-0 mz t͡ɕ ɔ-3 n e-0 nz m o-1 nz tʰ aː-3 mz
+TQA_7_NAM_S0045_250,audio_data/private_test/TQA_7_NAM_S0045_250.wav,m o-5 tz t͡ɕ u-4 ɓ ɔ-4 iz k aː-4,m o-5 tz t͡ɕ u-4 ɓ ɔ-4 iz k aː-4
+TQA_7_NAM_S0045_166,audio_data/private_test/TQA_7_NAM_S0045_166.wav,ɲ ɨ-0 ŋz s aː-4 ŋz h o-0 mz s a-0 uz x i-0 v ɨə-1 s w ɛ-1 k eaː-4 ŋ̟z ɗ ɔ-4 nz ɓ i-1 ŋ̟z m i-0 ŋ̟z,ɲ ɨ-0 ŋz s aː-4 ŋz h o-0 mz s a-0 uz x i-0 v ɨə-1 s ɛ-4 k eaː-4 ŋ̟z ɗ ɔ-4 nz ɓ i-1 ŋ̟z m i-0 ŋ̟z
+TQA_7_NAM_S0045_207,audio_data/private_test/TQA_7_NAM_S0045_207.wav,s əː-0 nz k aː-0 t͡ɕ e-4 tz v i-1 ɗ ɔ-4 iz x aː-4 tz ɓ o-0 ŋmz k u-4 kpz k u-2 ŋmz h ɛ-4 uz l aː-3 ɗ i-0 v i-1 tʰ ɨə-0 ŋz s ɔ-4 tz t͡ɕ ɔ-0 t͡ɕ i-0 mz,s əː-4 nz k aː-4 t͡ɕ e-4 tz v i-1 ɗ ɔ-4 iz x aː-4 kz ɓ o-0 ŋmz k u-4 k u-2 ŋmz h ɛ-4 uz l aː-5 ɗ i-0 v i-1 tʰ ɨə-0 ŋz s aː-4 tz t͡ɕ ɔ-0 t͡ɕ i-0 mz
+DNL_Nu_6_S0007_1,audio_data/private_test/DNL_Nu_6_S0007_1.wav,ɓ ə-0 iz z əː-1 t͡ɕ u-4 ŋmz m i-1 ŋ̟z k u-1 ŋmz ɗ ɔ-5 kpz ɓ aː-1 iz t iə-4 pz ɗ i-0,ɓ ə-0 iz z əː-1 t͡ɕ u-4 ŋmz m i-1 ŋ̟z k u-1 ŋmz ɲ ɔ-4 kpz v aː-4 iz t iə-4 pz ɗ i-0
+TQA_7_NAM_S0045_229,audio_data/private_test/TQA_7_NAM_S0045_229.wav,t͡ɕ i-0 mz ɣ i-1 k ɔ-4 ɓ o-5 l o-0 ŋmz ɗ w o-0 iz z ɨ-5 kz z əː-2 s a-4 kz m a-1 uz m uə-4 z ə-4 tz ɗ ɛ-5 pz,t͡ɕ i-0 mz z i-1 k ɔ-4 ɓ o-5 l o-0 ŋmz ɗ w o-0 iz z ə-5 kz z s aː-4 kz m a-1 uz m o-4 z a-4 tz ɗ ɛ-5
+DNL_Nu_6_S0007_10,audio_data/private_test/DNL_Nu_6_S0007_10.wav,tʰ e-4 l aː-1 m ə-1 mz k ə-0 iz ɗ o-5 iz ɗ ə-4 tz ɲ o-0 l e-0 nz,tʰ e-4 l aː-1 m o-5 tz k ə-0 iz ɗ ə-4 tz ɲ ŋmz ŋz l e-0 nz
+TQA_7_NAM_S0045_103,audio_data/private_test/TQA_7_NAM_S0045_103.wav,ɓ ə-1 iz tʰ iə-0 nz ŋ aː-0 t͡ɕ a-4 ŋz m ə-4 tz ɗ aː-0 ŋz ɓ əː-0 iz l o-5 iz ɲ ɨ-2 ŋz k ɔ-0 nz t͡ɕ i-0 mz k əː-0 p u-4 kpz m i-1 ŋ̟z ɗ ɔ-3 t͡ɕ ɔ-4 tz v aː-1 ɲ ɔ-3 ɲ ɨ-0 k w aː-3 əː-4 tz k o-4 z ɨə-4 nz k a-5 pz m ɔ-3 tʰ eaː-0 ŋ̟z m eaː-3 ŋ̟z k uə-3 m i-1 ŋ̟z,ɓ ə-1 iz tʰ iə-0 nz ŋ aː-0 t͡ɕ a-4 ŋz m ə-4 tz ɗ aː-0 ŋz ɓ əː-0 iz l o-5 iz ɲ ɨ-2 ŋz k ɔ-0 nz t͡ɕ i-0 mz k əː-0 ɓ u-4 kpz m i-1 ŋ̟z ɗ ɔ-3 t͡ɕ ɔ-4 tz v aː-1 ɲ ɔ-3 ɲ ɨ-0 k w aː-3 əː-4 tz k o-4 z əː-4 nz ɣ a-5 kz m ɔ-3 tʰ a-0 ŋ̟z m ŋ̟z k uə-3 m i-1 ŋ̟z
+DNL_Nu_6_S0007_79,audio_data/private_test/DNL_Nu_6_S0007_79.wav,ɓ aː-4 uz l ɛ-0 uz t͡ɕ ɛ-1 uz z ə-4 tz z ɔ-3 iz,ɓ aː-4 uz z ə-4 tz ə-0 s ɛ-0 uz ɓ aː-4 l ɛ-0 uz t͡ɕ ɛ-1 uz z ə-4 tz t͡ɕ ɔ-3
+TQA_7_NAM_S0045_57,audio_data/private_test/TQA_7_NAM_S0045_57.wav,ɗ aː-4 pz aː-4 nz k uə-3 t əː-4 l aː-1 i-0 ə-0 iz ɛ-4 nz ɓ aː-4 uz h iə-5 uz m uə-1 s w ə-0 nz v e-1,ɗ aː-4 pz aː-4 nz k uə-3 t əː-4 l aː-0 i-0 aː-0 ɗ ɛ-4 nz ɓ aː-4 uz h iə-5 uz m o-1 s w ə-0 nz v e-1
+TQA_7_NAM_S0045_155,audio_data/private_test/TQA_7_NAM_S0045_155.wav,v i-1 s aː-0 uz t͡ɕ i-0 mz s ɛ-3 tʰ ɨə-1 ŋz ɲ a-3 iz m aː-1 x o-0 ŋmz ɗ i-0,v i-1 s aː-0 uz t͡ɕ i-0 mz s ɛ-3 tʰ ɨə-1 ŋz ɲ a-1 iz m aː-1 x o-0 ŋmz ɗ i-0
+TQA_7_NAM_S0045_238,audio_data/private_test/TQA_7_NAM_S0045_238.wav,ɓ aː-1 iz ɓ əː-1 t͡ɕ ɛ-0 ɗ ɔ-4 nz x eaː-4 k̟z,ɓ aː-1 iz ɓ əː-1 t͡ɕ ɛ-0 ɗ ɔ-4 nz x aː-4 k̟z k
+TQA_7_NAM_S0045_174,audio_data/private_test/TQA_7_NAM_S0045_174.wav,k əː-0 p u-4 kpz m ɔ-3 v a-5 tz ɗ aː-4 mz k ɔ-3 z aː-5 iz ə-3 mz ɨə-4 tz,l u-4 n ɔ-3 v a-5 tz ɗ aː-4 mz k ɔ-3 z aː-5 iz ə-0 mz ɨə-4 tz
+TQA_7_NAM_S0045_73,audio_data/private_test/TQA_7_NAM_S0045_73.wav,t əː-4 k u-1 ŋmz k aː-4 kz k ə-5 uz l aː-5 iz l aː-1 mz ɓ aː-1 iz t ə-5 pz t iə-4 pz ɲ ɛ-4,t əː-4 k u-1 ŋmz k aː-4 kz k ə-5 uz l aː-5 iz l aː-1 mz ɓ aː-1 iz t pz t iə-4 pz ɲ ɛ-4
+TQA_7_NAM_S0045_275,audio_data/private_test/TQA_7_NAM_S0045_275.wav,h ə-0 nz əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz ɗ i-0,h ə-0 nz əː-0 iz k ə-5 uz t͡ɕ aː-3 l əː-1 iz ɗ i-0
+thanh_11_2,audio_data/private_test/thanh_11_2.wav,k o-0 z aː-4 uz m i-3 mz k ɨə-1 iz tʰ ə-5 tz t ɨə-0 iz,l əː-4 iz k o-0 z aː-4 ŋz m i-5 k ɨə-1 iz t͡ɕ ə-5 tz t ə-0 iz
+thanh_12_2,audio_data/private_test/thanh_12_2.wav,k a-5 pz s eaː-4 k̟z k ɔ-4 m a-1 uz s eaː-0 ŋ̟z z ə-4 tz ɗ ɛ-5 pz,k aː-1 tz v eaː-4 k̟z k ɔ-4 m aː-1 uz s a-0 ŋ̟z z ə-4 tz ɗ pz
+thanh_13_2,audio_data/private_test/thanh_13_2.wav,k o-4 kpz n ɨə-4 kz k ɔ-4 m a-1 uz t͡ɕ a-4 ŋz z ə-4 tz ɗ ɛ-5 pz,k aː-3 mz z ə-5 pz ɓ ɛ-4 k o-0 uz k o-0 ŋmz n ɨə-4 kz k ɔ-4 m uz t͡ɕ a-4 mz z ə-4 tz ɗ ɛ-5
+thanh_14_2,audio_data/private_test/thanh_14_2.wav,t o-0 iz l aː-1 k aː-0 s i-2 n o-3 iz t iə-4 ŋz,t o-0 iz l aː-1 k aː-0 s i-0 n o-1 iz k iə-4
+thanh_15_2,audio_data/private_test/thanh_15_2.wav,t o-0 iz m w o-4 nz k ɔ-4 m o-5 tz k w o-4 nz s eaː-4 k̟z,t o-0 iz k ɔ-4 m o-5 tz t o-0 iz m o-4 nz k ɔ-4 m o-5 tz k w iə-4 nz t͡ɕ eaː-4 k̟z
+thanh_16_2,audio_data/private_test/thanh_16_2.wav,ɲ ɨ-2 ŋz k ɔ-0 nz ɔ-0 ŋmz tʰ ə-5 tz l aː-1 t͡ɕ a-0 mz t͡ɕ i-3,t iə-4 pz k o-4 iz l ɔ-0 ŋmz tʰ ə-5 tz t͡ɕ a-0 mz t͡ɕ i-5 ɗ i-0
+thanh_17_2,audio_data/private_test/thanh_17_2.wav,h w aː-0 s ɛ-0 nz k ɔ-4 m w i-1 z ə-4 tz tʰ əː-0 mz,h aː-0 s ɛ-0 mz k ɔ-4 ə-4 tz h əː-0 mz k w aː-0 s ɛ-0 nz k ɔ-4 m o-1 z a-4 tz tʰ əː-0 nz
+thanh_18_2,audio_data/private_test/thanh_18_2.wav,k aː-4 iz t u-3 l eaː-5 ŋ̟z z u-1 ŋmz ɗ e-3 l aː-1 mz ɣ i-1,t o-3 l aː-5 iz s ŋmz m ɛ-5 l aː-1 mz ɣ i-1
+thanh_20_1,audio_data/private_test/thanh_20_1.wav,k aː-4 iz n o-1 iz ɗ e-3 m ɛ-5 n ə-4 uz k eaː-0 ŋ̟z,k aː-4 iz l o-4 iz tʰ e-4 m ɛ-5 l a-0 uz k a-0 iz
+thanh_22_3,audio_data/private_test/thanh_22_3.wav,ɓ aː-1 iz h ɔ-5 kpz ɗ ə-1 uz t iə-0 nz k uə-3 ɣ ə-4 uz k ɔ-0 nz,ɓ aː-1 iz h ɔ-5 kpz ɗ ə-1 uz t iə-0 nz k k k ɔ-0 nz
+thanh_23_3,audio_data/private_test/thanh_23_3.wav,h o-0 mz n a-0 iz l aː-1 tʰ ɨ-4 s a-4 uz,ɓ aː-0 l aː-1 tʰ ɨ-1 s aː-4 uz
+thanh_24_3,audio_data/private_test/thanh_24_3.wav,ɛ-0 mz tʰ ɨ-4 kz z ə-5 iz t ɨ-1 s a-4 uz z əː-1,t ə-5 iz v t͡ɕ a-4 uz z
+thanh_25_4,audio_data/private_test/thanh_25_4.wav,ɓ w o-3 iz t͡ɕ ɨə-0 ɛ-0 mz a-0 nz k əː-0 mz əː-0 t͡ɕ ɨə-1 ŋz,t͡ɕ ɨə-1 ŋz k ɔ-4 t͡ɕ ɔ-0 ɛ-0 mz a-0 ŋz k aː-0 mz m əː-0 t͡ɕ əː-1 a-0 nz
+thanh_26_4,audio_data/private_test/thanh_26_4.wav,t iə-4 tz h ɔ-5 kpz v w i-0 k w aː-4,k i-4 k̟z h ɔ-5 kpz v ɨə-0 k w aː-4
+thanh_27_4,audio_data/private_test/thanh_27_4.wav,m w i-1 x w aː-0 iz n ɨə-4 ŋz tʰ əː-0 mz k w aː-4,k w aː-4 m o-1 h ɔ-0 tʰ ə-0 nz k w aː-4
+thanh_28_4,audio_data/private_test/thanh_28_4.wav,h ɨə-0 ŋz k ɔ-4 k u-3 x w aː-0 iz l aː-0 ŋz,x e-0 nz k ɔ-4 k s aː-0 iz ɲ a-0 nz
+thanh_29_5,audio_data/private_test/thanh_29_5.wav,ɲ a-5 tz m o-5 tz t͡ɕ iə-4 kz l aː-4 z əː-0 iz,m o-5 tz t͡ɕ i-0 m aː-1 z o-1 iz
+thanh_31_4,audio_data/private_test/thanh_31_4.wav,k aː-4 x o-0 ŋmz a-0 nz m w o-4 iz k aː-4 ɨə-0 nz,k o-0 ŋmz m aː-0 nz m ɓ o-4 iz k aː-4 əː-0 nz
+thanh_33_5,audio_data/private_test/thanh_33_5.wav,o-0 ŋmz ɓ aː-1 k ɔ-4 x w ɛ-3 x o-0 ŋmz aː-0,m aː-5 kz h a-1 iz h əː-4 m aː-1
+thanh_35_5,audio_data/private_test/thanh_35_5.wav,s iə-0 uz ɲ ə-0 nz k w o-1 ŋmz f ɔ-0 ŋmz,t͡ɕ ɨə-4 s ɨ-0 ŋz ɛ-0 t ɨə-5 h a-0
+thanh_36_5,audio_data/private_test/thanh_36_5.wav,ɣ ə-4 uz k ɔ-0 nz k aː-3 mz əː-0 nz ɓ aː-4 kz v ɔ-0 iz,h ɔ-0 iz z ə-4 uz o-0 ŋmz k a-1 nz m t aː-4 iz ɔ-4 iz
+thanh_38_5,audio_data/private_test/thanh_38_5.wav,k ɔ-0 nz z aː-0 v ɨə-1 nz h aː-4 iz t aː-4 uz,t aː-0 t͡ɕ s o-1 nz tʰ aː-4 iz tʰ aː-4 uz
+thanh_41_6,audio_data/private_test/thanh_41_6.wav,ɛ-0 mz ɓ ɛ-4 ɗ aː-0 ŋz n a-1 mz ŋ u-3,ə-0 mz ɓ nz t͡ɕ ɔ-0 nz ɲ ɔ-0 ŋmz e-1
+thanh_42_6,audio_data/private_test/thanh_42_6.wav,ɓ aː-1 k ɔ-1 ŋmz ɗ i-0 t͡ɕ əː-5 t͡ɕ əː-1 iz m ɨə-0,t͡ɕ aː-5
+thanh_44_6,audio_data/private_test/thanh_44_6.wav,ɓ aː-4 kz s i-2 ɗ aː-0 ŋz x aː-4 mz ɓ e-5 ŋ̟z,ɓ aː-4 kz s i-0 ɗ aː-0 k ɔ-4 ɓ nz
+thanh_45_6,audio_data/private_test/thanh_45_6.wav,m ɛ-5 l aː-0 nz ɗ aː-0 ŋz l a-0 uz s aː-1 nz ɲ aː-1,l aː-0 nz ɗ aː-0 ŋz l a-0 uz s aː-1 nz ɲ aː-1
+thanh_47_6,audio_data/private_test/thanh_47_6.wav,t͡ɕ əː-1 iz n o-3 iz z ɔ-4 t ɔ-0,ɗ ɔ-0 t͡ɕ əː-0 l əː-1 iz z iz t aː-0
+thanh_4_1,audio_data/private_test/thanh_4_1.wav,k ɔ-4 t iə-4 ŋz ɗ o-5 ŋmz ɣ i-1 l aː-5 l a-4 mz,ɗ o-5 ŋmz ɣ i-1 l aː-5 l mz
+thanh_50_6,audio_data/private_test/thanh_50_6.wav,h o-0 mz n a-0 iz t͡ɕ əː-1 iz l eaː-5 ŋ̟z k w aː-4,x o-0 ŋmz t͡ɕ əː-1 l k aː-4
+thanh_53_7,audio_data/private_test/thanh_53_7.wav,ŋ ɨə-5 f i-0 ɲ eaː-0 ŋ̟z ɲ ɨ-0 ɓ a-0 iz,ɨə-0 s i-0 ɲ a-0 ŋ̟z ɲ ɨ-0 v ə-0 iz
+thanh_59,audio_data/private_test/thanh_59.wav,eaː-0 ŋ̟z ɣ aː-1 t͡ɕ o-4 ŋmz ɓ a-0 iz l e-0 nz,k ŋ̟z z aː-4 t͡ɕ o-1 ŋmz m aː-0 iz n e-0 nz
+thanh_61_8,audio_data/private_test/thanh_61_8.wav,t͡ɕ u-4 kpz k ɔ-0 nz ŋ u-3 ŋ ɔ-0 nz,k o-0 ŋ ŋz əː-0
+thanh_62_8,audio_data/private_test/thanh_62_8.wav,m ɛ-5 iə-0 uz k ɔ-0 nz,m i-0 k aː-0
+thanh_63_8,audio_data/private_test/thanh_63_8.wav,tʰ aː-3 uz z ə-4 tz iə-0 uz k w e-0 h ɨə-0 ŋz m i-1 ŋ̟z,tʰ a-4 ŋz l iə-4 tz tʰ ə-0 tʰ i-0 z ɨə-0 nz n aː-1
+thanh_64_8,audio_data/private_test/thanh_64_8.wav,k əː-0 nz m ɨə-0 z aː-1 uz k ɛ-4 uz ɗ e-4 nz,k əː-0 mz m əː-0 z a-5 kz h o-3 ɗ e-4 nz
+thanh_65_8,audio_data/private_test/thanh_65_8.wav,t͡ɕ əː-1 iz ŋ a-1 iz k aː-1 ŋz l eaː-5 ŋ̟z h əː-0 nz,t͡ɕ əː-1 iz v ə-1 k aː-3 m o-5
+thanh_66_8,audio_data/private_test/thanh_66_8.wav,l aː-4 k ə-0 iz m uə-1 tʰ u-0,ɗ aː-4 t e-0 nz m t i-0
+thanh_68_8,audio_data/private_test/thanh_68_8.wav,t e-0 nz ɓ aː-5 nz l aː-1 ɣ i-1,e-0 nz ɓ aː-5 nz n ɛ-4 z i-1
+thanh_69_8,audio_data/private_test/thanh_69_8.wav,k ə-0 iz k o-4 iz u-0 mz t u-1 mz,k ɔ-1 nz o-0 ŋmz t o-1 mz tz ɗ əː-1
+thanh_6_1,audio_data/private_test/thanh_6_1.wav,m ɛ-5 m əː-4 iz m uə-0 o-0 t o-0,m o-0 t o-0
+thanh_70_8,audio_data/private_test/thanh_70_8.wav,ɔ-0 ŋmz t͡ɕ uə-4 ɓ a-0 iz v e-1 t o-3,o-0 ŋmz t͡ɕ ɨə-4 ɓ a-0 iz m i-1 t əː-4
+thanh_71_9,audio_data/private_test/thanh_71_9.wav,k w e-0 h ɨə-0 ŋz l aː-1 t͡ɕ u-1 mz x e-4 ŋ ɔ-5 tz,k e-4 tʰ ɨ-0 ŋz l aː-1 t͡ɕ əː-4 k e-4 ɲ aː-5 tz
+thanh_72_9,audio_data/private_test/thanh_72_9.wav,t͡ɕ əː-1 iz m uə-1 tʰ u-0 m aː-4 tz m ɛ-3,t͡ɕ a-1 iz m o-5 tz tʰ o-0 m a-4 tz ɨə-1 l aː-5
+thanh_73_9,audio_data/private_test/thanh_73_9.wav,t͡ɕ aː-0 uz o-0 iz h a-0 iz k w aː-4,t͡ɕ əː-0 əː-0 tʰ aː-0 iz k w aː-4
+thanh_75_9,audio_data/private_test/thanh_75_9.wav,ɛ-0 mz ɓ ɛ-4 ɗ aː-0 ŋz ŋ w aː-0 nz ŋ w aː-2 nz a-0 nz k əː-0 mz,ɛ-0 mz ɓ e-1 k ɔ-0 nz m w aː-0 nz m w aː-4 nz a-0 nz k əː-0 mz
+thanh_76_9,audio_data/private_test/thanh_76_9.wav,m əː-4 iz s aː-4 ŋz t i-0 ŋ̟z m əː-0,m a-1 iz s a-0 ŋz t i-0 ŋ̟z ɗ əː-0
+thanh_78_9,audio_data/private_test/thanh_78_9.wav,ɓ aː-5 nz ɲ ɔ-3 tʰ aː-3 z iə-1 uz t͡ɕ e-0 nz k eaː-4 ŋ̟z ɗ o-1 ŋmz,ɓ aː-0 nz ɲ ɔ-3 tʰ iz z ɛ-0 t͡ɕ a-0 nz k eaː-4 ŋ̟z ɗ o-1 uz
+thanh_79_9,audio_data/private_test/thanh_79_9.wav,ɛ-4 nz k ɔ-0 nz ɗ aː-0 ŋz ɓ a-0 iz k w aː-0 s o-0 ŋmz,k a-4 ŋz k ɔ-0 nz n a-0 mz ɓ ə-0 iz k aː-0 s ɔ-0 ŋmz
+thanh_7_1,audio_data/private_test/thanh_7_1.wav,ɛ-0 mz ɗ aː-0 ŋz a-0 nz k əː-0 mz,a-0 nz k əː-0 mz
+thanh_81_9,audio_data/private_test/thanh_81_9.wav,m o-5 tz t͡ɕ iə-4 kz l ɨə-5 kz z ə-4 tz ɗ ɛ-5 pz,t͡ɕ ɔ-0 z ɔ-3 z aː-0 ɓ ɛ-5 tz
+thanh_82_9,audio_data/private_test/thanh_82_9.wav,tʰ ɔ-3 k ɔ-0 nz ɲ i-1 nz k aː-4 uz,ɔ-3 k ɔ-0 ɲ i-1 nz k aː-4 uz
+thanh_84_9,audio_data/private_test/thanh_84_9.wav,ɓ ɛ-4 t ə-5 pz ɗ ɔ-5 kpz,ɓ ɛ-4 k tz ɗ aː-1 uz
+thanh_85_9,audio_data/private_test/thanh_85_9.wav,t o-0 iz t͡ɕ əː-3 v e-1 k w e-0 h ɨə-0 ŋz,t o-0 iz f ɛ-4 t w ɛ-5 t͡ɕ ɛ-0 ŋ̟z s ɨə-0 ŋz
+thanh_86_9,audio_data/private_test/thanh_86_9.wav,ɗ ɨə-1 ŋz v e-1 s aː-0 l a-4 kz s aː-0 l əː-0,m ɨ-1 ŋz v s aː-0 z aː-4 tz s aː-0 iz əː-0 nz
+thanh_87_9,audio_data/private_test/thanh_87_9.wav,t o-0 iz ɗ e-4 nz tʰ a-0 mz eaː-0 ŋ̟z h aː-0 iz t o-0 iz,t o-0 iz n aː-5 nz tʰ o-0 a-0 nz h iz t o-0 iz
+thanh_88_10,audio_data/private_test/thanh_88_10.wav,ɛ-0 mz iə-0 uz ŋ o-0 iz ɲ aː-1 k uə-3 ɛ-0 mz,ɛ-0 mz v i-0 o-0 ɲ aː-1 ɛ-0 mz
+thanh_89_10,audio_data/private_test/thanh_89_10.wav,ɛ-0 mz iə-0 uz t iə-4 ŋz t͡ɕ i-0 mz,mz m a-0 iz aː-4 t͡ɕ
+thanh_90_10,audio_data/private_test/thanh_90_10.wav,m uə-1 h ɛ-1 ɗ e-4 nz z o-1 iz,ɓ ɔ-0 ŋ a-0 iz o-4 nz z o-1
+thanh_91_10,audio_data/private_test/thanh_91_10.wav,o-0 ŋmz əː-0 iz o-0 ŋmz k ɔ-4 x w ɛ-3 x o-0 ŋmz,k o-0 ŋmz əː-0 iz h o-0 ŋmz k ɔ-4 h z ɨə-0 ŋz
+thanh_93_10,audio_data/private_test/thanh_93_10.wav,ɓ o-4 m ɛ-5 z u-4 pz k ɔ-0 nz t͡ɕ w ə-3 nz ɓ i-5 ɲ ɛ-4,e-4 nz m aː-5 ŋ̟z l u-4 pz k ɔ-0 nz t͡ɕ ɨə-1 ŋz ɓ i-5 ɲ
+thanh_95_10,audio_data/private_test/thanh_95_10.wav,s ɔ-4 mz l aː-1 ŋz ɗ o-1 ŋmz z w o-5 ŋmz z ɨ-1 ŋz k ə-0 iz,s aː-4 l aː-1 mz z a-1 uz v ɨə-5 ŋz v ɨ-1 ŋz k aː-0 iz
+thanh_96_10,audio_data/private_test/thanh_96_10.wav,t͡ɕ aː-0 ŋz tʰ ɨə-0 ŋz t͡ɕ u-4 h e-1 l a-4 mz,t͡ɕ aː-0 ŋz t͡ɕ ɨ-0 ŋz t͡ɕ u-4 h aː-4 mz
+thanh_98_10,audio_data/private_test/thanh_98_10.wav,k w e-0 t əː-4 əː-0 h aː-3 iz f ɔ-1 ŋmz,k w iz t͡ɕ əː-4 l əː-1 iz h s
+thanh_99_10,audio_data/private_test/thanh_99_10.wav,v ɨə-1 nz k ə-0 iz ɗ ə-0 mz t͡ɕ o-1 iz n ə-3 iz l o-5 kpz,v ə-1 ŋz k ə-0 iz t mz t͡ɕ o-1 iz ŋ l ɔ-5 kpz
+tu_101_8,audio_data/private_test/tu_101_8.wav,ɛ-0 mz z ə-4 tz tʰ i-4 k̟z h w aː-0 h o-1 ŋmz,əː-4 t i-4 k̟z h aː-0 h o-1 ŋmz
+tu_104_8,audio_data/private_test/tu_104_8.wav,ɛ-0 mz v ɛ-2 m o-5 tz k o-0 t iə-0 nz,ɛ-0 nz v e-4 m o-5 tz k o-0 t iə-1 nz
+tu_105_8,audio_data/private_test/tu_105_8.wav,ɓ o-4 m ɛ-5 t͡ɕ ɔ-0 ɓ ɛ-4 v e-1 k w e-0,ɓ o-4 m ɛ-5 t͡ɕ ɔ-0 ɓ ɛ-4 ɛ-0 mz v e-1 k w e-0
+tu_107_6,audio_data/private_test/tu_107_6.wav,ɓ ɛ-4 z ə-4 tz ɲ əː-4 ɓ aː-1,z aː-1 l ə-4 tz ɲ əː-4 ɓ aː-1 iz
+tu_108_6,audio_data/private_test/tu_108_6.wav,tʰ ə-5 tz l aː-1 t w iə-5 tz,tʰ a-4 nz l aː-1 t e-4 tz
+tu_109_6,audio_data/private_test/tu_109_6.wav,k eaː-4 ŋ̟z h w aː-0 ɲ ɔ-3 ɲ ɨ-0 v a-3 iz k aː-4,k eaː-0 ŋ̟z z aː-0 ɲ ɔ-3 ɲ ɨ-0 v ə-5 iz k aː-0
+tu_110_6,audio_data/private_test/tu_110_6.wav,t͡ɕ əː-1 iz ɗ aː-0 ŋz z ə-4 tz l eaː-5 ŋ̟z,t͡ɕ əː-1 iz ɗ aː-0 ŋz z aː-4 nz l aː-5 iz
+tu_112_6,audio_data/private_test/tu_112_6.wav,k ɔ-0 nz t͡ɕ i-0 mz s əː-0 nz k aː-0 k ə-4 tz t iə-4 ŋz h ɔ-4 tz,t əː-0 nz t͡ɕ i-0 nz s i-0 nz z aː-0 m o-5 tz k eaː-4 k̟z ɗ ɛ-4 nz h ɔ-4 tz
+tu_116_6,audio_data/private_test/tu_116_6.wav,m ə-4 iz k ɔ-0 nz ŋ ɨə-5 ɗ aː-0 ŋz a-0 nz k ɔ-3,m ə-4 iz k ɔ-0 nz ŋ ɨə-0 ɗ aː-0 ŋz a-0 nz k
+tu_118_6,audio_data/private_test/tu_118_6.wav,ɗ ɨə-4 t͡ɕ ɛ-3 t͡ɕ i-3 m əː-4 iz s a-4 uz t w o-3 iz,ɗ ɨə-0 t͡ɕ ɛ-5 t͡ɕ i-1 m o-5 s a-4 uz tʰ iz
+tu_119_6,audio_data/private_test/tu_119_6.wav,m a-5 tz ɗ ɛ-5 pz s aː-4 ŋz ŋ əː-1 iz,m a-5 tz t e-4 tz s aː-4 ŋz ŋ ɨə-1 iz
+tu_11_2,audio_data/private_test/tu_11_2.wav,k o-0 z aː-4 uz m i-3 mz k ɨə-1 iz tʰ ə-5 tz t ɨə-0 iz,k o-0 z aː-4 uz m i-1 nz k ɨə-5 iz t͡ɕ a-5 tz t iz
+tu_121_5,audio_data/private_test/tu_121_5.wav,s ɛ-0 k ə-4 pz k ɨ-4 uz,s ɛ-0 k ə-4 pz k i-4 uz
+tu_122_5,audio_data/private_test/tu_122_5.wav,ɛ-0 mz z ɨ-2 ɣ i-1 nz h o-5 pz ɓ u-4 tz k ə-3 nz tʰ ə-5 nz,mz tʰ e-4 z i-1 nz ɓ ɨə-4 h ɓ u-4 k mz tʰ ə-4 tz
+tu_123_5,audio_data/private_test/tu_123_5.wav,k o-0 z aː-4 uz tʰ ə-5 tz ɣ ə-1 nz ɣ w i-2,k o-0 l aː-5 uz tʰ ə-5 tz v ə-1 mz z i-0
+tu_124_5,audio_data/private_test/tu_124_5.wav,z ɔ-4 m uə-1 ɗ o-0 ŋmz ɓ a-4 kz t͡ɕ əː-5 tz v e-1,ɣ ɔ-4 m o-5 t o-0 ɓ ə-4 tz t͡ɕ ə-1 nz v e-1
+tu_125_5,audio_data/private_test/tu_125_5.wav,ŋ a-1 iz k w o-4 iz tʰ aː-4 ŋz n a-0 mz,ŋ a-1 iz k uə-3 tʰ a-4 ŋz n a-0 mz
+tu_128_5,audio_data/private_test/tu_128_5.wav,ɲ ɨ-2 ŋz ɨə-4 kz m əː-0 k aː-0 uz ɗ ɛ-5 pz,k ɨə-4 kz m ɨə-0 k aː-0 uz ɗ ɛ-5 pz
+tu_12_2,audio_data/private_test/tu_12_2.wav,k a-5 pz s eaː-4 k̟z k ɔ-4 m a-1 uz s eaː-0 ŋ̟z z ə-4 tz ɗ ɛ-5 pz,s a-0 ŋ̟z i-0 k ə-5 pz s a-4 kz k ɔ-4 m a-1 uz s a-0 ŋ̟z z ə-4 tz ɗ ɛ-5 pz
+tu_130_5,audio_data/private_test/tu_130_5.wav,k ɔ-0 nz ɣ ə-4 uz ɓ o-0 ŋmz ɗ ɛ-5 pz k w aː-4,k ɔ-0 nz k əː-4 ɓ o-0 ŋmz ŋ ɛ-5 pz k w aː-4
+tu_132_5,audio_data/private_test/tu_132_5.wav,ɓ aː-1 m uə-0 k aː-0 mz t͡ɕ ɔ-0 ɓ ɛ-4,ɓ aː-1 m o-0 k aː-0 mz t͡ɕ ɔ-0 ɓ ɛ-4
+tu_133_12,audio_data/private_test/tu_133_12.wav,t͡ɕ u-4 kpz m ɨ-1 ŋz n a-0 mz m əː-4 iz,n a-0 mz m iz
+tu_137_12,audio_data/private_test/tu_137_12.wav,ɓ aː-1 ɗ ɨə-0 ɓ ɛ-4 ɗ i-0 t͡ɕ əː-5,ɓ ɛ-4 ɗ i-0 t͡ɕ əː-0
+tu_141_4,audio_data/private_test/tu_141_4.wav,h iə-5 pz s i-2 ɓ a-4 tz iə-0 uz t i-0 ŋ̟z,ə-5 t u-4 ɓ aː-4 tz m iə-1 uz t i-1 ŋ̟z
+tu_142_4,audio_data/private_test/tu_142_4.wav,v ɨə-1 nz t͡ɕ ɨə-0 z ɔ-4 m aː-4 tz,v ɨə-1 nz t͡ɕ ɨə-0 v ɔ-4 m aː-4 tz
+tu_144_4,audio_data/private_test/tu_144_4.wav,ɛ-0 mz z ə-4 tz k w i-4 m e-4 nz k o-0,ɛ-0 mz ɓ ə-4 tz k i-1 m ɛ-4 k o-0
+tu_145_4,audio_data/private_test/tu_145_4.wav,ɓ ɛ-4 t ə-5 pz v iə-4 tz,m aː-4 iz t ə-5 pz v iə-4 tz
+tu_146_4,audio_data/private_test/tu_146_4.wav,k ɔ-0 nz k aː-4 uz v aː-1 t͡ɕ u-1 mz ɲ ɔ-0,h əː-0 nz k aː-4 z aː-1 k i-0 mz n ɔ-0
+tu_147_4,audio_data/private_test/tu_147_4.wav,m uə-1 ɗ o-0 ŋmz l eaː-5 ŋ̟z k w aː-4,m u-4 t o-0 ŋmz l ŋ̟z k w aː-4
+tu_148_4,audio_data/private_test/tu_148_4.wav,ɲ ɨ-2 ŋz k a-0 nz ɲ aː-1 ɣ o-2 s i-0 ŋ̟z s a-4 nz,ɲ e-4 mz k ɔ-0 aː-1 ɣ o-4 k tʰ i-0 ŋ̟z t a-4 ŋ̟z
+tu_149_4,audio_data/private_test/tu_149_4.wav,ɲ ɨ-2 ŋz ɗ aː-4 mz m ə-0 iz m a-1 uz h o-1 ŋmz,ɲ i-1 nz ɗ aː-4 mz m ə-0 iz m a-1 uz h o-1 ŋmz
+tu_14_2,audio_data/private_test/tu_14_2.wav,t o-0 iz l aː-1 k aː-0 s i-2 n o-3 iz t iə-4 ŋz,t o-0 iz l aː-1 k aː-0 s i-0 n o-3 iz t iə-4 ŋz
+tu_150_4,audio_data/private_test/tu_150_4.wav,o-0 ŋmz ɛ-0 mz t͡ɕ o-1 ŋmz k ə-0 iz s w aː-1 iz t͡ɕ ɨə-4 kz s ə-0 nz,o-0 ŋmz ɛ-0 nz t əː-4 ŋmz ɣ ə-0 iz t aː-1 iz t͡ɕ ɨə-4 kz t ə-0 nz
+tu_16_2,audio_data/private_test/tu_16_2.wav,ɲ ɨ-2 ŋz k ɔ-0 nz ɔ-0 ŋmz tʰ ə-5 tz l aː-1 t͡ɕ a-0 mz t͡ɕ i-3,o-0 ŋmz tʰ ə-5 tz v aː-1 uz t͡ɕ ɔ-0 ŋmz t͡ɕ i-1
+tu_17_2,audio_data/private_test/tu_17_2.wav,h w aː-0 s ɛ-0 nz k ɔ-4 m w i-1 z ə-4 tz tʰ əː-0 mz,m aː-0 s e-0 nz k ɔ-4 m w z ə-4 tz tʰ əː-0 mz
+tu_18_2,audio_data/private_test/tu_18_2.wav,k aː-4 iz t u-3 l eaː-5 ŋ̟z z u-1 ŋmz ɗ e-3 l aː-1 mz ɣ i-1,a-0 iz tʰ ɨ-1 l w aː-5 nz l e-1 z o-0 ŋmz l ə-1 nz ɣ i-1
+tu_19_2,audio_data/private_test/tu_19_2.wav,ɓ u-4 pz ɓ e-0 s iə-0 uz ɲ ə-0 nz ɣ ə-4 uz ɓ o-0 ŋmz,ɓ e-0 s i-0 ŋz a-0 ŋ̟z ɣ əː-1 ɓ o-0 ŋmz
+tu_20_2,audio_data/private_test/tu_20_2.wav,k aː-4 iz n o-1 iz ɗ e-3 m ɛ-5 n ə-4 uz k eaː-0 ŋ̟z,ɓ a-0 nz n o-1 ɗ e-3 m ɛ-5 n ə-4 uz k ɔ-0 nz
+tu_21_3,audio_data/private_test/tu_21_3.wav,k ə-5 uz ɗ i-0 t͡ɕ ə-5 mz ɲ ɨ-0 z uə-1 ə-4 iz,i-0 t͡ɕ ə-5 mz n o-0 iz z uə-1 aː-4 iz
+tu_22_3,audio_data/private_test/tu_22_3.wav,ɓ aː-1 iz h ɔ-5 kpz ɗ ə-1 uz t iə-0 nz k uə-3 ɣ ə-4 uz k ɔ-0 nz,k ə-5 pz ɗ ə-1 uz t iə-0 nz k ɔ-4 k ə-5 uz k ɔ-1 nz
+tu_23_3,audio_data/private_test/tu_23_3.wav,h o-0 mz n a-0 iz l aː-1 tʰ ɨ-4 s a-4 uz,ɗ iz l aː-1 tʰ ɨə-1 s aː-4 uz
+tu_24_3,audio_data/private_test/tu_24_3.wav,ɛ-0 mz tʰ ɨ-4 kz z ə-5 iz t ɨ-1 s a-4 uz z əː-1,tʰ ə-4 kz z ə-5 iz t ɨ-1 s a-4 uz z əː-1
+tu_25_3,audio_data/private_test/tu_25_3.wav,ɓ w o-3 iz t͡ɕ ɨə-0 ɛ-0 mz a-0 nz k əː-0 mz əː-0 t͡ɕ ɨə-1 ŋz,ɓ o-3 t͡ɕ ɨə-0 ɛ-0 mz a-0 nz k əː-0 mz m aː-5 t͡ɕ ɨə-1 ŋz
+tu_27_3,audio_data/private_test/tu_27_3.wav,m w i-1 x w aː-0 iz n ɨə-4 ŋz tʰ əː-0 mz k w aː-4,x w aː-0 l əː-4 nz tʰ əː-0 mz z aː-4
+tu_29_3,audio_data/private_test/tu_29_3.wav,ɲ a-5 tz m o-5 tz t͡ɕ iə-4 kz l aː-4 z əː-0 iz,m o-5 tz t͡ɕ iə-4 kz l aː-4 z əː-0 iz
+tu_30_3,audio_data/private_test/tu_30_3.wav,t͡ɕ i-0 mz s ə-0 uz ɲ iə-1 uz tʰ e-4,ɲ i-0 mz s ə-0 uz ɲ aː-1 uz tʰ ɛ-4
+tu_31_1,audio_data/private_test/tu_31_1.wav,k aː-4 x o-0 ŋmz a-0 nz m w o-4 iz k aː-4 ɨə-0 nz,t aː-4 x o-0 ŋmz m a-0 nz m o-1 iz k aː-4 ɨ-0 ŋz aː-0 ŋz
+tu_33_1,audio_data/private_test/tu_33_1.wav,o-0 ŋmz ɓ aː-1 k ɔ-4 x w ɛ-3 x o-0 ŋmz aː-0,m k ɔ-4 x ɛ-4 x o-0 ŋmz aː-0 iz
+tu_35_1,audio_data/private_test/tu_35_1.wav,s iə-0 uz ɲ ə-0 nz k w o-1 ŋmz f ɔ-0 ŋmz,ə-0 nz k u-1 ŋmz s ɔ-0 ŋmz
+tu_36_1,audio_data/private_test/tu_36_1.wav,ɣ ə-4 uz k ɔ-0 nz k aː-3 mz əː-0 nz ɓ aː-4 kz v ɔ-0 iz,k ɔ-0 nz k aː-1 ŋz əː-0 nz ɗ aː-4 v ɔ-0 iz
+tu_37_1,audio_data/private_test/tu_37_1.wav,eaː-0 ŋ̟z h u-1 ŋmz ɓ iə-3 nz k aː-3,h ŋmz ɓ iə-5 nz k aː-3
+tu_37_12,audio_data/private_test/tu_37_12.wav,eaː-0 ŋ̟z h u-1 ŋmz ɓ iə-3 nz k aː-3,a-0 nz m i-1 nz k aː-0
+tu_38_1,audio_data/private_test/tu_38_1.wav,k ɔ-0 nz z aː-0 v ɨə-1 nz h aː-4 iz t aː-4 uz,t aː-0 v w e-1 nz h aː-1 iz t aː-4 uz
+tu_38_12,audio_data/private_test/tu_38_12.wav,k ɔ-0 nz z aː-0 v ɨə-1 nz h aː-4 iz t aː-4 uz,l aː-1 m o-1 nz h aː-4 iz t aː-4 uz
+tu_39_1,audio_data/private_test/tu_39_1.wav,ɣ ə-4 uz k ɔ-0 nz ɓ ɨ-0 ŋz t aː-4 uz m əː-1 iz ɓ o-4 m ɛ-5,k ɔ-0 nz m ɨ-0 ŋz t aː-4 uz m əː-1 iz ɓ o-4 m ɛ-5
+tu_40_1,audio_data/private_test/tu_40_1.wav,m ɛ-5 l aː-1 ŋ ɨə-1 iz f u-5 n ɨ-2 h iə-1 nz z i-5 uz,z aː-1 ŋz ŋ ɨə-1 iz f ə-5 n ɨ-2 h iə-1 nz s i-0 uz
+tu_41_12,audio_data/private_test/tu_41_12.wav,ɛ-0 mz ɓ ɛ-4 ɗ aː-0 ŋz n a-1 mz ŋ u-3,ɛ-0 mz ɓ ɛ-4 a-0 nz n a-1 ŋz
+tu_44_11,audio_data/private_test/tu_44_11.wav,ɓ aː-4 kz s i-2 ɗ aː-0 ŋz x aː-4 mz ɓ e-5 ŋ̟z,m aː-4 tz t͡ɕ iə-4 nz t͡ɕ a-0 nz h aː-1 iz ɓ aː-5 nz
+tu_46_11,audio_data/private_test/tu_46_11.wav,n u-5 h o-0 nz t͡ɕ e-0 nz ɓ aː-1 nz t a-0 iz,h o-0 nz ɗ e-0 nz m aː-4 ɓ a-0 iz
+tu_49_11,audio_data/private_test/tu_49_11.wav,k eaː-1 ŋ̟z l iə-2 uz ɓ iə-4 tz ɓ a-0 iz,ɲ ŋz ɓ iə-4 tz ɗ a-0 iz
+tu_50_11,audio_data/private_test/tu_50_11.wav,h o-0 mz n a-0 iz t͡ɕ əː-1 iz l eaː-5 ŋ̟z k w aː-4,h o-0 ŋmz ɲ ɨ-0 tʰ e-1 h aː-1 nz k aː-3
+tu_51_11,audio_data/private_test/tu_51_11.wav,ɓ o-4 l aː-1 mz ɣ i-1 k u-2 ŋmz x ɛ-4 uz l ɛ-4 uz,ɣ i-1 ɗ o-1 ŋz h iz l aː-4
+tu_52_11,audio_data/private_test/tu_52_11.wav,m ɛ-5 t e-4 tz t ɔ-4 kpz t͡ɕ ɔ-0 ɛ-0 mz,ɲ ŋz v aː-4 kz t͡ɕ ɛ-0 mz
+tu_53_11,audio_data/private_test/tu_53_11.wav,ŋ ɨə-5 f i-0 ɲ eaː-0 ŋ̟z ɲ ɨ-0 ɓ a-0 iz,ɨə-1 ɲ ɨ-0 v ə-5 iz
+tu_54_11,audio_data/private_test/tu_54_11.wav,aː-0 iz ŋ w aː-0 nz s ɛ-2 ɗ ɨə-5 kz tʰ ɨə-3 ŋz,m a-0 n ɛ-0 nz z ə-4 tz z i-5 t͡ɕ i-5 aː-5
+tu_55_11,audio_data/private_test/tu_55_11.wav,t͡ɕ iə-4 kz z e-2 ɗ aː-0 t͡ɕ ɔ-1 nz,z aː-4 a-0 tʰ aː-1 iz
+tu_56_10,audio_data/private_test/tu_56_10.wav,ɓ ə-1 uz t͡ɕ əː-1 iz s eaː-0 ŋ̟z tʰ a-0 mz tʰ a-3 mz,ɓ a-4 uz t͡ɕ o-4 tz s ɛ-0 ŋ̟z tʰ mz
+tu_57_10,audio_data/private_test/tu_57_10.wav,t o-0 iz ɗ ɨə-0 m eaː-3 ŋ̟z z ə-4 iz t͡ɕ ɔ-0 ŋ ɨə-1 iz m ɛ-5,t o-0 iz ɗ e-0 mz m ŋ̟z z ə-4 iz t͡ɕ ɔ-0 ŋ ɨə-1 iz m ɛ-5
+tu_58_10,audio_data/private_test/tu_58_10.wav,o-0 ŋmz s ɛ-0 mz v aː-1 k a-0 uz m a-1 iz,o-0 ŋmz s i-0 nz v aː-1 k ɔ-0 uz ŋ
+tu_59_10,audio_data/private_test/tu_59_10.wav,eaː-0 ŋ̟z ɣ aː-1 t͡ɕ o-4 ŋmz ɓ a-0 iz l e-0 nz,eaː-0 ŋ̟z ɗ aː-4 t͡ɕ əː-4 ŋz ɓ aː-0 nz i-0
+tu_60_10,audio_data/private_test/tu_60_10.wav,ɓ ɛ-4 ɗ ɨə-0 m a-4 tz ɲ i-1 nz k w eaː-0 ŋ̟z,ɗ e-4 ɗ ɨə-0 m a-4 tz ŋ i-1 nz k w a-0 ŋ̟z
+tu_61_10,audio_data/private_test/tu_61_10.wav,t͡ɕ u-4 kpz k ɔ-0 nz ŋ u-3 ŋ ɔ-0 nz,t͡ɕ ɨə-4 kz k ɔ-0 nz ŋ o-3 ɔ-3
+tu_62_10,audio_data/private_test/tu_62_10.wav,m ɛ-5 iə-0 uz k ɔ-0 nz,m ɛ-5 iə-0 uz k ɔ-0 nz
+tu_63_10,audio_data/private_test/tu_63_10.wav,tʰ aː-3 uz z ə-4 tz iə-0 uz k w e-0 h ɨə-0 ŋz m i-1 ŋ̟z,tʰ aː-3 z ə-4 tz iə-0 uz k w e-0 h ɨə-0 ŋz m i-1 ŋ̟z
+tu_64_10,audio_data/private_test/tu_64_10.wav,k əː-0 nz m ɨə-0 z aː-1 uz k ɛ-4 uz ɗ e-4 nz,k ə-0 nz m ɨə-0 z aː-1 k aː-4 uz ɗ ɛ-4
+tu_65_10,audio_data/private_test/tu_65_10.wav,t͡ɕ əː-1 iz ŋ a-1 iz k aː-1 ŋz l eaː-5 ŋ̟z h əː-0 nz,t͡ɕ əː-1 ŋ aː-1 iz k aː-1 ŋz n aː-5 ŋ̟z h əː-0 nz
+tu_66_10,audio_data/private_test/tu_66_10.wav,l aː-4 k ə-0 iz m uə-1 tʰ u-0,ɓ aː-4 t a-0 iz m əː-4 tʰ ɨ-0
+tu_67_10,audio_data/private_test/tu_67_10.wav,ɲ i-4 mz k ɔ-0 nz v o-0 k u-1 ŋmz ŋ aː-5 kz ɲ iə-0 nz,v ɔ-0 nz v o-0 k u-1 ŋmz ŋ aː-5 tz ɲ iə-0 nz
+tu_68_10,audio_data/private_test/tu_68_10.wav,t e-0 nz ɓ aː-5 nz l aː-1 ɣ i-1,t e-0 nz ɓ aː-5 nz l aː-1 ɣ i-1
+tu_69_10,audio_data/private_test/tu_69_10.wav,k ə-0 iz k o-4 iz u-0 mz t u-1 mz,n ə-0 iz k ɔ-4 o-0 ŋmz t u-1 ŋmz
+tu_70_10,audio_data/private_test/tu_70_10.wav,ɔ-0 ŋmz t͡ɕ uə-4 ɓ a-0 iz v e-1 t o-3,o-0 ŋmz t͡ɕ u-4 ɓ a-0 iz v i-1 t o-1
+tu_71_9,audio_data/private_test/tu_71_9.wav,k w e-0 h ɨə-0 ŋz l aː-1 t͡ɕ u-1 mz x e-4 ŋ ɔ-5 tz,k ə-0 iz h ɨə-0 ŋz l aː-1 t͡ɕ u-1 ŋmz x w ɛ-4 ɲ ŋ ɔ-5 tz
+tu_72_9,audio_data/private_test/tu_72_9.wav,t͡ɕ əː-1 iz m uə-1 tʰ u-0 m aː-4 tz m ɛ-3,əː-0 iz m ɨə-1 tʰ ɨ-0 m a-4 tz n ɛ-4
+tu_73_9,audio_data/private_test/tu_73_9.wav,t͡ɕ aː-0 uz o-0 iz h a-0 iz k w aː-4,aː-0 o-0 h aː-0 iz k w aː-4
+tu_74_9,audio_data/private_test/tu_74_9.wav,tʰ ə-5 tz l aː-1 t w iə-5 tz z iə-5 uz,tʰ ə-5 tz n aː-0 t e-0 iz z iə-0
+tu_75_9,audio_data/private_test/tu_75_9.wav,ɛ-0 mz ɓ ɛ-4 ɗ aː-0 ŋz ŋ w aː-0 nz ŋ w aː-2 nz a-0 nz k əː-0 mz,m ɛ-4 l aː-0 ŋz v w a-0 nz h aː-0 a-0 nz tʰ əː-0 mz
+tu_76_9,audio_data/private_test/tu_76_9.wav,m əː-4 iz s aː-4 ŋz t i-0 ŋ̟z m əː-0,ɓ əː-0 iz s aː-4 ŋz k i-0 ŋ̟z n əː-0
+tu_77_9,audio_data/private_test/tu_77_9.wav,t͡ɕ i-0 v aː-1 uz tʰ a-0 mz v ɨə-1 nz h w aː-0,ɗ i-0 v aː-1 uz tʰ a-0 mz h nz h w aː-0
+tu_78_9,audio_data/private_test/tu_78_9.wav,ɓ aː-5 nz ɲ ɔ-3 tʰ aː-3 z iə-1 uz t͡ɕ e-0 nz k eaː-4 ŋ̟z ɗ o-1 ŋmz,aː-5 ɲ ɔ-3 tʰ z uz t͡ɕ e-0 nz k eaː-4 ŋ̟z ɗ o-1 ŋmz
+tu_79_9,audio_data/private_test/tu_79_9.wav,ɛ-4 nz k ɔ-0 nz ɗ aː-0 ŋz ɓ a-0 iz k w aː-0 s o-0 ŋmz,ɗ ɛ-4 nz k ɔ-0 nz ɗ aː-0 ŋz m a-0 iz k w aː-0 s ə-0 uz
+tu_80_9,audio_data/private_test/tu_80_9.wav,ɲ ɔ-0 k ɔ-1 nz s eaː-0 ŋ̟z l a-4 mz,o-0 k ɔ-0 nz s eaː-0 ŋ̟z n a-4 mz
+tu_81_9,audio_data/private_test/tu_81_9.wav,m o-5 tz t͡ɕ iə-4 kz l ɨə-5 kz z ə-4 tz ɗ ɛ-5 pz,o-5 tz t͡ɕ ə-4 tz l ɨə-5 kz z ə-4 tz ɗ ɛ-5 pz
+tu_82_9,audio_data/private_test/tu_82_9.wav,tʰ ɔ-3 k ɔ-0 nz ɲ i-1 nz k aː-4 uz,k ɔ-4 z i-0 nz t͡ɕ aː-4 uz
+tu_83_8,audio_data/private_test/tu_83_8.wav,k aː-4 kz ɓ aː-5 nz k ɔ-4 k w ɛ-0 nz z e-4 m ɛ-1 nz x o-0 ŋmz,k aː-4 kz ɓ aː-5 nz k ɔ-4 k w e-0 nz z əː-4 iz m aː-1 nz o-0 ŋmz
+tu_84_8,audio_data/private_test/tu_84_8.wav,ɓ ɛ-4 t ə-5 pz ɗ ɔ-5 kpz,ɓ ɛ-4 t u-4 kpz l ɔ-5 kpz
+tu_85_8,audio_data/private_test/tu_85_8.wav,t o-0 iz t͡ɕ əː-3 v e-1 k w e-0 h ɨə-0 ŋz,t o-0 iz t͡ɕ k w e-4 tz k əː-0 iz w e-0 nz
+tu_86_8,audio_data/private_test/tu_86_8.wav,ɗ ɨə-1 ŋz v e-1 s aː-0 l a-4 kz s aː-0 l əː-0,ɗ ɨə-1 ŋz z ə-1 iz s ɔ-0 z a-4 tz s aː-0 l əː-0
+tu_87_8,audio_data/private_test/tu_87_8.wav,t o-0 iz ɗ e-4 nz tʰ a-0 mz eaː-0 ŋ̟z h aː-0 iz t o-0 iz,t o-0 iz ɗ e-4 nz h aː-0 iz tʰ ŋ̟z aː-0 iz t o-0 iz
+tu_88_8,audio_data/private_test/tu_88_8.wav,ɛ-0 mz iə-0 uz ŋ o-0 iz ɲ aː-1 k uə-3 ɛ-0 mz,iə-0 uz m o-0 iz ɲ aː-1 x u-2 ɛ-0 mz
+tu_89_7,audio_data/private_test/tu_89_7.wav,ɛ-0 mz iə-0 uz t iə-4 ŋz t͡ɕ i-0 mz,t i-1 mz t i-0 mz
+tu_90_7,audio_data/private_test/tu_90_7.wav,m uə-1 h ɛ-1 ɗ e-4 nz z o-1 iz,ŋ ɛ-0 ɗ e-4 nz z o-1 iz
+tu_91_7,audio_data/private_test/tu_91_7.wav,o-0 ŋmz əː-0 iz o-0 ŋmz k ɔ-4 x w ɛ-3 x o-0 ŋmz,w e-0 o-0 ŋmz o-0 ŋmz ɗ ɔ-4 v e-3 h o-0 ŋmz
+tu_92_7,audio_data/private_test/tu_92_7.wav,ɗ u-4 ŋmz l u-4 kpz ɗ ɔ-4 t͡ɕ əː-1 iz ɗ o-3 m ɨə-0,u-4 t əː-4 t o-0 iz ɗ o-1 v ɨə-0
+tu_93_7,audio_data/private_test/tu_93_7.wav,ɓ o-4 m ɛ-5 z u-4 pz k ɔ-0 nz t͡ɕ w ə-3 nz ɓ i-5 ɲ ɛ-4,ɓ o-4 v ɛ-4 t ɨə-4 t əː-0 nz ɗ ɨə-5 kz v i-5 ɲ ɛ-4
+tu_94_7,audio_data/private_test/tu_94_7.wav,ɲ aː-1 h ɨə-0 ŋz t͡ɕ o-0 ŋmz tʰ ə-5 tz l aː-1 ɗ ɛ-5 pz,z o-0 ŋmz ɣ ɨ-0 z ɨə-5 ŋz ɲ aː-1 t ɛ-5 nz
+tu_96_7,audio_data/private_test/tu_96_7.wav,t͡ɕ aː-0 ŋz tʰ ɨə-0 ŋz t͡ɕ u-4 h e-1 l a-4 mz,ɗ u-4 h ɛ-0 n ɔ-4 ŋmz
+tu_97_7,audio_data/private_test/tu_97_7.wav,k ɔ-0 nz m ɛ-1 uz l o-0 ŋmz v aː-1 ŋz ɔ-4 ŋmz,ɛ-0 t o-0 ŋmz ɓ aː-1 nz n o-0 ŋmz v aː-1 ŋz ə-4 n ɔ-4 ŋmz
+tu_98_7,audio_data/private_test/tu_98_7.wav,k w e-0 t əː-4 əː-0 h aː-3 iz f ɔ-1 ŋmz,z əː-4 əː-0 z aː-1 iz ɓ ə-1 uz
+tu_99_7,audio_data/private_test/tu_99_7.wav,v ɨə-1 nz k ə-0 iz ɗ ə-0 mz t͡ɕ o-1 iz n ə-3 iz l o-5 kpz,v ɨə-1 əː-4 nz t ə-0 iz z o-0 ŋmz z o-1 nz ɗ a-1 iz l ɔ-5 ŋmz
+dong_100_11,audio_data/private_test/dong_100_11.wav,ɲ ɨ-2 ŋz z ɔ-5 tz s ɨə-0 ŋz l ɔ-0 ŋmz l eaː-0 ŋ̟z,ɲ ɨ-2 ŋz l ɔ-5 tz s ɨə-0 ŋz ɗ o-0 ŋmz ŋ a-0 ŋ̟z
+dong_101_11,audio_data/private_test/dong_101_11.wav,ɛ-0 mz z ə-4 tz tʰ i-4 k̟z h w aː-0 h o-1 ŋmz,z ə-4 tz tʰ i-4 k̟z h w aː-0 ə-1 uz t͡ɕ
+dong_102_11,audio_data/private_test/dong_102_11.wav,t͡ɕ iə-4 kz tʰ ɨə-4 kz k ɛ-3 m a-1 uz k aː-0 mz,z u-4 pz t͡ɕ ɔ-4 kpz tʰ aː-3 m o-1 uz k aː-0 mz
+dong_103_11,audio_data/private_test/dong_103_11.wav,n aː-0 ɗ aː-0 ŋz v ɛ-2 m o-5 tz k o-0 ɣ aː-4 iz,iz l aː-0 ɗ aː-0 ŋz ŋ iz l ə-5 kpz k o-0 ɣ aː-4 iz
+dong_104_11,audio_data/private_test/dong_104_11.wav,ɛ-0 mz v ɛ-2 m o-5 tz k o-0 t iə-0 nz,ɛ-0 mz v e-3 m o-5 tz k o-0 t iə-0 nz
+dong_105_11,audio_data/private_test/dong_105_11.wav,ɓ o-4 m ɛ-5 t͡ɕ ɔ-0 ɓ ɛ-4 v e-1 k w e-0,ɓ o-4 m ɛ-5 t͡ɕ ɔ-0 v e-1 ɓ o-3 ɓ o-4 m ɛ-5 t͡ɕ aː-1 ɛ-0 mz v ɛ-4 ŋ aː-1 iz k w e-0
+dong_107_12,audio_data/private_test/dong_107_12.wav,ɓ ɛ-4 z ə-4 tz ɲ əː-4 ɓ aː-1,e-1 s u-4 tz tʰ ɨ-4 v aː-1
+dong_109_12,audio_data/private_test/dong_109_12.wav,k eaː-4 ŋ̟z h w aː-0 ɲ ɔ-3 ɲ ɨ-0 v a-3 iz k aː-4,f aː-4 iz k ɔ-0 iz z a-1 ŋz ɲ ɨ-0 v ə-5 iz t aː-4
+dong_10_2,audio_data/private_test/dong_10_2.wav,ɛ-0 mz t͡ɕ aː-1 uz k o-0 aː-0,h i-1 ŋ̟z t͡ɕ aː-1 k o-0 ɓ ɔ-4
+dong_110_12,audio_data/private_test/dong_110_12.wav,t͡ɕ əː-1 iz ɗ aː-0 ŋz z ə-4 tz l eaː-5 ŋ̟z,tʰ əː-1 iz z aː-0 nz t͡ɕ kz a-0 ŋz
+dong_111_14,audio_data/private_test/dong_111_14.wav,k ɔ-0 nz l ɨə-1 z əː-0 iz s w o-4 ŋmz m o-5 tz k aː-4 iz z iə-4 ŋz,ɗ t o-0 iz t͡ɕ o-4 ŋmz tʰ aː-1 iz l iə-4
+dong_112_14,audio_data/private_test/dong_112_14.wav,k ɔ-0 nz t͡ɕ i-0 mz s əː-0 nz k aː-0 k ə-4 tz t iə-4 ŋz h ɔ-4 tz,ɓ o-4 tʰ i-0 mz t͡ɕ ə-0 ŋz ɲ aː-0 nz t͡ɕ i-4 k̟z tʰ i-1 nz tʰ u-4
+dong_113_14,audio_data/private_test/dong_113_14.wav,ɓ w o-3 iz t͡ɕ iə-1 uz m uə-1 h ɛ-1 tʰ ə-5 tz ɗ aː-4 ŋz iə-0 uz,ɓ w t͡ɕ uz ɓ o-1 h ɛ-5 tʰ ə-5 kz t mz n iə-0 uz
+dong_114_14,audio_data/private_test/dong_114_14.wav,t͡ɕ u-4 m ɛ-1 uz t͡ɕ ɛ-1 uz k w aː-0 k ɨə-3 s o-3,aː-1 t͡ɕ ɛ-4 uz k w aː-0 k uə-3 s əː-4
+dong_115_14,audio_data/private_test/dong_115_14.wav,ɓ o-0 ŋmz t ɔ-4 kpz t iə-0 nz k eaː-4 ŋ̟z m ɔ-3 ŋmz ɲ ɨ-0 l uə-5,ɗ iə-1 uz l ɔ-5 ɓ o-0 ŋmz v a-4 tz ɗ iə-0 nz ɗ ŋ̟z h uə-3 ŋ ɨə-0 ŋ o-3
+dong_116_13,audio_data/private_test/dong_116_13.wav,m ə-4 iz k ɔ-0 nz ŋ ɨə-5 ɗ aː-0 ŋz a-0 nz k ɔ-3,iz tʰ ɨə-0 l ɨə-5 tʰ əː-4 iz aː-0 iz v
+dong_117_13,audio_data/private_test/dong_117_13.wav,ɓ o-4 f aː-0 t͡ɕ aː-1 t͡ɕ ɔ-0 k aː-3 ɲ aː-1,k aː-0 iz t͡ɕ aː-4 tʰ ɔ-0 k aː-3 ɲ aː-1 o-1
+dong_118_13,audio_data/private_test/dong_118_13.wav,ɗ ɨə-4 t͡ɕ ɛ-3 t͡ɕ i-3 m əː-4 iz s a-4 uz t w o-3 iz,ɗ t͡ɕ ɛ-5 ɛ-4 x aː-4 t
+dong_119_13,audio_data/private_test/dong_119_13.wav,m a-5 tz ɗ ɛ-5 pz s aː-4 ŋz ŋ əː-1 iz,ɓ ɛ-5 s aː-4 ŋz ɲ əː-1
+dong_11_3,audio_data/private_test/dong_11_3.wav,k o-0 z aː-4 uz m i-3 mz k ɨə-1 iz tʰ ə-5 tz t ɨə-0 iz,k aː-1 ŋz tʰ ə-5 tz t aː-0 z
+dong_120_13,audio_data/private_test/dong_120_13.wav,t o-0 iz l aː-1 t͡ɕ u-4 ɓ o-5 ɗ o-5 iz,t o-0 iz t͡ɕ m əː-0 iz ɗ ə-5 uz ɣ o-4
+dong_121_13,audio_data/private_test/dong_121_13.wav,s ɛ-0 k ə-4 pz k ɨ-4 uz,s ɛ-0 mz k əː-4 tz t͡ɕ i-5 uz
+dong_122_13,audio_data/private_test/dong_122_13.wav,ɛ-0 mz z ɨ-2 ɣ i-1 nz h o-5 pz ɓ u-4 tz k ə-3 nz tʰ ə-5 nz,t e-0 mz ɲ əː-4 v ɨə-0 ŋz k ə-4 tz tʰ ə-5 nz k aː-3 mz tʰ ə-5 nz
+dong_123_13,audio_data/private_test/dong_123_13.wav,k o-0 z aː-4 uz tʰ ə-5 tz ɣ ə-1 nz ɣ w i-2,ŋ əː-1 iz z aː-4 k ə-5 nz tʰ ŋ̟z m u-4 ŋmz
+dong_124_13,audio_data/private_test/dong_124_13.wav,z ɔ-4 m uə-1 ɗ o-0 ŋmz ɓ a-4 kz t͡ɕ əː-5 tz v e-1,s aː-4 uz m o-5 tz t t͡ɕ ə-4 tz ɓ e-1
+dong_125_13,audio_data/private_test/dong_125_13.wav,ŋ a-1 iz k w o-4 iz tʰ aː-4 ŋz n a-0 mz,k o-4 tʰ aː-4 nz l aː-0 nz k
+dong_126_14,audio_data/private_test/dong_126_14.wav,k eaː-1 ŋ̟z k ə-0 iz ɓ aː-1 ŋz t͡ɕ ɨə-4 kz ɲ aː-1 t͡ɕ əː-0 t͡ɕ ɔ-5 iz,i-1 ŋ̟z t ə-0 iz ɓ aː-1 t͡ɕ ə-4 tz v aː-1 o-0 t͡ɕ ɔ-4
+dong_127_14,audio_data/private_test/dong_127_14.wav,ɲ ɨ-2 ŋz s ə-0 nz v ɨə-1 nz s i-0 ŋ̟z ɗ ɛ-5 pz,s ə-0 ŋ̟z l ɨə-1 nz t͡ɕ i-0 v i-1
+dong_128_14,audio_data/private_test/dong_128_14.wav,ɲ ɨ-2 ŋz ɨə-4 kz m əː-0 k aː-0 uz ɗ ɛ-5 pz,u-4 ɗ u-4 kz m o-0 t aː-0 uz ɓ aː-1
+dong_129_14,audio_data/private_test/dong_129_14.wav,ɛ-0 mz tʰ i-4 k̟z h w aː-0 m aː-0 iz ɲ ə-4 tz,ɛ-0 mz i-4 pz s aː-0 m aː-0 ŋz ɲ ə-4 tz
+dong_12_3,audio_data/private_test/dong_12_3.wav,k a-5 pz s eaː-4 k̟z k ɔ-4 m a-1 uz s eaː-0 ŋ̟z z ə-4 tz ɗ ɛ-5 pz,k ɔ-5 s aː-4 tz k ɔ-4 m ɔ-1 uz s a-0 iz z ə-4 tz ɗ ɛ-5 pz
+dong_130_14,audio_data/private_test/dong_130_14.wav,k ɔ-0 nz ɣ ə-4 uz ɓ o-0 ŋmz ɗ ɛ-5 pz k w aː-4,o-1 ɓ ə-0 mz ɗ ɛ-5 pz k ɔ-4 aː-4 tz
+dong_131_14,audio_data/private_test/dong_131_14.wav,ɣ ɔ-4 kpz h ɔ-5 kpz t ə-5 pz ŋ a-0 nz n a-4 pz,h ɔ-5 kpz ɗ aː-5 pz k aː-0 m aː-4 kz
+dong_132_14,audio_data/private_test/dong_132_14.wav,ɓ aː-1 m uə-0 k aː-0 mz t͡ɕ ɔ-0 ɓ ɛ-4,aː-0 uz t͡ɕ ɔ-0 ɓ ɛ-4
+dong_133_14,audio_data/private_test/dong_133_14.wav,t͡ɕ u-4 kpz m ɨ-1 ŋz n a-0 mz m əː-4 iz,əː-4 iz
+dong_134_14,audio_data/private_test/dong_134_14.wav,m i-1 ŋ̟z v e-1 k w e-0 tʰ a-0 mz o-0 ŋmz ɓ aː-1,t i-1 mz v e-1 k w e-0 tʰ ə-0 mz m a-0 ŋz ɓ aː-1
+dong_135_14,audio_data/private_test/dong_135_14.wav,v ɨə-1 nz t͡ɕ ɨə-0 z ɔ-4 m aː-4 tz,t͡ɕ ɨə-0 t m aː-4 tz z o-1 iz
+dong_13_3,audio_data/private_test/dong_13_3.wav,k o-4 kpz n ɨə-4 kz k ɔ-4 m a-1 uz t͡ɕ a-4 ŋz z ə-4 tz ɗ ɛ-5 pz,ɓ o-4 tz n əː-4 kz t ɔ-4 l e-0 t͡ɕ a-4 ŋz z ə-4 tz t o-5 tz
+dong_14_3,audio_data/private_test/dong_14_3.wav,t o-0 iz l aː-1 k aː-0 s i-2 n o-3 iz t iə-4 ŋz,t o-0 iz l aː-1 k aː-0 s l o-1 ŋmz n t ŋz
+dong_15_3,audio_data/private_test/dong_15_3.wav,t o-0 iz m w o-4 nz k ɔ-4 m o-5 tz k w o-4 nz s eaː-4 k̟z,t o-0 iz ɲ o-4 nz k ɔ-4 m o-5 tz h o-4 ŋz z a-5 nz
+dong_16_3,audio_data/private_test/dong_16_3.wav,ɲ ɨ-2 ŋz k ɔ-0 nz ɔ-0 ŋmz tʰ ə-5 tz l aː-1 t͡ɕ a-0 mz t͡ɕ i-3,ɔ-0 nz o-0 ŋmz tʰ ə-5 tz ɓ aː-1 tz t͡ɕ a-0 mz t͡ɕ iə-4 nz
+dong_17_3,audio_data/private_test/dong_17_3.wav,h w aː-0 s ɛ-0 nz k ɔ-4 m w i-1 z ə-4 tz tʰ əː-0 mz,nz x o-0 ŋmz m o-1 z ə-4 tz t əː-0 mz
+dong_18_3,audio_data/private_test/dong_18_3.wav,k aː-4 iz t u-3 l eaː-5 ŋ̟z z u-1 ŋmz ɗ e-3 l aː-1 mz ɣ i-1,iz t o-3 l aː-5 iz h aː-1 ŋz z o-1 ŋmz ɗ e-3 l aː-1 mz ɣ i-1
+dong_19_3,audio_data/private_test/dong_19_3.wav,ɓ u-4 pz ɓ e-0 s iə-0 uz ɲ ə-0 nz ɣ ə-4 uz ɓ o-0 ŋmz,s i-1 nz ɣ ɔ-3 ɓ ɔ-0 ŋmz
+dong_1_1,audio_data/private_test/dong_1_1.wav,t͡ɕ a-4 uz ɗ aː-0 ŋz l aː-1 mz ɣ i-1 v ə-5 iz,aː-1 mz ɣ i-1 ɗ ə-4 iz
+dong_20_3,audio_data/private_test/dong_20_3.wav,k aː-4 iz n o-1 iz ɗ e-3 m ɛ-5 n ə-4 uz k eaː-0 ŋ̟z,ə-4 iz l o-1 iz m ɛ-5 ɲ k a-0 iz
+dong_23_4,audio_data/private_test/dong_23_4.wav,h o-0 mz n a-0 iz l aː-1 tʰ ɨ-4 s a-4 uz,t ɨ-0 ə-0 iz l aː-1 s ɨ-0 s aː-0 uz
+dong_24_4,audio_data/private_test/dong_24_4.wav,ɛ-0 mz tʰ ɨ-4 kz z ə-5 iz t ɨ-1 s a-4 uz z əː-1,ə-1 iz s aː-4 uz s aː-4 uz t͡ɕ əː-1
+dong_25_4,audio_data/private_test/dong_25_4.wav,ɓ w o-3 iz t͡ɕ ɨə-0 ɛ-0 mz a-0 nz k əː-0 mz əː-0 t͡ɕ ɨə-1 ŋz,t͡ɕ ŋz h o-4 iz t͡ɕ ɨə-5 ɛ-0 mz ɓ aː-0 ə-0 nz ɣ aː-1 uz əː-0 t͡ɕ ɨə-1
+dong_26_5,audio_data/private_test/dong_26_5.wav,t iə-4 tz h ɔ-5 kpz v w i-0 k w aː-4,v ɨə-0 k w aː-4
+dong_27_5,audio_data/private_test/dong_27_5.wav,m w i-1 x w aː-0 iz n ɨə-4 ŋz tʰ əː-0 mz k w aː-4,tʰ ɨ-0 k w
+dong_28_5,audio_data/private_test/dong_28_5.wav,h ɨə-0 ŋz k ɔ-4 k u-3 x w aː-0 iz l aː-0 ŋz,k aː-4 k uə-3 h aː-0 iz l aː-0 nz
+dong_29_5,audio_data/private_test/dong_29_5.wav,ɲ a-5 tz m o-5 tz t͡ɕ iə-4 kz l aː-4 z əː-0 iz,iz t͡ɕ ə-0 l aː-4 z iz
+dong_2_1,audio_data/private_test/dong_2_1.wav,ɓ o-0 ŋmz k u-4 kpz t a-4 mz n a-4 ŋz m a-5 tz t͡ɕ əː-1 iz,ɓ əː-0 k u-4 kpz k a-4 mz n a-4 ŋz m ə-5 tz t͡ɕ əː-1 iz
+dong_30_5,audio_data/private_test/dong_30_5.wav,t͡ɕ i-0 mz s ə-0 uz ɲ iə-1 uz tʰ e-4,o-0 iz ɲ iə-1 uz h e-4
+dong_31_5,audio_data/private_test/dong_31_5.wav,k aː-4 x o-0 ŋmz a-0 nz m w o-4 iz k aː-4 ɨə-0 nz,k aː-4 x o-0 ŋmz aː-0 iz m k aː-4 e-0 nz
+dong_32_5,audio_data/private_test/dong_32_5.wav,k aː-4 iz t͡ɕ o-3 iz ɗ e-3 k w ɛ-4 tz ɲ aː-1,ɨə-5 ɗ iə-5 pz k əː-4 iz ɲ aː-1
+dong_33_5,audio_data/private_test/dong_33_5.wav,o-0 ŋmz ɓ aː-1 k ɔ-4 x w ɛ-3 x o-0 ŋmz aː-0,ɓ aː-0 k x aː-3 s o-0 v əː-4 tz tʰ aː-4 kz
+dong_34_5,audio_data/private_test/dong_34_5.wav,t͡ɕ w o-5 tz k ɔ-0 nz ɗ aː-4 ŋz iə-0 uz,ə-4 iz əː-0
+dong_35_5,audio_data/private_test/dong_35_5.wav,s iə-0 uz ɲ ə-0 nz k w o-1 ŋmz f ɔ-0 ŋmz,ə-0 z ə-0 iz k o-1 ŋmz s a-0 mz
+dong_36_6,audio_data/private_test/dong_36_6.wav,ɣ ə-4 uz k ɔ-0 nz k aː-3 mz əː-0 nz ɓ aː-4 kz v ɔ-0 iz,ɣ k ɔ-0 nz k aː-3 mz o-0 mz nz ɓ a-4 tz v ɔ-0 iz
+dong_37_6,audio_data/private_test/dong_37_6.wav,eaː-0 ŋ̟z h u-1 ŋmz ɓ iə-3 nz k aː-3,ɨ-0 ŋz v i-5 nz k aː-1
+dong_38_6,audio_data/private_test/dong_38_6.wav,k ɔ-0 nz z aː-0 v ɨə-1 nz h aː-4 iz t aː-4 uz,k ɔ-0 nz z aː-0 v ɨə-1 nz h aː-4 iz k aː-4 uz
+dong_39_6,audio_data/private_test/dong_39_6.wav,ɣ ə-4 uz k ɔ-0 nz ɓ ɨ-0 ŋz t aː-4 uz m əː-1 iz ɓ o-4 m ɛ-5,z u-4 k ɔ-0 nz v ɨ-0 ŋz t a-4 m əː-1 iz v m ɛ-5
+dong_3_1,audio_data/private_test/dong_3_1.wav,tʰ e-4 z əː-4 iz tʰ iə-0 nz ɲ iə-0 nz tʰ ə-5 tz ɗ ɛ-5 pz,əː-4 tʰ iə-0 ŋz n iə-0 mz tʰ ə-5 tz ɗ ɛ-5 pz
+dong_40_6,audio_data/private_test/dong_40_6.wav,m ɛ-5 l aː-1 ŋ ɨə-1 iz f u-5 n ɨ-2 h iə-1 nz z i-5 uz,m ɛ-5 l aː-1 ŋ ɨə-1 iz tʰ u-4 n ɨə-4 kz tʰ e-0 nz z i-5 pz
+dong_41_6,audio_data/private_test/dong_41_6.wav,ɛ-0 mz ɓ ɛ-4 ɗ aː-0 ŋz n a-1 mz ŋ u-3,ɓ ɛ-4 ə-4 tz ɲ ɔ-0 ŋmz ŋ
+dong_42_6,audio_data/private_test/dong_42_6.wav,ɓ aː-1 k ɔ-1 ŋmz ɗ i-0 t͡ɕ əː-5 t͡ɕ əː-1 iz m ɨə-0,o-1 ŋmz ɲ i-0 t͡ɕ ə-5 t͡ɕ iə-1 ŋ ɨə-0
+dong_43_6,audio_data/private_test/dong_43_6.wav,ɓ eaː-4 ŋ̟z k w i-0 x o-0 ŋmz ŋ ɔ-0 nz,k o-0 ŋmz ŋ ɔ-0 nz
+dong_44_6,audio_data/private_test/dong_44_6.wav,ɓ aː-4 kz s i-2 ɗ aː-0 ŋz x aː-4 mz ɓ e-5 ŋ̟z,aː-0 ŋz t͡ɕ ɔ-0 ŋmz ɓ aː-5 nz e-4
+dong_45_6,audio_data/private_test/dong_45_6.wav,m ɛ-5 l aː-0 nz ɗ aː-0 ŋz l a-0 uz s aː-1 nz ɲ aː-1,m ɛ-5 t a-0 ŋz l ə-0 uz s aː-1 nz ɲ aː-1
+dong_46_7,audio_data/private_test/dong_46_7.wav,n u-5 h o-0 nz t͡ɕ e-0 nz ɓ aː-1 nz t a-0 iz,n ɨ-2 ŋz k e-0 nz t͡ɕ e-0 nz ɓ aː-1 ŋz t a-0 iz
+dong_47_7,audio_data/private_test/dong_47_7.wav,t͡ɕ əː-1 iz n o-3 iz z ɔ-4 t ɔ-0,t͡ɕ əː-0 iz ŋ ɔ-3 iz z ɔ-4 t ɔ-0
+dong_48_7,audio_data/private_test/dong_48_7.wav,k ə-0 iz l iə-2 uz x o-0 ŋmz ŋ ɨ-1 ŋz l a-4 kz l ɨ-0,k ə-0 iz l iə-4 uz x o-0 ŋmz ŋ ɨ-1 ŋz l a-4 kz l ɨə-0
+dong_49_7,audio_data/private_test/dong_49_7.wav,k eaː-1 ŋ̟z l iə-2 uz ɓ iə-4 tz ɓ a-0 iz,o-4 tʰ e-4 tz ɓ a-0 iz v
+dong_4_1,audio_data/private_test/dong_4_1.wav,k ɔ-4 t iə-4 ŋz ɗ o-5 ŋmz ɣ i-1 l aː-5 l a-4 mz,ɨ-4 ŋz ɗ o-5 ŋmz z i-1 z aː-5 l mz
+dong_50_7,audio_data/private_test/dong_50_7.wav,h o-0 mz n a-0 iz t͡ɕ əː-1 iz l eaː-5 ŋ̟z k w aː-4,aː-0 iz t͡ɕ əː-1 iz l ɛ-5 ŋ̟z k w aː-4
+dong_51_7,audio_data/private_test/dong_51_7.wav,ɓ o-4 l aː-1 mz ɣ i-1 k u-2 ŋmz x ɛ-4 uz l ɛ-4 uz,m o-4 l aː-1 mz ɣ i-1 k u-4 s ɔ-3 l ɛ-4 uz
+dong_52_7,audio_data/private_test/dong_52_7.wav,m ɛ-5 t e-4 tz t ɔ-4 kpz t͡ɕ ɔ-0 ɛ-0 mz,t iə-4 pz t ɔ-4 tz t͡ɕ ɔ-0 ɛ-0 mz
+dong_53_7,audio_data/private_test/dong_53_7.wav,ŋ ɨə-5 f i-0 ɲ eaː-0 ŋ̟z ɲ ɨ-0 ɓ a-0 iz,h i-0 ɲ ŋ̟z ɲ ɨ-0 ɓ a-0 iz
+dong_54_7,audio_data/private_test/dong_54_7.wav,aː-0 iz ŋ w aː-0 nz s ɛ-2 ɗ ɨə-5 kz tʰ ɨə-3 ŋz,s ɛ-2 k ɔ-4 tʰ
+dong_55_7,audio_data/private_test/dong_55_7.wav,t͡ɕ iə-4 kz z e-2 ɗ aː-0 t͡ɕ ɔ-1 nz,t͡ɕ iə-4 kz z e-0 ɗ aː-0 t͡ɕ ɔ-1
+dong_56_7,audio_data/private_test/dong_56_7.wav,ɓ ə-1 uz t͡ɕ əː-1 iz s eaː-0 ŋ̟z tʰ a-0 mz tʰ a-3 mz,ɓ ə-1 uz t͡ɕ əː-1 iz s eaː-0 ŋ̟z tʰ ə-0 mz tʰ aː-3 ŋz
+dong_57_7,audio_data/private_test/dong_57_7.wav,t o-0 iz ɗ ɨə-0 m eaː-3 ŋ̟z z ə-4 iz t͡ɕ ɔ-0 ŋ ɨə-1 iz m ɛ-5,t o-0 iz ɗ ɨə-0 m a-5 ŋ̟z m a-1 ŋ̟z l ə-4 iz t͡ɕ ɔ-0 ŋ ɨə-1 iz m ɛ-5
+dong_58_7,audio_data/private_test/dong_58_7.wav,o-0 ŋmz s ɛ-0 mz v aː-1 k a-0 uz m a-1 iz,o-0 ŋmz s ɛ-0 mz v aː-1 k ə-0 uz m a-1 iz
+dong_59_7,audio_data/private_test/dong_59_7.wav,eaː-0 ŋ̟z ɣ aː-1 t͡ɕ o-4 ŋmz ɓ a-0 iz l e-0 nz,aː-1 t͡ɕ əː-4 ŋmz ɓ a-0 iz l e-0 nz
+dong_5_1,audio_data/private_test/dong_5_1.wav,k ə-0 iz s ə-4 uz h o-3 h ɛ-4 m a-4 tz ɲ i-1 nz,s ə-0 uz h o-5 ɛ-4 m a-4 tz n i-1 nz
+dong_60_7,audio_data/private_test/dong_60_7.wav,ɓ ɛ-4 ɗ ɨə-0 m a-4 tz ɲ i-1 nz k w eaː-0 ŋ̟z,ɓ ɛ-4 ɗ ɨə-0 m a-4 tz ɲ i-1 nz k w a-0 iz
+dong_61_8,audio_data/private_test/dong_61_8.wav,t͡ɕ u-4 kpz k ɔ-0 nz ŋ u-3 ŋ ɔ-0 nz,ɔ-0 ŋ
+dong_62_8,audio_data/private_test/dong_62_8.wav,m ɛ-5 iə-0 uz k ɔ-0 nz,k ɔ-0 nz
+dong_63_8,audio_data/private_test/dong_63_8.wav,tʰ aː-3 uz z ə-4 tz iə-0 uz k w e-0 h ɨə-0 ŋz m i-1 ŋ̟z,t aː-3 z ə-4 pz ɛ-0 uz k w e-0 k əː-0 nz m i-1 ŋ̟z
+dong_64_8,audio_data/private_test/dong_64_8.wav,k əː-0 nz m ɨə-0 z aː-1 uz k ɛ-4 uz ɗ e-4 nz,k ə-0 iz m əː-0 z aː-1 uz k ɛ-4 uz ɗ e-4 nz
+dong_65_8,audio_data/private_test/dong_65_8.wav,t͡ɕ əː-1 iz ŋ a-1 iz k aː-1 ŋz l eaː-5 ŋ̟z h əː-0 nz,ɔ-5 t͡ɕ əː-0 iz ɲ a-1 iz k aː-1 ŋz l aː-5 ŋ̟z h əː-0 nz
+dong_66_8,audio_data/private_test/dong_66_8.wav,l aː-4 k ə-0 iz m uə-1 tʰ u-0,ə-0 iz m o-5 tz t o-0
+dong_67_8,audio_data/private_test/dong_67_8.wav,ɲ i-4 mz k ɔ-0 nz v o-0 k u-1 ŋmz ŋ aː-5 kz ɲ iə-0 nz,ɲ iə-4 nz k ɔ-0 nz v o-0 k u-1 ŋmz ɲ aː-5 tz ɲ iə-0 nz
+dong_68_8,audio_data/private_test/dong_68_8.wav,t e-0 nz ɓ aː-5 nz l aː-1 ɣ i-1,aː-5 nz l aː-1 mz v i-0
+dong_69_8,audio_data/private_test/dong_69_8.wav,k ə-0 iz k o-4 iz u-0 mz t u-1 mz,t əː-4 o-0 mz t i-1 ŋz
+dong_6_2,audio_data/private_test/dong_6_2.wav,m ɛ-5 m əː-4 iz m uə-0 o-0 t o-0,m ɛ-5 m ə-4 iz m o-5 o-0 t o-0
+dong_70_8,audio_data/private_test/dong_70_8.wav,ɔ-0 ŋmz t͡ɕ uə-4 ɓ a-0 iz v e-1 t o-3,o-0 ŋmz t͡ɕ iə-4 ɓ a-0 iz v e-1 t əː-4
+dong_71_9,audio_data/private_test/dong_71_9.wav,k w e-0 h ɨə-0 ŋz l aː-1 t͡ɕ u-1 mz x e-4 ŋ ɔ-5 tz,ɗ e-4 h i-0 ŋz l iə-5 tz t͡ɕ ɨ-1 ŋz t͡ɕ l aː-1
+dong_72_9,audio_data/private_test/dong_72_9.wav,t͡ɕ əː-1 iz m uə-1 tʰ u-0 m aː-4 tz m ɛ-3,s i-0 m aː-4 tz ɲ i-1
+dong_74_9,audio_data/private_test/dong_74_9.wav,tʰ ə-5 tz l aː-1 t w iə-5 tz z iə-5 uz,ɗ aː-1 ɛ-5 z
+dong_75_9,audio_data/private_test/dong_75_9.wav,ɛ-0 mz ɓ ɛ-4 ɗ aː-0 ŋz ŋ w aː-0 nz ŋ w aː-2 nz a-0 nz k əː-0 mz,k o-4 ɛ-0 mz ɓ ɛ-4 t aː-0 iz ŋ w e-0 nz k a-0 nz k əː-0
+dong_77_9,audio_data/private_test/dong_77_9.wav,t͡ɕ i-0 v aː-1 uz tʰ a-0 mz v ɨə-1 nz h w aː-0,x i-0 v aː-1 t a-0 ŋz ɣ ɨə-1 iz ŋz v aː-1
+dong_78_9,audio_data/private_test/dong_78_9.wav,ɓ aː-5 nz ɲ ɔ-3 tʰ aː-3 z iə-1 uz t͡ɕ e-0 nz k eaː-4 ŋ̟z ɗ o-1 ŋmz,ɓ aː-5 nz ɲ ɔ-3 tʰ aː-3 z o-5 tz t͡ɕ o-0 nz k aː-4 nz ɗ aː-1 iz
+dong_79_9,audio_data/private_test/dong_79_9.wav,ɛ-4 nz k ɔ-0 nz ɗ aː-0 ŋz ɓ a-0 iz k w aː-0 s o-0 ŋmz,z əː-4 nz x ɔ-0 nz ɗ ə-0 nz ɓ iz k aː-1 s aː-0 uz
+dong_7_2,audio_data/private_test/dong_7_2.wav,ɛ-0 mz ɗ aː-0 ŋz a-0 nz k əː-0 mz,ɛ-0 mz ɗ aː-0 uz a-0 nz k ɨə-1 ŋz
+dong_80_9,audio_data/private_test/dong_80_9.wav,ɲ ɔ-0 k ɔ-1 nz s eaː-0 ŋ̟z l a-4 mz,s a-0 ŋ̟z ɗ aː-1
+dong_81_10,audio_data/private_test/dong_81_10.wav,m o-5 tz t͡ɕ iə-4 kz l ɨə-5 kz z ə-4 tz ɗ ɛ-5 pz,t͡ɕ ə-4 tz k ɨə-1 ŋz z ə-0 ɗ ɛ-5 pz
+dong_82_10,audio_data/private_test/dong_82_10.wav,tʰ ɔ-3 k ɔ-0 nz ɲ i-1 nz k aː-4 uz,tʰ ə-5 tz k ɔ-0 nz ŋ i-1 mz k aː-4 uz
+dong_83_10,audio_data/private_test/dong_83_10.wav,k aː-4 kz ɓ aː-5 nz k ɔ-4 k w ɛ-0 nz z e-4 m ɛ-1 nz x o-0 ŋmz,o-1 ŋmz k aː-4 kz l əː-4 iz k əː-0 mz z a-5 iz m i-0 tʰ ŋmz
+dong_84_10,audio_data/private_test/dong_84_10.wav,ɓ ɛ-4 t ə-5 pz ɗ ɔ-5 kpz,t tz ɗ ɔ-5 kpz
+dong_85_10,audio_data/private_test/dong_85_10.wav,t o-0 iz t͡ɕ əː-3 v e-1 k w e-0 h ɨə-0 ŋz,t o-0 iz t͡ɕ əː-4 v e-1 k w e-0 h ɨə-0 ŋz
+dong_86_10,audio_data/private_test/dong_86_10.wav,ɗ ɨə-1 ŋz v e-1 s aː-0 l a-4 kz s aː-0 l əː-0,ɗ nz ŋ e-1 s aː-0 l a-4 tz s aː-0 v ɨə-0
+dong_87_10,audio_data/private_test/dong_87_10.wav,t o-0 iz ɗ e-4 nz tʰ a-0 mz eaː-0 ŋ̟z h aː-0 iz t o-0 iz,t o-0 iz e-4 mz t a-0 mz h e-0 aː-0 iz t o-0 iz
+dong_88_10,audio_data/private_test/dong_88_10.wav,ɛ-0 mz iə-0 uz ŋ o-0 iz ɲ aː-1 k uə-3 ɛ-0 mz,iə-4 mz ɲ ɨə-0 ŋz ŋ o-0 iz ɲ aː-1 k uə-3 ɛ-0 mz
+dong_89_10,audio_data/private_test/dong_89_10.wav,ɛ-0 mz iə-0 uz t iə-4 ŋz t͡ɕ i-0 mz,iə-0 uz t͡ɕ əː-4 ŋz s i-0 nz
+dong_8_2,audio_data/private_test/dong_8_2.wav,ɓ aː-5 nz h a-1 ŋz t i-4 ŋ̟z k eaː-4 k̟z z ə-4 tz v w i-0 v ɛ-3,t u-4 pz v i-0 z a-1 mz ɛ-4
+dong_90_10,audio_data/private_test/dong_90_10.wav,m uə-1 h ɛ-1 ɗ e-4 nz z o-1 iz,ɛ-0 l a-4 mz z o-0 iz
+dong_91_10,audio_data/private_test/dong_91_10.wav,o-0 ŋmz əː-0 iz o-0 ŋmz k ɔ-4 x w ɛ-3 x o-0 ŋmz,k o-0 ŋmz əː-0 o-0 k ɔ-4 x x o-0 ŋmz
+dong_92_10,audio_data/private_test/dong_92_10.wav,ɗ u-4 ŋmz l u-4 kpz ɗ ɔ-4 t͡ɕ əː-1 iz ɗ o-3 m ɨə-0,ɗ u-4 ŋz z ə-4 tz ɗ aː-4 t͡ɕ əː-0 iz ɗ ɨə-5 kz m aː-0
+dong_93_10,audio_data/private_test/dong_93_10.wav,ɓ o-4 m ɛ-5 z u-4 pz k ɔ-0 nz t͡ɕ w ə-3 nz ɓ i-5 ɲ ɛ-4,ɓ o-4 m ɛ-5 ɗ aː-4 k ɔ-0 nz t͡ɕ o-3 m ɲ
+dong_94_10,audio_data/private_test/dong_94_10.wav,ɲ aː-1 h ɨə-0 ŋz t͡ɕ o-0 ŋmz tʰ ə-5 tz l aː-1 ɗ ɛ-5 pz,ŋz t͡ɕ ɔ-0 ŋmz t ə-5 pz l aː-1 ɓ ɛ-5 pz
+dong_95_10,audio_data/private_test/dong_95_10.wav,s ɔ-4 mz l aː-1 ŋz ɗ o-1 ŋmz z w o-5 ŋmz z ɨ-1 ŋz k ə-0 iz,s a-0 ŋz ɗ aː-5 t ɨə-1 ŋz z ɨə-5 kz z ɛ-4 mz k a-0 iz z iz
+dong_96_11,audio_data/private_test/dong_96_11.wav,t͡ɕ aː-0 ŋz tʰ ɨə-0 ŋz t͡ɕ u-4 h e-1 l a-4 mz,s aː-0 uz s i-0 t͡ɕ əː-4 ŋz əː-1 l a-4 mz
+dong_97_11,audio_data/private_test/dong_97_11.wav,k ɔ-0 nz m ɛ-1 uz l o-0 ŋmz v aː-1 ŋz ɔ-4 ŋmz,t ɔ-0 nz m ɛ-1 uz l ɔ-0 ŋmz v aː-1 ŋz ɔ-4 ŋmz
+dong_98_11,audio_data/private_test/dong_98_11.wav,k w e-0 t əː-4 əː-0 h aː-3 iz f ɔ-1 ŋmz,k w e-0 t əː-4 h ɨə-1 iz h iz f ɔ-1 ŋmz
+dong_99_11,audio_data/private_test/dong_99_11.wav,v ɨə-1 nz k ə-0 iz ɗ ə-0 mz t͡ɕ o-1 iz n ə-3 iz l o-5 kpz,əː-0 v ɨə-1 nz k ə-0 iz t͡ɕ ɔ-0 ŋmz ɗ ɔ-3 z ɔ-5 kpz
+dong_9_2,audio_data/private_test/dong_9_2.wav,t ə-3 iz k ɔ-4 m w i-1 z ə-0 uz z ə-4 tz tʰ əː-0 mz,ɨə-1 t iə-0 tʰ i-4 k̟z tʰ əː-0 nz
